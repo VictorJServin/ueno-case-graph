@@ -1,5 +1,72 @@
 [
  {
+  "executed_at": "2026-11-28T13:14:44-08:00",
+  "run": "2026-11-28_1235",
+  "data_to": "2026-11-28",
+  "input": {
+   "en": "Monitoring dossier v2.8, generated 28 Nov 2026 12:35 PT",
+   "es": "Dossier de monitoreo v2.8, generado el 28 Nov 2026 12:35 PT"
+  },
+  "counts": {
+   "events": 24,
+   "figures": 0,
+   "sources": 24
+  },
+  "items": [
+   {
+    "en": "Prosecutors charged former economy minister Carlos Fernández Valdovinos on 28 November and asked for pre-trial detention and an asset freeze. Presumed innocent.",
+    "es": "La Fiscalía imputó el 28 de noviembre al exministro de Economía Carlos Fernández Valdovinos y pidió su prisión preventiva y el congelamiento de sus bienes. Se presume inocente.",
+    "refs": [
+     "bot:event:0072",
+     "bot:event:0069",
+     "bot:event:0054"
+    ]
+   },
+   {
+    "en": "The charge links G. 250,000 million of pension money placed in Ueno to a consulting contract with Grupo Vázquez; outlets report different contract figures.",
+    "es": "La imputación vincula G. 250.000 millones de fondos jubilatorios colocados en Ueno con un contrato de consultoría con el Grupo Vázquez; los medios publican cifras distintas del contrato.",
+    "refs": [
+     "bot:event:0073",
+     "bot:event:0074",
+     "bot:event:0075"
+    ]
+   },
+   {
+    "en": "A judge kept the freeze on Grupo Vázquez S.A.E.'s assets and accounts; the company is not charged.",
+    "es": "Un juez mantuvo el bloqueo de bienes y cuentas de Grupo Vázquez S.A.E.; la empresa no está imputada.",
+    "refs": [
+     "bot:event:0061"
+    ]
+   },
+   {
+    "en": "The deposit-guarantee fund says ~1.81 million people received almost G. 4 trillion; Ueno Cash redemptions start 1 December.",
+    "es": "El FGD dice que ~1,81 millones de personas recibieron casi G. 4 billones; los rescates de Ueno Cash comienzan el 1 de diciembre.",
+    "refs": [
+     "bot:event:0064",
+     "bot:event:0065"
+    ]
+   },
+   {
+    "en": "The finance ministry seeks up to G. 3.1 trillion in Treasury bills, citing weak revenue and the Ueno resolution.",
+    "es": "El MEF busca hasta G. 3,1 billones en letras del Tesoro, citando menor recaudación y la resolución de Ueno.",
+    "refs": [
+     "bot:event:0076"
+    ]
+   },
+   {
+    "en": "The central bank set claim channels; collections on Ueno loans are suspended and late interest waived until 30 November.",
+    "es": "El BCP habilitó canales de reclamo; los cobros de préstamos de Ueno están suspendidos y los intereses moratorios exonerados hasta el 30 de noviembre.",
+    "refs": [
+     "bot:event:0071"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 8 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 8 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-27T07:10:29-08:00",
   "run": "2026-11-27_0638",
   "data_to": "2026-11-27",
