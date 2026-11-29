@@ -1,5 +1,47 @@
 [
  {
+  "executed_at": "2026-11-28T19:09:43-08:00",
+  "run": "2026-11-28_1843",
+  "data_to": "2026-11-28",
+  "input": {
+   "en": "Monitoring dossier v2.9, generated 28 Nov 2026 18:43 PT",
+   "es": "Dossier de monitoreo v2.9, generado el 28 Nov 2026 18:43 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "A judge ordered pre-trial detention for former economy minister Carlos Fernández Valdovinos at the former Tacumbú prison and froze his accounts. Presumed innocent.",
+    "es": "Un juez dictó prisión preventiva al exministro de Economía Carlos Fernández Valdovinos en el ex penal de Tacumbú y congeló sus cuentas. Se presume inocente.",
+    "refs": [
+     "bot:event:0078",
+     "bot:event:0079"
+    ]
+   },
+   {
+    "en": "Civil aviation authority DINAC says its USD 20.2 million in Ueno was 18.44% of its bank holdings.",
+    "es": "La DINAC afirma que sus USD 20,2 millones en Ueno eran el 18,44 % de sus fondos bancarios.",
+    "refs": [
+     "bot:event:0080"
+    ]
+   },
+   {
+    "en": "The deposit-guarantee fund still holds about USD 1,018 million after the Ueno advances, per La Nación's reading of central-bank data.",
+    "es": "El Fondo de Garantía aún dispone de unos USD 1.018 millones tras los anticipos de Ueno, según La Nación con datos del BCP.",
+    "refs": [
+     "bot:event:0081"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-28T13:14:44-08:00",
   "run": "2026-11-28_1235",
   "data_to": "2026-11-28",
