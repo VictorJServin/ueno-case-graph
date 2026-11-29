@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-11-29T06:38:00-08:00",
+ "dossier_version": "v3.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-11-29_0638.json",
+ "previous_run": "2026-11-28_1843",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-11-28-fernandez-valdovinos-preso-1490-extacumbu"
+  ],
+  "events": [
+   "bot:event:0082"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-57": [
+   "bot:event:0082"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OWN-06",
+   "reason": "single-outlet investigation (ABC) on unauthenticated documents — Low under delivery policy"
+  },
+  {
+   "claim": "C-OTH-48",
+   "reason": "single-outlet investigation (ABC); involves a private relative of a non-charged person"
+  },
+  {
+   "claim": "C-IPS-12",
+   "reason": "press reconstruction naming non-charged IPS councillors; main source La Tribuna is owned by a Grupo Vázquez company (interested party); resolutions themselves not located"
+  },
+  {
+   "claim": "C-MUN-27",
+   "reason": "no ueno-specific development (Asunción)"
+  },
+  {
+   "claim": "C-COL-32",
+   "reason": "only an extra (official Cavapy) source and resolution number for an already delivered item (bot:event:0065)"
+  },
+  {
+   "claim": "C-OTH-37",
+   "reason": "no development (bill still in committee) plus opinion"
+  },
+  {
+   "claim": "C-PUB-33",
+   "reason": "only extra sources restating the DINAC right of reply (bot:event:0080)"
+  },
+  {
+   "claim": "C-PUB-30",
+   "reason": "restatement, no development"
+  },
+  {
+   "claim": "C-LEG-52",
+   "reason": "restatement of the 27 Nov ruling, no development"
+  },
+  {
+   "claim": "C-LEG-58",
+   "reason": "co-detainee conflict still unresolved"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Justice Ministry says former economy minister Carlos Fernández Valdovinos is held alone in an individual cell at the former Tacumbú prison, apart from co-defendants. Presumed innocent.",
+   "es": "El Ministerio de Justicia dice que el exministro de Economía Carlos Fernández Valdovinos está solo en una celda individual del ex penal de Tacumbú, separado de sus coprocesados. Se presume inocente.",
+   "refs": [
+    "bot:event:0082"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-OWN-06 not delivered: ABC (29 Nov) reports documents showing ~US$ 8.4M in 28 unsecured loans from Grupo Vázquez SAE and Vinanzas to the group's media (Sept 2025–Aug 2026) — single-outlet investigation; deliver if corroborated?",
+  "C-IPS-12 not delivered: ABC and La Tribuna (29 Nov) reconstruct IPS council resolutions authorising Ueno placements (G. 250,000M bonds 2024; G. 295,000M CDAs Jul 2025; USD 13M Dec 2025, one dissent). La Tribuna belongs to V Media (Grupo Vázquez). Please decide whether a row is wanted.",
+  "C-OTH-48 not delivered: ABC says the Jet Par LLC aircraft (N901RH) flew to Uruguay on 27 Nov while prosecutors seek Jet Par records."
+ ]
+}
