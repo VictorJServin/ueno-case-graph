@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-11-28T18:43:00-08:00",
+ "dossier_version": "v2.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-11-28_1843.json",
+ "previous_run": "2026-11-28_1235",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-11-28-fernandez-valdovinos-ira-a-tacumbu-congelan-bienes",
+   "src:ultimahora-2026-11-28-fernandez-valdovinos-ingreso-expenal-tacumbu",
+   "src:cuartopoder-2026-11-28-dinac-defiende-depositos-ueno",
+   "src:lanacion-2026-11-28-fondo-de-garantia-dispone-mas-de-usd-1000-millones"
+  ],
+  "events": [
+   "bot:event:0078",
+   "bot:event:0079",
+   "bot:event:0080",
+   "bot:event:0081"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-57": [
+   "bot:event:0078",
+   "bot:event:0079"
+  ],
+  "C-PUB-33": [
+   "bot:event:0080"
+  ],
+  "C-COL-39": [
+   "bot:event:0081"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-58",
+   "reason": "conflicting detail on which co-defendants are held at ex-Tacumbú (ÚH vs ABC); minor, unresolved"
+  },
+  {
+   "claim": "C-MUN-26",
+   "reason": "no ueno-specific development (Asunción rubbish-collection measures)"
+  },
+  {
+   "claim": "C-LEG-52",
+   "reason": "only an extra (social) source restating the 27 Nov ruling"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge ordered pre-trial detention for former economy minister Carlos Fernández Valdovinos at the former Tacumbú prison and froze his accounts. Presumed innocent.",
+   "es": "Un juez dictó prisión preventiva al exministro de Economía Carlos Fernández Valdovinos en el ex penal de Tacumbú y congeló sus cuentas. Se presume inocente.",
+   "refs": [
+    "bot:event:0078",
+    "bot:event:0079"
+   ]
+  },
+  {
+   "en": "Civil aviation authority DINAC says its USD 20.2 million in Ueno was 18.44% of its bank holdings.",
+   "es": "La DINAC afirma que sus USD 20,2 millones en Ueno eran el 18,44 % de sus fondos bancarios.",
+   "refs": [
+    "bot:event:0080"
+   ]
+  },
+  {
+   "en": "The deposit-guarantee fund still holds about USD 1,018 million after the Ueno advances, per La Nación's reading of central-bank data.",
+   "es": "El Fondo de Garantía aún dispone de unos USD 1.018 millones tras los anticipos de Ueno, según La Nación con datos del BCP.",
+   "refs": [
+    "bot:event:0081"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-58 not delivered: Última Hora says former central-bank directors are held in the same facility as Fernández Valdovinos; ABC quotes the judge saying co-defendants are elsewhere and he is 'for now' the first in the Peña case at ex-Tacumbú. Please decide if a row is wanted.",
+  "E_DINAC: DINAC has no VOCAB id, so it is not listed as a party; consider adding an auth:dinac entity."
+ ]
+}
