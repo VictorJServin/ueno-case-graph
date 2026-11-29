@@ -1,0 +1,96 @@
+{
+ "generated_at": "2026-11-29T12:36:00-08:00",
+ "dossier_version": "v3.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-11-29_1236.json",
+ "previous_run": "2026-11-29_0638",
+ "rows_added": {
+  "sources": [
+   "src:elnacional-2026-11-29-bcp-balance-exclusion",
+   "src:lanacion-2026-11-29-gobierno-fondo-trabajadores-grupo-vazquez",
+   "src:ultimahora-2026-11-29-ahorristas-propuesta-de-ley",
+   "src:abc-2026-11-29-ministro-justicia-presos-extacumbu"
+  ],
+  "events": [
+   "bot:event:0083",
+   "bot:event:0084",
+   "bot:event:0085",
+   "bot:event:0086"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-16": [
+   "bot:event:0083"
+  ],
+  "C-OTH-49": [
+   "bot:event:0084"
+  ],
+  "C-OTH-50": [
+   "bot:event:0085"
+  ],
+  "C-LEG-57": [
+   "bot:event:0086"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PUB-34",
+   "reason": "single-outlet piece with explicitly unofficial figures (Brazilian account holders) — Low under delivery policy"
+  },
+  {
+   "claim": "C-LEG-58",
+   "reason": "detention locations of already-charged directors; no new judicial act"
+  },
+  {
+   "claim": "C-PUB-25",
+   "reason": "unverified allegations by an ex-official citing unnamed sources (Itaipú invoices); no new official act"
+  },
+  {
+   "claim": "C-OTH-43",
+   "reason": "religious commentary / opinion"
+  },
+  {
+   "claim": "C-PUB-10",
+   "reason": "extra detail on a previously announced AFD programme; no new development"
+  },
+  {
+   "claim": "C-IPS-12",
+   "reason": "restatement of ABC reconstruction (still skipped, see previous run)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "BCP director Fernando Rivarola puts ueno's preliminary shortfall at about USD 1.3 billion and says the definitive exclusion balance comes next week.",
+   "es": "El director del BCP Fernando Rivarola sitúa el faltante preliminar de ueno en unos USD 1.300 millones y dice que el balance de exclusión definitivo llegará la próxima semana.",
+   "refs": [
+    "bot:event:0083"
+   ]
+  },
+  {
+   "en": "The Executive defends its PYG 61 billion severance-advance bill for Grupo Vázquez workers and announces a recovery-trust bill.",
+   "es": "El Ejecutivo defiende su proyecto de G. 61.000 millones para adelantar liquidaciones a trabajadores del Grupo Vázquez y anuncia un proyecto de fideicomiso de recupero.",
+   "refs": [
+    "bot:event:0084"
+   ]
+  },
+  {
+   "en": "Ueno savers file their own bill to let the BCP use the whole deposit guarantee fund.",
+   "es": "Ahorristas de ueno presentan su propio proyecto para que el BCP use todo el fondo de garantía de depósitos.",
+   "refs": [
+    "bot:event:0085"
+   ]
+  },
+  {
+   "en": "The justice minister says court orders keep ueno detainees at the former Tacumbú prison from communicating. Presumed innocent.",
+   "es": "El ministro de Justicia dice que órdenes judiciales impiden que los detenidos del caso ueno en el ex Tacumbú se comuniquen. Se presumen inocentes.",
+   "refs": [
+    "bot:event:0086"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PUB-34 not delivered: El Nacional (29 Nov) says, citing unofficial data, that >180,000 Brazilians held ueno accounts; deliver if confirmed by an official source?"
+ ]
+}
