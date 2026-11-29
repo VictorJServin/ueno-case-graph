@@ -1,5 +1,80 @@
 [
  {
+  "executed_at": "2026-11-29T13:09:19-08:00",
+  "run": "2026-11-29_1236",
+  "data_to": "2026-11-29",
+  "input": {
+   "en": "Monitoring dossier v3.1, generated 29 Nov 2026 12:36 PT",
+   "es": "Dossier de monitoreo v3.1, generado el 29 Nov 2026 12:36 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "BCP director Fernando Rivarola puts ueno's preliminary shortfall at about USD 1.3 billion and says the definitive exclusion balance comes next week.",
+    "es": "El director del BCP Fernando Rivarola sitúa el faltante preliminar de ueno en unos USD 1.300 millones y dice que el balance de exclusión definitivo llegará la próxima semana.",
+    "refs": [
+     "bot:event:0083"
+    ]
+   },
+   {
+    "en": "The Executive defends its PYG 61 billion severance-advance bill for Grupo Vázquez workers and announces a recovery-trust bill.",
+    "es": "El Ejecutivo defiende su proyecto de G. 61.000 millones para adelantar liquidaciones a trabajadores del Grupo Vázquez y anuncia un proyecto de fideicomiso de recupero.",
+    "refs": [
+     "bot:event:0084"
+    ]
+   },
+   {
+    "en": "Ueno savers file their own bill to let the BCP use the whole deposit guarantee fund.",
+    "es": "Ahorristas de ueno presentan su propio proyecto para que el BCP use todo el fondo de garantía de depósitos.",
+    "refs": [
+     "bot:event:0085"
+    ]
+   },
+   {
+    "en": "The justice minister says court orders keep ueno detainees at the former Tacumbú prison from communicating. Presumed innocent.",
+    "es": "El ministro de Justicia dice que órdenes judiciales impiden que los detenidos del caso ueno en el ex Tacumbú se comuniquen. Se presumen inocentes.",
+    "refs": [
+     "bot:event:0086"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 1 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 1 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-11-29T13:09:19-08:00",
+  "run": "2026-11-29_0638",
+  "data_to": "2026-11-29",
+  "input": {
+   "en": "Monitoring dossier v3.0, generated 29 Nov 2026 06:38 PT",
+   "es": "Dossier de monitoreo v3.0, generado el 29 Nov 2026 06:38 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "The Justice Ministry says former economy minister Carlos Fernández Valdovinos is held alone in an individual cell at the former Tacumbú prison, apart from co-defendants. Presumed innocent.",
+    "es": "El Ministerio de Justicia dice que el exministro de Economía Carlos Fernández Valdovinos está solo en una celda individual del ex penal de Tacumbú, separado de sus coprocesados. Se presume inocente.",
+    "refs": [
+     "bot:event:0082"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-28T19:09:43-08:00",
   "run": "2026-11-28_1843",
   "data_to": "2026-11-28",

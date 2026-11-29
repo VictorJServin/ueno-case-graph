@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 81 | 0 |
+| bot.events.jsonl | 86 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 87 | 0 |
+| bot.sources.jsonl | 92 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -343,9 +343,11 @@ None.
 - src:abc-2026-11-27-sesion-extraordinaria-trabajadores: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-fernandez-valdovinos-imputado-asociacion-criminal-coima: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-fernandez-valdovinos-ira-a-tacumbu-congelan-bienes: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:abc-2026-11-28-fernandez-valdovinos-preso-1490-extacumbu: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-fernandez-valdovinos-se-presenta-fiscalia: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-guia-practica-reclamos-fgd-deudas-bcp: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-lizarella-fondo-de-garantias-pagar-ahorristas: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:abc-2026-11-29-ministro-justicia-presos-extacumbu: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -365,6 +367,7 @@ None.
 - src:elnacional-2026-11-22-cancilleria: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:elnacional-2026-11-23-leak: source date 2026-11-23 is after the 2026-11-20 cutoff
 - src:elnacional-2026-11-27-abreu-no-imputado: source date 2026-11-27 is after the 2026-11-20 cutoff
+- src:elnacional-2026-11-29-bcp-balance-exclusion: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-21-csj: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -404,6 +407,7 @@ None.
 - src:lanacion-2026-11-27-rescate-ueno-cash-1-diciembre: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-28-fernandez-valdovinos-se-entrego-sede-policial: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-28-fondo-de-garantia-dispone-mas-de-usd-1000-millones: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:lanacion-2026-11-29-gobierno-fondo-trabajadores-grupo-vazquez: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
 - src:mediosdelestado-2026-11-27-ips-cobertura-trabajadores-grupo-vazquez: source date 2026-11-27 is after the 2026-11-20 cutoff
@@ -450,6 +454,7 @@ None.
 - src:ultimahora-2026-11-28-fernandez-valdovinos-ingreso-expenal-tacumbu: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-28-fiscalia-imputa-fernandez-valdovinos: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-28-menor-ingreso-fiscal-caso-ueno-nuevas-deudas: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-11-29-ahorristas-propuesta-de-ley: source date 2026-11-29 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -532,6 +537,11 @@ None.
 - bot:event:0079: date 2026-11-28 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0080: date 2026-11-28 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0081: date 2026-11-28 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0082: date 2026-11-28 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0083: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0084: date 2026-11-28 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0085: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0086: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
