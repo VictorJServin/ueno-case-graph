@@ -1,0 +1,163 @@
+{
+ "generated_at": "2026-11-30T12:48:00-08:00",
+ "dossier_version": "v3.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-11-30_1236.json",
+ "previous_run": "2026-11-30_0634",
+ "rows_added": {
+  "sources": [
+   "src:senado-2026-11-30-aconsejan-anticipo",
+   "src:ultimahora-2026-11-30-comision-mantiene-15m",
+   "src:senado-2026-11-30-sesion-extraordinaria",
+   "src:hoy-2026-11-30-senado-extraordinaria-bcp",
+   "src:abc-2026-11-30-accionistas-denuncia",
+   "src:telefuturo-2026-11-30-exfuncionarios-bcp-agrupacion",
+   "src:ultimahora-2026-11-30-jubilados-ips-movilizacion",
+   "src:lanacion-2026-11-30-diputados-analiza-ueno",
+   "src:ultimahora-2026-11-30-filizzola-dncp",
+   "src:abc-2026-11-30-comepar-gerente-prestamos-muar",
+   "src:hoy-2026-11-30-comepar-uniformes",
+   "src:hoy-2026-11-30-gustale-subgrupo",
+   "src:rdn-2026-11-30-britez-no-procesado",
+   "src:elnacional-2026-11-30-rivarola-intervenir-julio"
+  ],
+  "events": [
+   "bot:event:0101",
+   "bot:event:0102",
+   "bot:event:0103",
+   "bot:event:0104",
+   "bot:event:0105",
+   "bot:event:0106",
+   "bot:event:0107",
+   "bot:event:0108",
+   "bot:event:0109",
+   "bot:event:0110",
+   "bot:event:0111",
+   "bot:event:0112",
+   "bot:event:0113",
+   "bot:event:0114"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-OTH-49": [
+   "bot:event:0101",
+   "bot:event:0102"
+  ],
+  "C-OTH-37": [
+   "bot:event:0103",
+   "bot:event:0104"
+  ],
+  "C-LEG-59": [
+   "bot:event:0105"
+  ],
+  "C-LEG-60": [
+   "bot:event:0106"
+  ],
+  "C-IPS-15": [
+   "bot:event:0107"
+  ],
+  "C-OTH-52": [
+   "bot:event:0108"
+  ],
+  "C-OTH-53": [
+   "bot:event:0109"
+  ],
+  "C-PEN-41": [
+   "bot:event:0110",
+   "bot:event:0111"
+  ],
+  "C-DIR-15": [
+   "bot:event:0112"
+  ],
+  "C-IPS-13": [
+   "bot:event:0113"
+  ],
+  "C-CB-17": [
+   "bot:event:0114"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-42",
+   "reason": "single-outlet paywalled analysis restating the prosecution hypothesis (only lead paragraph readable) — Low per delivery policy"
+  },
+  {
+   "claim": "C-PUB-39",
+   "reason": "needs an entity row for the pensions superintendent / Superintendencia de Jubilaciones (party id not in VOCAB; entity rows held by the CI issue)"
+  },
+  {
+   "claim": "C-PUB-40",
+   "reason": "minor exposure detail self-reported by the entity head; no development"
+  },
+  {
+   "claim": "C-OTH-54",
+   "reason": "political context (Cartes–Alliana meeting); no ueno-specific development"
+  },
+  {
+   "claim": "C-LEG-58",
+   "reason": "only an extra source on detention conditions; no new judicial act"
+  },
+  {
+   "claim": "C-COL-33",
+   "reason": "restates the known 2 Dec deadline and lot tender; no new BCP act"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A Senate committee backed the advance for workers of ueno-linked firms (up to PYG 62 billion), keeping the cap at about PYG 15 million per worker.",
+   "es": "Una comisión del Senado respaldó el anticipo para trabajadores de firmas vinculadas a ueno (hasta G. 62.000 millones), manteniendo el tope en unos G. 15 millones por trabajador.",
+   "refs": [
+    "bot:event:0101",
+    "bot:event:0102"
+   ]
+  },
+  {
+   "en": "The Senate meets in extraordinary session on 1 December on four ueno-related bills and two central bank board confirmations.",
+   "es": "El Senado sesiona de forma extraordinaria el 1 de diciembre sobre cuatro proyectos vinculados a ueno y la confirmación de dos miembros del directorio del Banco Central.",
+   "refs": [
+    "bot:event:0103",
+    "bot:event:0104"
+   ]
+  },
+  {
+   "en": "ueno shareholders say they filed a criminal complaint as victims against the charged directors.",
+   "es": "Accionistas de ueno dicen haber presentado una denuncia penal como víctimas contra los directivos imputados.",
+   "refs": [
+    "bot:event:0105"
+   ]
+  },
+  {
+   "en": "Four former central bank officials remain held at the police special unit for now.",
+   "es": "Cuatro exfuncionarios del Banco Central siguen por ahora en la Agrupación Especializada.",
+   "refs": [
+    "bot:event:0106"
+   ]
+  },
+  {
+   "en": "A report cited by ABC lists ten ueno loans to Muar; Comepar issued a second denial.",
+   "es": "Un informe citado por ABC enumera diez préstamos de ueno a Muar; Comepar emitió un segundo desmentido.",
+   "refs": [
+    "bot:event:0110",
+    "bot:event:0111"
+   ]
+  },
+  {
+   "en": "IPS retirees demand restitution of about USD 620 million of pension funds at ueno.",
+   "es": "Jubilados del IPS exigen la restitución de unos USD 620 millones de fondos previsionales en ueno.",
+   "refs": [
+    "bot:event:0107"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PEN-42 not delivered: 5Días (paywalled) on the prosecutors' timeline of four Peña–Vázquez meetings at Mburuvichá Róga (6 Mar 2025 meeting → IPS award; 22 Mar share redemption; 3 Apr meeting) — single outlet; deliver if the charging document or a second outlet confirms?",
+  "C-LEG-59: the shareholders' lawyer also mentions 'two more board members who entered yesterday' — not identified; not delivered as fact.",
+  "C-OTH-49 worker-count conflict (3,860 Senate/Hoy/ÚH vs ~3,600 ABC/RDN vs ~4,000 Maidana) noted in the event detail only (facts are held by the CI issue).",
+  "C-DIR-15: NPY (X post citing AM 1080) says Gustale testifies Tue 1 Dec; El Independiente says no date — not delivered (social-only).",
+  "C-PUB-39 (pensions superintendent Griselda Figueredo resigned, per ÚH 27 Nov) held: no party id for her or the Superintendencia de Jubilaciones in VOCAB; add an entity on main?",
+  "C-LEG-60: Carvallo and Insfrán have no entity rows (validator error), so the row lists only González, Mora, Judge Legal and the BCP as parties; names remain in the text. Add entity rows on main?",
+  "C-PEN-41: relatives named by ABC (and the Wepa manager) are NOT named in the rows; please review."
+ ]
+}
