@@ -1,5 +1,70 @@
 [
  {
+  "executed_at": "2026-11-30T13:10:31-08:00",
+  "run": "2026-11-30_1236",
+  "data_to": "2026-11-30",
+  "input": {
+   "en": "Monitoring dossier v3.4, generated 30 Nov 2026 12:48 PT",
+   "es": "Dossier de monitoreo v3.4, generado el 30 Nov 2026 12:48 PT"
+  },
+  "counts": {
+   "events": 14,
+   "figures": 0,
+   "sources": 14
+  },
+  "items": [
+   {
+    "en": "A Senate committee backed the advance for workers of ueno-linked firms (up to PYG 62 billion), keeping the cap at about PYG 15 million per worker.",
+    "es": "Una comisión del Senado respaldó el anticipo para trabajadores de firmas vinculadas a ueno (hasta G. 62.000 millones), manteniendo el tope en unos G. 15 millones por trabajador.",
+    "refs": [
+     "bot:event:0101",
+     "bot:event:0102"
+    ]
+   },
+   {
+    "en": "The Senate meets in extraordinary session on 1 December on four ueno-related bills and two central bank board confirmations.",
+    "es": "El Senado sesiona de forma extraordinaria el 1 de diciembre sobre cuatro proyectos vinculados a ueno y la confirmación de dos miembros del directorio del Banco Central.",
+    "refs": [
+     "bot:event:0103",
+     "bot:event:0104"
+    ]
+   },
+   {
+    "en": "ueno shareholders say they filed a criminal complaint as victims against the charged directors.",
+    "es": "Accionistas de ueno dicen haber presentado una denuncia penal como víctimas contra los directivos imputados.",
+    "refs": [
+     "bot:event:0105"
+    ]
+   },
+   {
+    "en": "Four former central bank officials remain held at the police special unit for now.",
+    "es": "Cuatro exfuncionarios del Banco Central siguen por ahora en la Agrupación Especializada.",
+    "refs": [
+     "bot:event:0106"
+    ]
+   },
+   {
+    "en": "A report cited by ABC lists ten ueno loans to Muar; Comepar issued a second denial.",
+    "es": "Un informe citado por ABC enumera diez préstamos de ueno a Muar; Comepar emitió un segundo desmentido.",
+    "refs": [
+     "bot:event:0110",
+     "bot:event:0111"
+    ]
+   },
+   {
+    "en": "IPS retirees demand restitution of about USD 620 million of pension funds at ueno.",
+    "es": "Jubilados del IPS exigen la restitución de unos USD 620 millones de fondos previsionales en ueno.",
+    "refs": [
+     "bot:event:0107"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 7 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 7 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-30T07:11:10-08:00",
   "run": "2026-11-30_0634",
   "data_to": "2026-11-30",
