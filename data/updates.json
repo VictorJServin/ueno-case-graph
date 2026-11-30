@@ -1,5 +1,46 @@
 [
  {
+  "executed_at": "2026-11-29T19:09:38-08:00",
+  "run": "2026-11-29_1844",
+  "data_to": "2026-11-29",
+  "input": {
+   "en": "Monitoring dossier v3.2, generated 29 Nov 2026 18:44 PT",
+   "es": "Dossier de monitoreo v3.2, generado el 29 Nov 2026 18:44 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "The central bank starts closing ueno's exclusion balance and tendering deposit lots; about 1,000 depositors would be served first, up to PYG 5 billion each.",
+    "es": "El Banco Central comienza a cerrar el balance de exclusión de ueno y a licitar lotes de depósitos; unos 1.000 depositantes serían atendidos primero, hasta G. 5.000 millones cada uno.",
+    "refs": [
+     "bot:event:0088"
+    ]
+   },
+   {
+    "en": "Itaipú's acting director says he approved ueno's enablement on advisers' advice and orders two internal audits.",
+    "es": "El director interino de Itaipú dice que aprobó la habilitación de ueno con el aval de asesores y ordena dos auditorías internas.",
+    "refs": [
+     "bot:event:0087"
+    ]
+   },
+   {
+    "en": "A deputy asks President Alliana to act against the heads of public bodies that placed funds in ueno.",
+    "es": "Un diputado pide al presidente Alliana actuar contra las autoridades de entes públicos que colocaron fondos en ueno.",
+    "refs": [
+     "bot:event:0089"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-29T13:09:19-08:00",
   "run": "2026-11-29_1236",
   "data_to": "2026-11-29",

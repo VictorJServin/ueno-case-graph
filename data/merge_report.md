@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 86 | 0 |
+| bot.events.jsonl | 89 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 92 | 0 |
+| bot.sources.jsonl | 95 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -347,6 +347,7 @@ None.
 - src:abc-2026-11-28-fernandez-valdovinos-se-presenta-fiscalia: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-guia-practica-reclamos-fgd-deudas-bcp: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:abc-2026-11-28-lizarella-fondo-de-garantias-pagar-ahorristas: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:abc-2026-11-29-itaipu-zarate-auditorias: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:abc-2026-11-29-ministro-justicia-presos-extacumbu: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -407,6 +408,8 @@ None.
 - src:lanacion-2026-11-27-rescate-ueno-cash-1-diciembre: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-28-fernandez-valdovinos-se-entrego-sede-policial: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-28-fondo-de-garantia-dispone-mas-de-usd-1000-millones: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:lanacion-2026-11-29-bcp-inicia-este-lunes-transferir-depositos: source date 2026-11-29 is after the 2026-11-20 cutoff
+- src:lanacion-2026-11-29-diputado-reclama-investigar-depositos: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-29-gobierno-fondo-trabajadores-grupo-vazquez: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -542,6 +545,9 @@ None.
 - bot:event:0084: date 2026-11-28 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0085: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0086: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0087: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0088: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0089: date 2026-11-29 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

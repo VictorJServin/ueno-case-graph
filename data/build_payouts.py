@@ -13,7 +13,7 @@ for f in glob.glob(os.path.join(HERE, "raw", "*.jsonl")):
 def T(en, es): return {"en": en, "es": es}
 C = "chrono:event:%04d"; D4 = "dos4:event:%04d"; D5 = "dos5:event:%04d"
 P = {
- "as_of": "2026-11-26",
+ "as_of": "2026-11-29",
  "disclaimer": T("This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
                  "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."),
  "status": [
@@ -51,6 +51,7 @@ P = {
   {"d": "2026-11-20", "s": "done", "t": T("88% of earmarked funds disbursed; 3,975 certificates pending", "88% de los fondos previstos desembolsados; 3.975 CDA pendientes"), "refs": [D4 % 9]},
   {"d": "2026-11-22", "s": "done", "t": T("BCP: the advance is complete; 97% of depositors covered", "BCP: el adelanto está completo; 97% de los depositantes cubiertos"), "refs": [D5 % 19]},
   {"d": "2026-11-26", "s": "done", "t": T("BCP announces a transfer of assets and deposits to other banks, expected to start the following week, capped at up to G. 2,000 or 5,000 million per client, without new guarantee-fund payouts", "El BCP anuncia una transferencia de activos y depósitos a otros bancos, prevista para la semana siguiente, con tope de hasta G. 2.000 o 5.000 millones por cliente, sin nuevos desembolsos del Fondo de Garantía"), "refs": ["bot:event:0031"]},
+  {"d": "2026-11-29", "s": "done", "t": T("La Nación: from Monday 30 Nov the BCP expects to conclude the exclusion balance and tender lots of deposits to other banks; about 1,000 depositors in the first operation, up to G. 5,000 million per client depending on asset valuation; depositors need not take any step, and the exact closing date has not been officially announced", "La Nación: desde el lunes 30 nov el BCP prevé concluir el balance de exclusión y licitar lotes de depósitos a otros bancos; unos 1.000 depositantes en la primera operación, hasta G. 5.000 millones por cliente según la valoración de los activos; los ahorristas no deben hacer trámites, y la fecha exacta de cierre no fue anunciada oficialmente"), "refs": ["bot:event:0088"]},
   {"d": "2026-12-02", "s": "next", "t": T("Extension ends: exclusion balance and tender of lots to other banks", "Vence la prórroga: balance de exclusión y licitación de lotes a otros bancos"), "refs": [D5 % 13]},
   {"d": None, "s": "unknown", "t": T("Payment of the remaining 35 wages, or transfer of deposits to a buying bank", "Pago de los 35 salarios restantes, o traspaso de los depósitos a un banco comprador"), "refs": [D5 % 13]},
   {"d": None, "s": "unknown", "t": T("Any recovery above the cap, for institutions and for bondholders", "Cualquier recuperación por encima del tope, para instituciones y para bonistas"), "refs": [D5 % 51]},
