@@ -1,5 +1,69 @@
 [
  {
+  "executed_at": "2026-11-30T07:11:10-08:00",
+  "run": "2026-11-30_0634",
+  "data_to": "2026-11-30",
+  "input": {
+   "en": "Monitoring dossier v3.3, generated 30 Nov 2026 06:49 PT",
+   "es": "Dossier de monitoreo v3.3, generado el 30 Nov 2026 06:49 PT"
+  },
+  "counts": {
+   "events": 11,
+   "figures": 0,
+   "sources": 11
+  },
+  "items": [
+   {
+    "en": "A central bank director says ueno deposits will move to other banks by tender this week, up to PYG 1 billion in the first round; the guarantee balance is due 2 December.",
+    "es": "Un director del Banco Central dice que los depósitos de ueno pasarán a otros bancos por licitación esta semana, hasta G. 1.000 millones en la primera ronda; el saldo de la garantía vence el 2 de diciembre.",
+    "refs": [
+     "bot:event:0092",
+     "bot:event:0093"
+    ]
+   },
+   {
+    "en": "The lawyer of former ueno president Gustale says he is preparing a statement for prosecutors.",
+    "es": "El abogado del expresidente de ueno Gustale dice que prepara una declaración ante la Fiscalía.",
+    "refs": [
+     "bot:event:0090"
+    ]
+   },
+   {
+    "en": "A central bank director says ueno should have been placed under intervention on 6 July 2026.",
+    "es": "Un director del Banco Central dice que ueno debió ser intervenido el 6 de julio de 2026.",
+    "refs": [
+     "bot:event:0091"
+    ]
+   },
+   {
+    "en": "Bank records reportedly show a state food supplier paid an instalment of Muar's ueno loan; the supplier denies it.",
+    "es": "Registros bancarios mostrarían que una proveedora estatal pagó una cuota del préstamo de Muar en ueno; la empresa lo niega.",
+    "refs": [
+     "bot:event:0096",
+     "bot:event:0097"
+    ]
+   },
+   {
+    "en": "The social security institute disputes the central bank's reading and will fight to recover over USD 516 million.",
+    "es": "El IPS discrepa de la interpretación del Banco Central y defenderá la recuperación de más de USD 516 millones.",
+    "refs": [
+     "bot:event:0094"
+    ]
+   },
+   {
+    "en": "Hungary's OTP Bank denies paying football official Domínguez over its ueno investment.",
+    "es": "El banco húngaro OTP niega haber pagado al dirigente Domínguez por su inversión en ueno.",
+    "refs": [
+     "bot:event:0099"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-29T19:09:38-08:00",
   "run": "2026-11-29_1844",
   "data_to": "2026-11-29",

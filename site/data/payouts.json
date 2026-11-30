@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -366,6 +366,28 @@
    },
    "refs": [
     "bot:event:0088"
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "s": "done",
+   "t": {
+    "en": "La Nación: BCP director Rivarola says the deposits move to other banks through a tender; depositors could be notified by a receiving bank on Wednesday 2 or Thursday 3 Dec; the aim is to return up to G. 1,000 million per depositor in the first process, possibly G. 4,000 to 5,000 million depending on the bidding. This differs from the caps of G. 2,000 and 5,000 million reported on 26 Nov",
+    "es": "La Nación: el director del BCP Rivarola dice que los depósitos pasarán a otros bancos mediante una licitación; los depositantes podrían recibir la notificación de una entidad receptora el miércoles 2 o el jueves 3 dic; la idea es devolver hasta G. 1.000 millones por depositante en el primer proceso, y posiblemente G. 4.000 a 5.000 millones según la competencia entre entidades. Difiere de los topes de G. 2.000 y 5.000 millones informados el 26 nov"
+   },
+   "refs": [
+    "bot:event:0092"
+   ]
+  },
+  {
+   "d": "2026-11-30",
+   "s": "done",
+   "t": {
+    "en": "ABC Color: the extended deadline to pay the remaining 35 minimum wages of the guarantee falls on Wednesday 2 Dec; about 1,160 savers are pending",
+    "es": "ABC Color: el plazo extendido para pagar el saldo de 35 salarios mínimos de la garantía se cumple el miércoles 2 dic; quedan pendientes cerca de 1.160 ahorristas"
+   },
+   "refs": [
+    "bot:event:0093"
    ]
   },
   {
