@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 114 | 0 |
+| bot.events.jsonl | 120 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 120 | 0 |
+| bot.sources.jsonl | 126 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -352,6 +352,8 @@ None.
 - src:abc-2026-11-30-accionistas-denuncia: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:abc-2026-11-30-comepar-gerente-prestamos-muar: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:abc-2026-11-30-luz-verde-transferir-depositos: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:abc-2026-11-30-maidana-dictamen-senabico: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:abc-2026-11-30-miguel-vazquez-hablara: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -475,14 +477,18 @@ None.
 - src:ultimahora-2026-11-28-fiscalia-imputa-fernandez-valdovinos: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-28-menor-ingreso-fiscal-caso-ueno-nuevas-deudas: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-29-ahorristas-propuesta-de-ley: source date 2026-11-29 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-11-30-bcp-extiende-exoneracion: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-britez-no-esta-procesado: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-11-30-comision-directorio-bcp: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-comision-mantiene-15m: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-datos-biometricos-eliminados: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-duplicar-anticipo-trabajadores: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-filizzola-dncp: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-gustale-prepara-declaracion: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-jubilados-ips-movilizacion: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-11-30-nakayama-rechaza-acuerdo-zarate: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-rivarola-debio-intervenir: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-11-30-zarate-lista-espera: source date 2026-11-30 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -598,6 +604,12 @@ None.
 - bot:event:0112: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0113: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0114: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0115: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0116: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0117: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0118: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0119: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0120: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

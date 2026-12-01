@@ -1,5 +1,61 @@
 [
  {
+  "executed_at": "2026-11-30T19:09:03-08:00",
+  "run": "2026-11-30_1836",
+  "data_to": "2026-11-30",
+  "input": {
+   "en": "Monitoring dossier v3.5, generated 30 Nov 2026 18:47 PT",
+   "es": "Dossier de monitoreo v3.5, generado el 30 Nov 2026 18:47 PT"
+  },
+  "counts": {
+   "events": 6,
+   "figures": 0,
+   "sources": 6
+  },
+  "items": [
+   {
+    "en": "The central bank extended the late-interest exemption on ueno debts to 18 December; payment channels are still closed.",
+    "es": "El Banco Central extendió hasta el 18 de diciembre la exoneración de intereses moratorios por deudas con ueno; los canales de pago siguen cerrados.",
+    "refs": [
+     "bot:event:0115"
+    ]
+   },
+   {
+    "en": "Miguel Vázquez's lawyer says he will give a statement to prosecutors without blaming third parties.",
+    "es": "El abogado de Miguel Vázquez dice que declarará ante la Fiscalía sin acusar a terceros.",
+    "refs": [
+     "bot:event:0116"
+    ]
+   },
+   {
+    "en": "A Senate committee unanimously backed two nominees to complete the central bank board.",
+    "es": "Una comisión del Senado respaldó por unanimidad a dos candidatos para completar el directorio del Banco Central.",
+    "refs": [
+     "bot:event:0117"
+    ]
+   },
+   {
+    "en": "The Senate hearing on Itaipú's acting director was postponed, and an opposition senator said he will not back him.",
+    "es": "Se postergó la audiencia del Senado sobre el director interino de Itaipú y un senador opositor dijo que no lo apoyará.",
+    "refs": [
+     "bot:event:0118",
+     "bot:event:0119"
+    ]
+   },
+   {
+    "en": "A Senate committee unanimously backed the workers' advance and a reform of the seized-assets law for the 1 December session.",
+    "es": "Una comisión del Senado respaldó por unanimidad el anticipo a trabajadores y una reforma de la ley de Senabico para la sesión del 1 de diciembre.",
+    "refs": [
+     "bot:event:0120"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-30T13:10:31-08:00",
   "run": "2026-11-30_1236",
   "data_to": "2026-11-30",
