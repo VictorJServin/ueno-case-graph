@@ -45,6 +45,8 @@ Things a human should review. The builder never merges two different ids on its 
 | edit.entity_merges.jsonl | 6 | 0 |
 | edit.verified.jsonl | 360 | 0 |
 | fix.entities.jsonl | 1 | 0 |
+| gus.events.jsonl | 42 | 0 |
+| gus.sources.jsonl | 30 | 0 |
 | mm.opinions.jsonl | 19 | 0 |
 | mm.sources.jsonl | 1 | 0 |
 | press.entities.jsonl | 124 | 0 |
@@ -385,6 +387,36 @@ None.
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-rolon-onu: source date 2026-11-21 is after the 2026-11-20 cutoff
+- src:gustale-acta-p01: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p15: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p17: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p18: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p19: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p20: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p21: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p22: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p23: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p24: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p25: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p26: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p27: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p28: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p29: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p30: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p31: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p33: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p34: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p35: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p36: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p37: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p38: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p39: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p40: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p41: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p44: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p45: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p47: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:gustale-acta-p48: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:hoy-2026-11-21-228: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:hoy-2026-11-21-fiscales-rolon: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:hoy-2026-11-22-97: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -686,6 +718,26 @@ None.
 - dos6:event:0025: date 2026-11-24 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos6:event:0026: date 2026-11-24 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos6:event:0027: date 2026-11-24 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0001: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0010: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0012: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0013: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0014: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0015: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0016: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0017: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0018: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0021: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0023: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0025: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0027: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0028: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0029: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0030: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0038: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0039: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0040: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- gus:event:0041: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - web:event:0004: date 2026-11-23 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:fact:0001: date 2026-11-25 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:fact:0002: date 2026-11-25 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
@@ -732,6 +784,7 @@ None.
 - loans press:loan:0005, press:loan:0028, press:loan:0037 look like the same operation (org:la-tropa-fletes, USD 10000000, 2026-06-11) reported in several rows of the regulator voice: do not add them up
 - loans press:loan:0009, press:loan:0057 look like the same operation (org:satec, USD 20000000, 2026-06-15) reported in several rows of the regulator voice: do not add them up
 - source src:acta-p24 is not cited by any row
+- source src:gustale-acta-p48 is not cited by any row
 
 ## Loader warnings
 

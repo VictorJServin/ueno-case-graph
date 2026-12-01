@@ -1,0 +1,852 @@
+{
+ "as_of": "2026-12-01",
+ "records": {
+  "rey": {
+   "name": "Julio Rey",
+   "role_en": "Former Ueno Bank director (board member until July 2026), reported as the bank's former vice-president; by his own account, Operations Director of Grupo Vázquez.",
+   "role_es": "Exdirector de Ueno Bank (miembro del directorio hasta julio de 2026), señalado como exvicepresidente del banco; según su propia versión, Director Operativo del Grupo Vázquez.",
+   "doc_en": "Acta de Declaración Indagatoria, Case 89/2026, dated 4 November 2026 (24 pages; his statement on pp. 19-24). The press dates the statement to 18 November 2026.",
+   "doc_es": "Acta de Declaración Indagatoria, Causa 89/2026, fechada el 4 de noviembre de 2026 (24 páginas; su declaración en pp. 19-24). La prensa fecha la declaración el 18 de noviembre de 2026.",
+   "status_en": "Charged in Case 89/2026; presumed innocent.",
+   "status_es": "Imputado en la Causa 89/2026; rige la presunción de inocencia."
+  },
+  "gustale": {
+   "name": "Juan Manuel Gustale",
+   "role_en": "Former president of the board of Ueno Bank (board member 2025-2026 per the prosecution), until his announced resignation at the end of October 2026.",
+   "role_es": "Expresidente del directorio de Ueno Bank (miembro del directorio en 2025-2026 según la Fiscalía), hasta su renuncia anunciada a fines de octubre de 2026.",
+   "doc_en": "Acta de Declaración Indagatoria, Case 89/2026, dated 1 December 2026 (48 pages; his statement on pp. 15-44, his hand-drawn diagram on p. 45 and a directors' note of 19 June 2026 on pp. 47-48).",
+   "doc_es": "Acta de Declaración Indagatoria, Causa 89/2026, fechada el 1 de diciembre de 2026 (48 páginas; su declaración en pp. 15-44, su diagrama manuscrito en p. 45 y una nota de directores del 19 de junio de 2026 en pp. 47-48).",
+   "status_en": "Charged in Case 89/2026; presumed innocent.",
+   "status_es": "Imputado en la Causa 89/2026; rige la presunción de inocencia."
+  }
+ },
+ "topics": [
+  {
+   "id": "t01",
+   "title_en": "Who conceived and ran the scheme",
+   "title_es": "Quién ideó y manejó el esquema",
+   "relation": "contradict",
+   "note_en": "Rey describes Vázquez as the top decision-maker and traces the questioned 'facilities' to a BCP-approved plan prepared under Diego Duarte. Gustale says Rey and Torres designed and ran the scheme under pressure from Vázquez, that Rey admitted this to him, and that Duarte did not know of it.",
+   "note_es": "Rey describe a Vázquez como el máximo decisor y remonta las 'facilidades' cuestionadas a un plan aprobado por el BCP y preparado bajo Diego Duarte. Gustale dice que Rey y Torres idearon y manejaron el esquema bajo presión de Vázquez, que Rey se lo admitió y que Duarte no lo conocía.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says Miguel Vázquez was the main head and top decision-maker of the bank's board and of the group.",
+      "es": "Rey dice que Miguel Vázquez era la cabeza principal y el máximo decisor del directorio del banco y del grupo.",
+      "page": "p. 21",
+      "quote": "la cabeza principal y el máximo decisor",
+      "refs": [
+       "rec:role:0027"
+      ]
+     },
+     {
+      "en": "Rey says the 20-year feasibility plan approved by the BCP in mid-2024, prepared under Diego Duarte, already contained the 'facilities' now questioned, including constant transactions among related companies.",
+      "es": "Rey dice que el plan de factibilidad a 20 años aprobado por el BCP a mediados de 2024, preparado bajo Diego Duarte, ya contenía las 'facilidades' hoy cuestionadas, incluidas transacciones constantes entre vinculadas.",
+      "page": "p. 20",
+      "quote": "",
+      "refs": [
+       "rec:event:0044",
+       "rec:role:0020"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Rey, Torres and their team planned and ran the scheme with the pressure and consent of Vázquez, using companies with nominee owners.",
+      "es": "Gustale dice que Rey, Torres y su equipo planificaron y ejecutaron el esquema con la presión y anuencia de Vázquez, usando sociedades con dueños de fachada.",
+      "page": "p. 30",
+      "quote": "Se crearon o se usaron sociedades que controlaban administrativa y financieramente",
+      "refs": [
+       "gus:event:0025"
+      ]
+     },
+     {
+      "en": "Gustale says Rey visited him at home, admitted the scheme, apologised, and said it was devised at Vázquez's request; he says Rey called himself its ideologue and executor.",
+      "es": "Gustale dice que Rey lo visitó en su casa, admitió el esquema, le pidió disculpas y le dijo que se ideó por pedido de Vázquez; afirma que Rey se reconoció ideólogo y ejecutor.",
+      "page": "pp. 18, 22",
+      "quote": "",
+      "refs": [
+       "gus:event:0005",
+       "gus:event:0012"
+      ]
+     },
+     {
+      "en": "Gustale says he, Duarte and Gómez Abente did not know the nature or scope of the loans until June 2026.",
+      "es": "Gustale dice que él, Duarte y Gómez Abente no conocían la naturaleza ni el alcance de los préstamos hasta junio de 2026.",
+      "page": "p. 15",
+      "quote": "",
+      "refs": [
+       "gus:event:0002"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t02",
+   "title_en": "What the board knew and approved",
+   "title_es": "Qué sabía y aprobó el directorio",
+   "relation": "only_gustale",
+   "note_en": "Gustale's defence rests on the difference between the initial approvals he signed and the later overdrafts and transfers. The statement rows from Rey's record do not address what the other directors knew or signed.",
+   "note_es": "La defensa de Gustale se apoya en la diferencia entre las aprobaciones iniciales que firmó y los sobregiros y transferencias posteriores. Las filas de la declaración de Rey no abordan qué sabían o firmaron los demás directores.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says he approved loans on 'decision sheets' carrying favourable recommendations from the commercial and risk areas, and that amounts later grew through overdrafts and extra disbursements the board did not approve.",
+      "es": "Gustale dice que aprobaba créditos sobre 'hojas de decisión' con recomendaciones favorables de las áreas comercial y de riesgos, y que los montos crecieron luego con sobregiros y desembolsos que el directorio no aprobó.",
+      "page": "pp. 23-24",
+      "quote": "Aumentaban con desembolsos suplementarios o sobregiros que ya no aprobábamos",
+      "refs": [
+       "gus:event:0014"
+      ]
+     },
+     {
+      "en": "Gustale says he recalls signing initial credit lines for several of the borrowers but denies that his signature extends to later amounts or destinations.",
+      "es": "Gustale dice recordar haber firmado líneas iniciales para varias prestatarias, pero niega que su firma se extienda a montos o destinos posteriores.",
+      "page": "pp. 25-26",
+      "quote": "",
+      "refs": [
+       "gus:event:0018"
+      ]
+     },
+     {
+      "en": "Gustale says that as president he had a governance role only, with no access to the bank's system or accounts and no power to authorise payments.",
+      "es": "Gustale dice que como presidente tenía solo un rol de gobierno corporativo, sin acceso al sistema ni a las cuentas y sin poder autorizar pagos.",
+      "page": "p. 21",
+      "quote": "",
+      "refs": [
+       "gus:event:0010"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t03",
+   "title_en": "Rey's own role",
+   "title_es": "El rol del propio Rey",
+   "relation": "contradict",
+   "note_en": "Rey describes himself as the group's operations director and not the bank's. Gustale describes Rey as the group's CEO who controlled the bank's finance, operations, accounting and risk areas.",
+   "note_es": "Rey se describe como director de operaciones del grupo y no del banco. Gustale describe a Rey como CEO del grupo que controlaba las áreas de finanzas, operaciones, contabilidad y riesgos del banco.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says he was Operations Director of Grupo Vázquez, covering about 33 business units, and was not the bank's operations director.",
+      "es": "Rey dice que era Director Operativo del Grupo Vázquez, con unas 33 unidades de negocio, y que no era director de operaciones del banco.",
+      "page": "p. 21",
+      "quote": "",
+      "refs": [
+       "rec:role:0025"
+      ]
+     },
+     {
+      "en": "Rey says he sat on the boards of Financiera Ueno, Visión Banco and Ueno Bank between 2021 and July 2026.",
+      "es": "Rey dice que integró los directorios de Financiera Ueno, Visión Banco y Ueno Bank entre 2021 y julio de 2026.",
+      "page": "pp. 20, 23",
+      "quote": "",
+      "refs": [
+       "rec:role:0026"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Rey was the CEO and Torres the CFO of Grupo Vázquez, with transversal control over all its companies, according to what director Carlos Impagliatelli also told him.",
+      "es": "Gustale dice que Rey era el CEO y Torres la CFO del Grupo Vázquez, con control transversal sobre todas sus empresas, según también le dijo el director Carlos Impagliatelli.",
+      "page": "p. 20",
+      "quote": "Julio Rey, como CEO del Grupo Vázquez y Mariana Torres, como CFO",
+      "refs": [
+       "gus:event:0009"
+      ]
+     },
+     {
+      "en": "Gustale says Rey led the bank's finance, operations, accounting, risk and administration with great secrecy, and with Torres and Vázquez ran each month-end close.",
+      "es": "Gustale dice que Rey lideraba finanzas, operaciones, contabilidad, riesgos y administración del banco con mucho hermetismo, y con Torres y Vázquez manejaba cada cierre mensual.",
+      "page": "pp. 21-22",
+      "quote": "",
+      "refs": [
+       "gus:event:0011",
+       "gus:event:0012"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t04",
+   "title_en": "Role of Miguel Vázquez",
+   "title_es": "El rol de Miguel Vázquez",
+   "relation": "partial",
+   "note_en": "Both put Vázquez at the top. Rey calls him the top decision-maker; Gustale says Vázquez delegated operations to Rey and Torres and pressed them for results, and that Vázquez himself denies knowing the details.",
+   "note_es": "Ambos ubican a Vázquez en la cima. Rey lo llama máximo decisor; Gustale dice que Vázquez delegaba la operativa en Rey y Torres y los presionaba por resultados, y que el propio Vázquez niega conocer los detalles.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says Vázquez was the main head and top decision-maker of the bank's board and the group.",
+      "es": "Rey dice que Vázquez era la cabeza principal y el máximo decisor del directorio del banco y del grupo.",
+      "page": "p. 21",
+      "quote": "",
+      "refs": [
+       "rec:role:0027"
+      ]
+     },
+     {
+      "en": "Rey says that after the July 2026 separation Vázquez was the only person who remained a director of both the bank and the group.",
+      "es": "Rey dice que tras la separación de julio de 2026 Vázquez fue el único que siguió como director del banco y del grupo.",
+      "page": "p. 23",
+      "quote": "",
+      "refs": [
+       "rec:role:0028"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Vázquez told him he had delegated all operations to Rey and Torres, first defended Rey, and later blamed Torres.",
+      "es": "Gustale dice que Vázquez le dijo que delegaba toda la operativa en Rey y Torres, primero defendió a Rey y luego culpó a Torres.",
+      "page": "pp. 18-19",
+      "quote": "",
+      "refs": [
+       "gus:event:0007"
+      ]
+     },
+     {
+      "en": "Gustale says Vázquez always maintained he knew nothing, but admitted pushing staff to do 'whatever is necessary' to meet targets.",
+      "es": "Gustale dice que Vázquez siempre sostuvo que no sabía nada, pero admitió instar a hacer 'lo que sea necesario' para cumplir metas.",
+      "page": "p. 33",
+      "quote": "Miguel Vázquez siempre sostuvo que no sabía nada",
+      "refs": [
+       "gus:event:0029"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t05",
+   "title_en": "Role of Mariana Torres",
+   "title_es": "El rol de Mariana Torres",
+   "relation": "partial",
+   "note_en": "Both describe Torres as the group's finance chief. Gustale adds that she co-ran the scheme with Rey and took decisions without the board; the statement rows from Rey's record describe her title, her departure from the board and her receipt of the 'Delirio colectivo' email.",
+   "note_es": "Ambos describen a Torres como responsable financiera del grupo. Gustale agrega que manejó el esquema junto a Rey y tomó decisiones sin el directorio; las filas de la declaración de Rey describen su cargo, su salida del directorio y la recepción del correo 'Delirio colectivo'.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says Torres was Finance Director of the whole group and left the bank's board in the July 2026 separation of posts.",
+      "es": "Rey dice que Torres era Directora de Finanzas de todo el grupo y que dejó el directorio del banco en la separación de cargos de julio de 2026.",
+      "page": "pp. 21, 23",
+      "quote": "",
+      "refs": [
+       "rec:role:0023",
+       "rec:event:0066"
+      ]
+     },
+     {
+      "en": "Rey says the October 2025 'Delirio colectivo' email on the bank's real liquidity was addressed to Torres and to him.",
+      "es": "Rey dice que el correo 'Delirio colectivo' de octubre de 2025 sobre la liquidez real del banco iba dirigido a Torres y a él.",
+      "page": "p. 21",
+      "quote": "",
+      "refs": [
+       "rec:event:0056"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Torres, as group CFO, brought the list of about ten borrowers to the board in June 2026 and later argued they were no longer related parties.",
+      "es": "Gustale dice que Torres, como CFO del grupo, llevó al directorio en junio de 2026 la lista de unas diez prestatarias y luego sostuvo que ya no eran vinculadas.",
+      "page": "pp. 17, 30-31",
+      "quote": "",
+      "refs": [
+       "gus:event:0003",
+       "gus:event:0026"
+      ]
+     },
+     {
+      "en": "Gustale says Torres, with Rey, moved more than USD 100 million into Wepa and Upay and raised a credit-card fee without board approval.",
+      "es": "Gustale dice que Torres, con Rey, destinó más de USD 100 millones a Wepa y Upay y subió una comisión de tarjetas sin aprobación del directorio.",
+      "page": "pp. 28-29",
+      "quote": "",
+      "refs": [
+       "gus:event:0022",
+       "gus:event:0024"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t06",
+   "title_en": "The 'delinked' companies and who controlled them",
+   "title_es": "Las empresas 'desvinculadas' y quién las controlaba",
+   "relation": "only_gustale",
+   "note_en": "Gustale describes who decided to treat the borrowers as unrelated and who ran them. The statement rows from Rey's record do not address the delinking.",
+   "note_es": "Gustale describe quién decidió tratar a las prestatarias como no vinculadas y quién las manejaba. Las filas de la declaración de Rey no abordan la desvinculación.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Rey and Torres decided on their own, in 2026, to treat Mowi, Hendy, Office Design, Aimé and Tuiu as unrelated because they had been 'sold', and he calls that view untenable under the banking law.",
+      "es": "Gustale dice que Rey y Torres decidieron por su cuenta, en 2026, tratar a Mowi, Hendy, Office Design, Aimé y Tuiu como no vinculadas porque habían sido 'vendidas', y califica esa postura de insostenible según la ley de bancos.",
+      "page": "pp. 30-31",
+      "quote": "Esa interpretación es insostenible a la luz de los artículos 46",
+      "refs": [
+       "gus:event:0026"
+      ]
+     },
+     {
+      "en": "Gustale says the companies had nominee shareholders and directors and were in practice instruments of Rey and Torres.",
+      "es": "Gustale dice que las empresas tenían accionistas y directores de fachada y eran en la práctica instrumentos de Rey y Torres.",
+      "page": "p. 30",
+      "quote": "",
+      "refs": [
+       "gus:event:0025"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t07",
+   "title_en": "Where the money went",
+   "title_es": "Adónde fue el dinero",
+   "relation": "agree",
+   "note_en": "Both say the loan money was used to cover the bank's own running costs, largely through ITTI (customer cashback, technology, staff). Gustale presents this as what Rey and Torres told him. The figures differ in kind: Rey gives about USD 900 million of loans used to defer expenses; Gustale says the board was first told of about USD 300 million of questionable loans.",
+   "note_es": "Ambos dicen que el dinero de los créditos se usó para cubrir costos propios del banco, en buena parte a través de ITTI (reintegros, tecnología, personal). Gustale lo presenta como lo que Rey y Torres le dijeron. Las cifras son de distinto tipo: Rey habla de unos USD 900 millones en créditos para diferir gastos; Gustale dice que al directorio se le habló primero de unos USD 300 millones en créditos cuestionables.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says about USD 900 million of related and unrelated loans were used to defer expenses, about USD 300 million of them for customer cashback and about USD 300 million for technology and other costs.",
+      "es": "Rey dice que unos USD 900 millones en créditos a vinculadas y no vinculadas se usaron para diferir gastos, unos USD 300 millones en reintegros y unos USD 300 millones en tecnología y otros.",
+      "page": "p. 22",
+      "quote": "unos novecientos millones de dólares",
+      "refs": [
+       "rec:flow:0075"
+      ]
+     },
+     {
+      "en": "Rey says the bank's staff and technology costs at ITTI were funded by related companies selling property and software to the bank.",
+      "es": "Rey dice que los gastos de personal y tecnología del banco en ITTI se financiaban con ventas de inmuebles y software de las vinculadas al banco.",
+      "page": "p. 22",
+      "quote": "",
+      "refs": [
+       "rec:flow:0074"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Rey and Torres told the directors the money paid services, staff, licences, cashback and bank costs, and bought Visión Banco's legacy portfolio.",
+      "es": "Gustale dice que Rey y Torres explicaron a los directores que el dinero pagó servicios, personal, licencias, reintegros y costos del banco, y compró la cartera heredada de Visión Banco.",
+      "page": "p. 17",
+      "quote": "eran desembolsados por terceros para no castigar el balance",
+      "refs": [
+       "gus:event:0004"
+      ]
+     },
+     {
+      "en": "Gustale says ITTI acted as a cost centre that paid salaries, licences, sponsorships and cashback for the bank and loss-making group units.",
+      "es": "Gustale dice que ITTI funcionaba como centro de costos que pagaba salarios, licencias, auspicios y reintegros del banco y de unidades deficitarias del grupo.",
+      "page": "pp. 31-33",
+      "quote": "",
+      "refs": [
+       "gus:event:0027"
+      ]
+     },
+     {
+      "en": "Gustale says Rey told him nobody kept the money: it paid sponsorships, about USD 10 million a month of cashback and USD 15 to 20 million a month of group salaries.",
+      "es": "Gustale dice que Rey le contó que nadie se quedó con el dinero: pagó auspicios, unos USD 10 millones mensuales en reintegros y entre USD 15 y 20 millones mensuales en salarios del grupo.",
+      "page": "p. 34",
+      "quote": "",
+      "refs": [
+       "gus:event:0030"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t08",
+   "title_en": "Vinanzas and the Visión Banco legacy portfolio",
+   "title_es": "Vinanzas y la cartera heredada de Visión Banco",
+   "relation": "partial",
+   "note_en": "Both refer to the 20-year plan the BCP approved in 2024. Rey says the plan itself contained the questioned facilities; Gustale says Vinanzas used money raised from the borrowers to buy the deferred Visión portfolio early, without the other directors' knowledge.",
+   "note_es": "Ambos mencionan el plan a 20 años aprobado por el BCP en 2024. Rey dice que el propio plan contenía las facilidades cuestionadas; Gustale dice que Vinanzas usó dinero obtenido de las prestatarias para comprar anticipadamente la cartera diferida de Visión, sin conocimiento de los demás directores.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says the 20-year feasibility plan approved by the BCP contained the facilities now questioned, including constant transactions among related companies.",
+      "es": "Rey dice que el plan de factibilidad a 20 años aprobado por el BCP contenía las facilidades hoy cuestionadas, incluidas transacciones constantes entre vinculadas.",
+      "page": "p. 20",
+      "quote": "",
+      "refs": [
+       "rec:event:0044"
+      ]
+     },
+     {
+      "en": "Rey says Visión Banco was bought around January 2024 and absorbed by July 2024.",
+      "es": "Rey dice que Visión Banco se compró hacia enero de 2024 y se absorbió en julio de 2024.",
+      "page": "p. 20",
+      "quote": "",
+      "refs": [
+       "rec:event:0043",
+       "rec:event:0045"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Vinanzas issued fixed-income instruments to the borrowers and used the cash to buy Visión Banco's legacy loans, deferred over 20 years under the 2024 plan.",
+      "es": "Gustale dice que Vinanzas emitía instrumentos de renta fija a las prestatarias y con esa caja compraba la cartera heredada de Visión Banco, diferida a 20 años por el plan de 2024.",
+      "page": "p. 33",
+      "quote": "Plan de Factibilidad que el Directorio del BCP aprobó en 2024",
+      "refs": [
+       "gus:event:0028"
+      ]
+     },
+     {
+      "en": "Gustale says part of the Nuevo Mundo, GSR and Grupo Berilo loans ended up in Vinanzas for that purpose.",
+      "es": "Gustale dice que parte de los créditos de Nuevo Mundo, GSR y Grupo Berilo terminó en Vinanzas con ese fin.",
+      "page": "pp. 27-28",
+      "quote": "",
+      "refs": [
+       "gus:event:0020"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t09",
+   "title_en": "The June 2026 sale of three loans to Vinanzas",
+   "title_es": "La venta de tres créditos a Vinanzas en junio de 2026",
+   "relation": "only_gustale",
+   "note_en": "Gustale defends the sale of the Mowi, Grupo M and Hendy loans to Vinanzas, which the prosecution calls a prohibited operation. The statement rows from Rey's record do not address it.",
+   "note_es": "Gustale defiende la venta de los créditos de Mowi, Grupo M y Hendy a Vinanzas, que la Fiscalía califica de operación prohibida. Las filas de la declaración de Rey no la abordan.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says the Superintendent of Banks demanded that the three loans leave the bank within days 'however possible' and did not object to a sale to Vinanzas.",
+      "es": "Gustale dice que el Superintendente de Bancos exigió que los tres créditos salieran del banco en pocos días 'como sea' y no objetó la venta a Vinanzas.",
+      "page": "p. 38",
+      "quote": "no me importa cómo, no quiero que esas operaciones sigan",
+      "refs": [
+       "gus:event:0034"
+      ]
+     },
+     {
+      "en": "Gustale says Vinanzas raised the cash by selling other genuine loans to Satec, HD Invest, Factopar and Sagaz, and denies any indirect financing by the bank.",
+      "es": "Gustale dice que Vinanzas obtuvo la caja vendiendo otra cartera real a Satec, HD Invest, Factopar y Sagaz, y niega toda financiación indirecta del banco.",
+      "page": "pp. 38-39",
+      "quote": "",
+      "refs": [
+       "gus:event:0034"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t10",
+   "title_en": "What the central bank knew",
+   "title_es": "Qué sabía el Banco Central",
+   "relation": "agree",
+   "note_en": "Both say the central bank had supervisors permanently inside Ueno. Rey's point reaches this site through La Nación's report of his statement, not from the record pages. Gustale adds that the BCP's top officials knew of the operations from June 2026 and directed the response.",
+   "note_es": "Ambos dicen que el Banco Central tenía supervisores permanentes dentro de Ueno. El punto de Rey llega a este sitio por la nota de La Nación sobre su declaración, no por las páginas del acta. Gustale agrega que las autoridades del BCP conocieron las operaciones desde junio de 2026 y dirigieron la respuesta.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says, as reported by La Nación, that resident BCP supervisors had free, direct and permanent access to all movements, yet the first formal observation came only on 5 June 2026.",
+      "es": "Rey dice, según La Nación, que los supervisores residentes del BCP tenían acceso libre, directo y permanente a todos los movimientos, y aun así la primera observación formal llegó recién el 5 de junio de 2026.",
+      "page": "La Nación, 22 Nov 2026",
+      "quote": "",
+      "refs": [
+       "dos5:event:0018"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says the BCP kept between 8 and 20 supervisors permanently inside the bank.",
+      "es": "Gustale dice que el BCP tenía entre 8 y 20 supervisores permanentes dentro del banco.",
+      "page": "p. 44",
+      "quote": "entre 8 a 20 personas permanentemente en el banco",
+      "refs": [
+       "gus:event:0039"
+      ]
+     },
+     {
+      "en": "Gustale says he learned of the loans from BCP notes in June 2026, and that the BCP's top officials knew of the operations from then on and directed the corrective measures.",
+      "es": "Gustale dice que conoció los créditos por notas del BCP en junio de 2026 y que desde entonces las autoridades del BCP conocían las operaciones y dirigieron las medidas correctivas.",
+      "page": "pp. 15, 36",
+      "quote": "",
+      "refs": [
+       "gus:event:0002",
+       "gus:event:0032"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t11",
+   "title_en": "How Rey and Torres left the board",
+   "title_es": "Cómo salieron Rey y Torres del directorio",
+   "relation": "contradict",
+   "note_en": "Rey attributes his departure in July 2026 to a shareholder requirement to separate group and bank posts. Gustale says Rey and Torres did not leave voluntarily but were removed at the demand of three directors and the Superintendent of Banks.",
+   "note_es": "Rey atribuye su salida en julio de 2026 a una exigencia del accionista de separar cargos del grupo y del banco. Gustale dice que Rey y Torres no salieron por voluntad propia, sino que fueron removidos a pedido de tres directores y del Superintendente de Bancos.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says he left the board in July 2026 by an extraordinary shareholders' meeting, which he attributes to OTP requiring separate directorships for the group and the financial companies; Torres left the bank's board in the same change.",
+      "es": "Rey dice que salió del directorio en julio de 2026 por asamblea extraordinaria, lo que atribuye a que OTP exigía separar las direcciones del grupo y de las empresas financieras; Torres dejó el directorio del banco en el mismo cambio.",
+      "page": "p. 23",
+      "quote": "",
+      "refs": [
+       "rec:event:0066",
+       "rec:role:0029"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Rey and Torres did not leave of their own accord: he, Duarte and Gómez Abente demanded their removal from Vázquez, and the Superintendent and supervision managers demanded it too.",
+      "es": "Gustale dice que Rey y Torres no salieron por voluntad propia: él, Duarte y Gómez Abente exigieron a Vázquez su remoción, y también la exigieron el Superintendente y los gerentes de supervisión.",
+      "page": "pp. 18, 35",
+      "quote": "hayan salido del Directorio por voluntad propia",
+      "refs": [
+       "gus:event:0006",
+       "gus:event:0031"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12",
+   "title_en": "The 'Delirio colectivo' report",
+   "title_es": "El informe 'Delirio colectivo'",
+   "relation": "agree",
+   "note_en": "Both say the liquidity warning from staff member Lucca de Barba went to Rey and Torres. Rey adds that, per its author, it was discussed with Vázquez; Gustale uses it to argue that the other directors were kept uninformed.",
+   "note_es": "Ambos dicen que la alerta de liquidez del funcionario Lucca de Barba fue a Rey y Torres. Rey agrega que, según su autor, se conversó con Vázquez; Gustale la usa para sostener que a los demás directores no se les informaba.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says Lucca de Barba emailed Torres and him on 13 October 2025 with a 20-page attachment on the bank's real liquidity channels, saying it had been discussed with Vázquez.",
+      "es": "Rey dice que Lucca de Barba les envió a Torres y a él, el 13 de octubre de 2025, un correo con un adjunto de 20 páginas sobre los canales reales de liquidez, diciendo que se había conversado con Vázquez.",
+      "page": "p. 21",
+      "quote": "Delirio colectivo",
+      "refs": [
+       "rec:event:0056"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says the 'Delirio colectivo' report was sent by Lucca de Barba only to Rey and Torres.",
+      "es": "Gustale dice que el informe 'Delirio colectivo' fue remitido por Lucca de Barba solo a Rey y Torres.",
+      "page": "p. 25",
+      "quote": "remitido por el funcionario Lucca de Barba únicamente a Julio Rey",
+      "refs": [
+       "gus:event:0017"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t13",
+   "title_en": "Nubicom, Nuevo Mundo, GSR, Grupo Berilo and Office Design",
+   "title_es": "Nubicom, Nuevo Mundo, GSR, Grupo Berilo y Office Design",
+   "relation": "only_gustale",
+   "note_en": "Gustale describes how part of these loans was diverted. The statement rows from Rey's record list Office Design among the firms whose loans deferred expenses (see 'Where the money went') but do not address these cases one by one.",
+   "note_es": "Gustale describe cómo se desvió parte de estos créditos. Las filas de la declaración de Rey incluyen a Office Design entre las firmas cuyos créditos difirieron gastos (ver 'Adónde fue el dinero'), pero no abordan estos casos uno a uno.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says a Nubicom loan of about USD 70 million was approved without three directors' knowledge and that only about USD 35 million reached Nubicom, the rest going to ITTI.",
+      "es": "Gustale dice que un crédito a Nubicom de unos USD 70 millones se aprobó sin conocimiento de tres directores y que solo unos USD 35 millones llegaron a Nubicom, y el resto fue a ITTI.",
+      "page": "pp. 26-27",
+      "quote": "solo unos 35 millones se destinaron efectivamente a Nubicom",
+      "refs": [
+       "gus:event:0019"
+      ]
+     },
+     {
+      "en": "Gustale says that of about USD 35 million lent to Nuevo Mundo, only about USD 25 million reached its project and the rest went to Vinanzas, and that GSR and Grupo Berilo followed the same pattern.",
+      "es": "Gustale dice que de unos USD 35 millones prestados a Nuevo Mundo solo unos USD 25 millones llegaron al proyecto y el resto fue a Vinanzas, y que GSR y Grupo Berilo siguieron el mismo patrón.",
+      "page": "pp. 27-28",
+      "quote": "",
+      "refs": [
+       "gus:event:0020"
+      ]
+     },
+     {
+      "en": "Gustale says Office Design 'paid' about USD 40 million to ITTI for a supposed software supply.",
+      "es": "Gustale dice que Office Design 'pagó' unos USD 40 millones a ITTI por una supuesta provisión de software.",
+      "page": "p. 28",
+      "quote": "",
+      "refs": [
+       "gus:event:0021"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t14",
+   "title_en": "Investment in Wepa and Upay",
+   "title_es": "Inversión en Wepa y Upay",
+   "relation": "only_gustale",
+   "note_en": "Gustale describes an investment by the bank in two group payment companies. The statement rows from Rey's record do not address it.",
+   "note_es": "Gustale describe una inversión del banco en dos empresas de pagos del grupo. Las filas de la declaración de Rey no la abordan.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says Rey and Torres put more than USD 100 million of the bank's money into Redisa (Wepa) and Redipro (Upay) in a month-end close without board approval, and that he found out in February 2026.",
+      "es": "Gustale dice que Rey y Torres destinaron más de USD 100 millones del banco a Redisa (Wepa) y Redipro (Upay) en un cierre contable sin aprobación del directorio, y que él lo descubrió en febrero de 2026.",
+      "page": "pp. 28-29",
+      "quote": "destinaron más de 100 millones de USD a invertir en dos sociedades",
+      "refs": [
+       "gus:event:0022"
+      ]
+     },
+     {
+      "en": "Gustale says payments to Wepa and Upay set off compliance alerts and that he ordered suspicious-transaction reports if the alerts could not be closed.",
+      "es": "Gustale dice que pagos a Wepa y Upay dispararon alertas de cumplimiento y que ordenó reportes de operaciones sospechosas si no se cerraban.",
+      "page": "p. 25",
+      "quote": "",
+      "refs": [
+       "gus:event:0016"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t15",
+   "title_en": "Regularisation plan, resolution and Gustale's resignation",
+   "title_es": "Plan de regularización, resolución y renuncia de Gustale",
+   "relation": "only_gustale",
+   "note_en": "Gustale describes the months before the resolution and calls the BCP's final decision irregular. The statement rows from Rey's record end with his departure in July 2026.",
+   "note_es": "Gustale describe los meses previos a la resolución y califica de irregular la decisión final del BCP. Las filas de la declaración de Rey terminan con su salida en julio de 2026.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says about USD 100 million of property was handed over to cancel the Tuiu, Franede and Aimé loans, and group assets were offered for sale from July to October 2026.",
+      "es": "Gustale dice que se entregaron inmuebles por unos USD 100 millones para cancelar los créditos de Tuiu, Franede y Aimé, y que de julio a octubre de 2026 se ofrecieron activos del grupo.",
+      "page": "p. 37",
+      "quote": "inmuebles por unos 100 millones de USD en dación en pago",
+      "refs": [
+       "gus:event:0033"
+      ]
+     },
+     {
+      "en": "Gustale says the BCP asked for a 90-day plan to restore legal reserves on 30 October, then ordered resolution on 2 November on the basis of an external auditors' review, which he considers irregular.",
+      "es": "Gustale dice que el BCP pidió el 30 de octubre un plan de 90 días para reponer encajes y el 2 de noviembre dispuso la resolución sobre una revisión de auditores externos, lo que considera irregular.",
+      "page": "pp. 40-41",
+      "quote": "",
+      "refs": [
+       "gus:event:0037"
+      ]
+     },
+     {
+      "en": "Gustale says the BCP president had asked him not to resign, and that on 30 October 2026 he announced he would resign on 2 November.",
+      "es": "Gustale dice que el presidente del BCP le había pedido no renunciar y que el 30 de octubre de 2026 anunció que renunciaría el 2 de noviembre.",
+      "page": "p. 40",
+      "quote": "",
+      "refs": [
+       "gus:event:0036"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t16",
+   "title_en": "What each says about the other",
+   "title_es": "Qué dice cada uno del otro",
+   "relation": "partial",
+   "note_en": "The statement rows from Rey's record describe Gustale only by his posts. Gustale gives a detailed account of private conversations in which, he says, Rey admitted the scheme; Rey's record rows contain nothing on those conversations.",
+   "note_es": "Las filas de la declaración de Rey describen a Gustale solo por sus cargos. Gustale da un relato detallado de conversaciones privadas en las que, según él, Rey admitió el esquema; las filas del acta de Rey no contienen nada sobre esas conversaciones.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says Gustale was the group's Legal Director and, in the July 2026 separation of posts, left the group and stayed on as the bank's President.",
+      "es": "Rey dice que Gustale era Director Jurídico del grupo y que, en la separación de cargos de julio de 2026, dejó el grupo y siguió como Presidente del banco.",
+      "page": "pp. 21, 23",
+      "quote": "",
+      "refs": [
+       "rec:role:0021",
+       "rec:role:0022"
+      ]
+     }
+    ]
+   },
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale says he fully trusted Rey for years, that Rey later admitted the scheme to him at his home and apologised, and that Rey apologised again on 3 November 2026.",
+      "es": "Gustale dice que confió plenamente en Rey durante años, que Rey luego le admitió el esquema en su casa y le pidió disculpas, y que volvió a disculparse el 3 de noviembre de 2026.",
+      "page": "pp. 18, 22",
+      "quote": "no te conté nada para no comprometerte",
+      "refs": [
+       "gus:event:0005"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t17",
+   "title_en": "Cash deliveries and certificates of deposit",
+   "title_es": "Entregas de efectivo y certificados de depósito",
+   "relation": "only_rey",
+   "note_en": "Rey describes cash and deposit operations to shore up the bank. Gustale does not address them.",
+   "note_es": "Rey describe operaciones con efectivo y depósitos para sostener al banco. Gustale no las aborda.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says that, according to what Lucca de Barba told him, about USD 17 million and PYG 17,000 million in cash arrived at the bank one night around May 2025 in Vázquez's vehicle and were booked as recoveries of unpaid loans.",
+      "es": "Rey dice que, según le contó Lucca de Barba, unos USD 17 millones y Gs. 17.000 millones en efectivo llegaron al banco una noche hacia mayo de 2025 en el vehículo de Vázquez y se registraron como cobro de créditos impagos.",
+      "page": "p. 22",
+      "quote": "unos diecisiete millones de dólares",
+      "refs": [
+       "rec:flow:0071",
+       "rec:flow:0072",
+       "rec:event:0047"
+      ]
+     },
+     {
+      "en": "Rey says Grupo Vázquez bought certificates of deposit justified with those receipts, several endorsed to Vázquez, intending in 2026 to capitalise the bank.",
+      "es": "Rey dice que el Grupo Vázquez compró certificados de depósito justificados con esos recibos, varios endosados a Vázquez, con la intención de capitalizar el banco en 2026.",
+      "page": "pp. 22-23",
+      "quote": "",
+      "refs": [
+       "rec:flow:0073"
+      ]
+     }
+    ]
+   },
+   "gustale": null
+  },
+  {
+   "id": "t18",
+   "title_en": "Pear S.R.L. and the voting-machine contract",
+   "title_es": "Pear S.R.L. y el contrato de las máquinas de votación",
+   "relation": "only_rey",
+   "note_en": "Rey raises a property sale linked to Francisco Peña Palacios and payments tied to the voting-machine contract. Gustale does not address either. Francisco Peña Palacios is presumed innocent.",
+   "note_es": "Rey menciona una venta de inmueble vinculada a Francisco Peña Palacios y pagos ligados al contrato de máquinas de votación. Gustale no aborda ninguno de los dos. Francisco Peña Palacios se presume inocente.",
+   "rey": {
+    "points": [
+     {
+      "en": "Rey says a property was sold to Pear S.R.L., which he attributes to Francisco Peña Palacios, for USD 2.7 to 3 million, and that the instalments were in fact paid by Grupo Vázquez through a supposed fodder payment.",
+      "es": "Rey dice que un inmueble se vendió a Pear S.R.L., que atribuye a Francisco Peña Palacios, por USD 2,7 a 3 millones, y que las cuotas las pagó en realidad el Grupo Vázquez mediante un supuesto pago de forraje.",
+      "page": "p. 23",
+      "quote": "mediante un supuesto pago de forraje",
+      "refs": [
+       "rec:flow:0077",
+       "rec:flow:0076"
+      ]
+     },
+     {
+      "en": "Rey says Comitia made payments to ITTI in connection with the award of the voting machines.",
+      "es": "Rey dice que Comitia hacía pagos a ITTI en relación con la adjudicación de las máquinas de votación.",
+      "page": "p. 23",
+      "quote": "",
+      "refs": [
+       "rec:flow:0078"
+      ]
+     }
+    ]
+   },
+   "gustale": null
+  },
+  {
+   "id": "t19",
+   "title_en": "Gustale's hand-drawn diagram",
+   "title_es": "El diagrama manuscrito de Gustale",
+   "relation": "only_gustale",
+   "note_en": "Gustale's own sketch of the scheme, filed by his lawyer. It is his drawing, with his own question marks, not evidence.",
+   "note_es": "El propio croquis del esquema hecho por Gustale, presentado por su abogado. Es su dibujo, con sus propios signos de interrogación, no una prueba.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale's sketch places Vázquez at the top under 'Instigador ???', with Rey and Torres as the 'intellectual and material authors' of the scheme.",
+      "es": "Gustale, en su croquis, ubica a Vázquez arriba bajo 'Instigador ???', con Rey y Torres como 'autores intelectuales y materiales' del esquema.",
+      "page": "p. 45",
+      "quote": "Instigador ???",
+      "refs": [
+       "gus:event:0041"
+      ]
+     },
+     {
+      "en": "Gustale's sketch marks the initial credit lines as good-faith acts of the board, and the later overdrafts by Rey and Torres as 'irregular', annotated '¿Dolo?', before the money flows to ITTI and Vinanzas.",
+      "es": "Gustale, en su croquis, marca las líneas iniciales como actos de buena fe del directorio, y los sobregiros posteriores de Rey y Torres como 'irregulares', con la anotación '¿Dolo?', antes de que el dinero fluya a ITTI y Vinanzas.",
+      "page": "p. 45",
+      "quote": "",
+      "refs": [
+       "gus:event:0041",
+       "gus:event:0040"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t20",
+   "title_en": "The directors' note of 19 June 2026",
+   "title_es": "La nota de los directores del 19 de junio de 2026",
+   "relation": "only_gustale",
+   "note_en": "A note by three directors, annexed to Gustale's statement. The note is dated 19 June 2026; its digital-signature stamps are dated 22 and 23 June 2026.",
+   "note_es": "Una nota de tres directores, anexada a la declaración de Gustale. La nota está fechada el 19 de junio de 2026; sus sellos de firma digital tienen fecha 22 y 23 de junio de 2026.",
+   "rey": null,
+   "gustale": {
+    "points": [
+     {
+      "en": "Gustale, Duarte and Gómez Abente state in the note that they had no full knowledge of the credit operations with eleven named companies, and ask that this be recorded to disclaim responsibility.",
+      "es": "Gustale, Duarte y Gómez Abente manifiestan en la nota que no tenían conocimiento acabado de las operaciones con once sociedades nombradas, y piden que conste para deslindar responsabilidades.",
+      "page": "pp. 47-48",
+      "quote": "no habían tenido conocimiento acabado, ni directa ni indirectamente",
+      "refs": [
+       "gus:event:0042"
+      ]
+     },
+     {
+      "en": "Gustale says that at the same time the three directors asked Vázquez for an indemnity letter, which he says Vázquez agreed to sign.",
+      "es": "Gustale dice que al mismo tiempo los tres directores pidieron a Vázquez una carta de indemnidad, que según él Vázquez aceptó firmar.",
+      "page": "p. 35",
+      "quote": "",
+      "refs": [
+       "gus:event:0031"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -5,9 +5,9 @@
   UC.views = UC.views || {};
   UC.state = UC.state || {};
 
-  var ORDER = ["overview", "payouts", "missing", "network", "flows", "timeline", "people", "analysis", "data"];
+  var ORDER = ["overview", "payouts", "missing", "rey", "gustale", "compare", "network", "flows", "timeline", "people", "analysis", "data"];
   var NAV = {
-    overview: ["Overview", "Resumen"], payouts: ["Depositor payouts", "Pagos a ahorristas"], missing: ["Missing money", "El dinero faltante"], network: ["Network", "Red"], flows: ["Money flows", "Flujos de dinero"], timeline: ["Timelines", "Cronologías"],
+    overview: ["Overview", "Resumen"], payouts: ["Depositor payouts", "Pagos a ahorristas"], missing: ["Missing money", "El dinero faltante"], rey: ["Rey's version", "Versión de Rey"], gustale: ["Gustale's version", "Versión de Gustale"], compare: ["Comparison", "Comparación"], network: ["Network", "Red"], flows: ["Money flows", "Flujos de dinero"], timeline: ["Timelines", "Cronologías"],
     people: ["People and companies", "Personas y empresas"], analysis: ["Analysis", "Análisis"], data: ["Data and ontology", "Datos y ontología"]
   };
   var loaded = false, cur = { view: null, sub: null };
@@ -40,8 +40,11 @@
     ORDER.forEach(function (v) {
       if (v === "missing" && loaded && !(UC.db && UC.db.extra.missing)) return;
       if (v === "payouts" && loaded && !(UC.db && UC.db.extra.payouts)) return; // optional view: no data, no nav entry
+      if ((v === "rey" || v === "gustale" || v === "compare") && loaded && !(UC.db && UC.db.extra.versions)) return;
       nav.appendChild(h("a", { href: "#" + v, "aria-current": cur.view === v ? "page" : null }, L(NAV[v][0], NAV[v][1])));
     });
+    var act = nav.querySelector("[aria-current='page']");   // the nav scrolls sideways when it does not fit: keep the current tab in sight
+    if (act && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, act.offsetLeft - nav.offsetLeft - (nav.clientWidth - act.offsetWidth) / 2);
     Array.prototype.forEach.call(document.querySelectorAll("#lang button"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === UC.lang)); });
     document.querySelector("[data-i='brand.eyebrow']").textContent = L("Case 89/2026 · Paraguay", "Causa 89/2026 · Paraguay");
     document.querySelector("[data-i='brand.title']").textContent = L("Ueno Bank case file", "Expediente Ueno Bank");
@@ -67,8 +70,8 @@
     ].forEach(function (t) { full.appendChild(h("p", null, t)); });
     document.getElementById("foot").innerHTML = "";
     document.getElementById("foot").appendChild(h("p", null, L(
-      "Sources: Acta de Declaración Indagatoria of Julio Daniel Rey Fernández, Case 89/2026 (24 pages, 4 November 2026), and public reporting up to 1 December 2026, each cited on the item it supports. Personal identifiers that appear in the original record (ID numbers, addresses, dates of birth) are not part of the data. The scanned pages are not published.",
-      "Fuentes: Acta de Declaración Indagatoria de Julio Daniel Rey Fernández, Causa 89/2026 (24 páginas, 4 de noviembre de 2026), e información pública hasta el 1 de diciembre de 2026, citada en cada dato. Los datos personales del acta original (cédulas, domicilios, fechas de nacimiento) no forman parte de los datos. Las páginas escaneadas no se publican.")));
+      "Sources: Acta de Declaración Indagatoria of Julio Daniel Rey Fernández, Case 89/2026 (24 pages, 4 November 2026); Acta de Declaración Indagatoria of Juan Manuel Gustale Cardoni, Case 89/2026 (48 pages, 1 December 2026); and public reporting up to 1 December 2026, each cited on the item it supports. Personal identifiers that appear in the original record (ID numbers, addresses, dates of birth) are not part of the data. The scanned pages are not published.",
+      "Fuentes: Acta de Declaración Indagatoria de Julio Daniel Rey Fernández, Causa 89/2026 (24 páginas, 4 de noviembre de 2026); Acta de Declaración Indagatoria de Juan Manuel Gustale Cardoni, Causa 89/2026 (48 páginas, 1 de diciembre de 2026); e información pública hasta el 1 de diciembre de 2026, citada en cada dato. Los datos personales del acta original (cédulas, domicilios, fechas de nacimiento) no forman parte de los datos. Las páginas escaneadas no se publican.")));
   }
 
   function render(force) {

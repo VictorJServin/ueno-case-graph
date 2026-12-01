@@ -169,6 +169,8 @@ LN = Namespace("https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loan
 CMNS_RA = Namespace("https://www.omg.org/spec/Commons/RegulatoryAgencies/")
 DATASET = URIRef(ID + "dataset")
 GRAPH_NAMES = ["prosecution", "rey", "press", "analysis"]
+# Sources that are pages of a prosecution statement record: Rey's (4 Nov 2026) and Gustale's (1 Dec 2026).
+RECORD_PREFIXES = ("src:acta-", "src:gustale-acta-")
 ANALYSIS_GRAPH = "analysis"      # uc:AnalystOpinion rows only; never mixed with sourced assertions
 
 PREFIXES = [
@@ -904,12 +906,14 @@ class Builder:
             self._refs = refs
         return sid in self._refs
 
-    def tier(self, src):
+    def tier(self, src, by=None):
         """uc:sourceTier of an assertion, from its own source."""
         row = self.sources.get(src, {}).get("row", {})
         kind = str(row.get("kind") or "")
-        if src.startswith("src:acta-"):
+        if src.startswith("src:acta-") or (src.startswith(RECORD_PREFIXES) and by in ("prosecution", "rey")):
             return "record"
+        if src.startswith(RECORD_PREFIXES):
+            return "rating_or_official"  # a defendant's own words in an official record: not the record tier, which is reserved to prosecution and Rey
         if src.startswith("src:dossier-") or kind == "dossier":
             return "dossier"
         if kind in ("rating", "official"):
@@ -1125,7 +1129,7 @@ class Builder:
             self.log.note("oddities", "%s: analyst opinion with asserted_by %r; recorded as analyst" % (rid, by))
             by = "analyst"
         gname = ANALYSIS_GRAPH if kind == "opinions" else GRAPH_OF_ASSERTER[by]
-        first_hand = src.startswith("src:acta-")
+        first_hand = src.startswith(RECORD_PREFIXES)
         if gname in ("prosecution", "rey") and not first_hand:
             self.second_hand[by] += 1
             if SECOND_HAND_TO_PRESS:
@@ -1150,7 +1154,7 @@ class Builder:
             if k not in ("asserted_by", "source", "locator", "quote", "confidence", "note") and not blank(prov[k]):
                 self.extra(g, s, "prov_" + k, prov[k])
         self.primary_source[s] = iri_for(src)
-        tier = "analysis" if kind == "opinions" else self.tier(src)
+        tier = "analysis" if kind == "opinions" else self.tier(src, by)
         g.add((s, UC.sourceTier, Literal(tier)))
         if kind in ("flows", "events") and gname in ("prosecution", "rey"):
             g.add((s, UC.alleged, Literal(True)))
@@ -2460,7 +2464,7 @@ def run_checks(b, ontology, mapping_path, jsonld_path, ttl_path, trig_path, ctx,
     P("  verified marks: %d true, %d false, %d on unknown rows" % (b.edits["verified"], b.edits["verified_false"], len(b.edits["verified_unknown"])))
     P("  hidden rows: %s" % ", ".join(sorted(r for r, a in b.assertions.items() if a["hidden"])))
     P("  source tiers: %s" % dict(sorted(collections.Counter(a["tier"] for a in b.assertions.values()).items())))
-    leak = [r for r, a in b.assertions.items() if a["graph"] in ("prosecution", "rey") and not a["source"].startswith("src:acta-")]
+    leak = [r for r, a in b.assertions.items() if a["graph"] in ("prosecution", "rey") and not a["source"].startswith(RECORD_PREFIXES)]
     if SECOND_HAND_TO_PRESS:
         P("  assertions in the prosecution / rey graphs whose source is not a record page: %d" % len(leak))
         ok &= not leak
