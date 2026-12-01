@@ -1,0 +1,132 @@
+{
+ "generated_at": "2026-11-30T18:47:00-08:00",
+ "dossier_version": "v3.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-11-30_1836.json",
+ "previous_run": "2026-11-30_1236",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-11-30-bcp-extiende-exoneracion",
+   "src:abc-2026-11-30-miguel-vazquez-hablara",
+   "src:ultimahora-2026-11-30-comision-directorio-bcp",
+   "src:ultimahora-2026-11-30-zarate-lista-espera",
+   "src:ultimahora-2026-11-30-nakayama-rechaza-acuerdo-zarate",
+   "src:abc-2026-11-30-maidana-dictamen-senabico"
+  ],
+  "events": [
+   "bot:event:0115",
+   "bot:event:0116",
+   "bot:event:0117",
+   "bot:event:0118",
+   "bot:event:0119",
+   "bot:event:0120"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-41": [
+   "bot:event:0115"
+  ],
+  "C-DIR-16": [
+   "bot:event:0116"
+  ],
+  "C-CB-20": [
+   "bot:event:0117"
+  ],
+  "C-PUB-41": [
+   "bot:event:0118",
+   "bot:event:0119"
+  ],
+  "C-OTH-49": [
+   "bot:event:0120"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-CB-19",
+   "reason": "Aldo Rodríguez's defence documents and Dictamen 84/2026 reported only in X video posts (Ñandutí, Telefuturo) — social-only"
+  },
+  {
+   "claim": "C-PUB-42",
+   "reason": "single foreign outlet 'exclusive' (LPO) on a Brazilian removal request — Low, unconfirmed"
+  },
+  {
+   "claim": "C-IPS-16",
+   "reason": "Unicanal X post only; figure unexplained — Low/social-only"
+  },
+  {
+   "claim": "C-COL-33",
+   "reason": "no development: no tender result on 30 Nov; deadline 2 Dec unchanged"
+  },
+  {
+   "claim": "C-OTH-37",
+   "reason": "extra sources only"
+  },
+  {
+   "claim": "C-DIR-15",
+   "reason": "only the lawyer's renewed promise that Gustale will testify (audio headline; details via T4 X relay); no date — no development"
+  },
+  {
+   "claim": "C-IPS-13",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-LEG-60",
+   "reason": "reason detail from an X post only"
+  },
+  {
+   "claim": "C-PUB-39",
+   "reason": "still no party id for the pensions superintendent / Superintendencia de Jubilaciones in VOCAB; ABC adds date nuance only"
+  },
+  {
+   "claim": "C-OTH-53",
+   "reason": "extra source (ABC) with the number of firms (~66); no new act"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The central bank extended the late-interest exemption on ueno debts to 18 December; payment channels are still closed.",
+   "es": "El Banco Central extendió hasta el 18 de diciembre la exoneración de intereses moratorios por deudas con ueno; los canales de pago siguen cerrados.",
+   "refs": [
+    "bot:event:0115"
+   ]
+  },
+  {
+   "en": "Miguel Vázquez's lawyer says he will give a statement to prosecutors without blaming third parties.",
+   "es": "El abogado de Miguel Vázquez dice que declarará ante la Fiscalía sin acusar a terceros.",
+   "refs": [
+    "bot:event:0116"
+   ]
+  },
+  {
+   "en": "A Senate committee unanimously backed two nominees to complete the central bank board.",
+   "es": "Una comisión del Senado respaldó por unanimidad a dos candidatos para completar el directorio del Banco Central.",
+   "refs": [
+    "bot:event:0117"
+   ]
+  },
+  {
+   "en": "The Senate hearing on Itaipú's acting director was postponed, and an opposition senator said he will not back him.",
+   "es": "Se postergó la audiencia del Senado sobre el director interino de Itaipú y un senador opositor dijo que no lo apoyará.",
+   "refs": [
+    "bot:event:0118",
+    "bot:event:0119"
+   ]
+  },
+  {
+   "en": "A Senate committee unanimously backed the workers' advance and a reform of the seized-assets law for the 1 December session.",
+   "es": "Una comisión del Senado respaldó por unanimidad el anticipo a trabajadores y una reforma de la ley de Senabico para la sesión del 1 de diciembre.",
+   "refs": [
+    "bot:event:0120"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-CB-19 not delivered: ex-BCP legal director Aldo Rodríguez's defence documents and BCP Legal Unit Dictamen N.º 84/2026 (13 Aug 2026, possible indirect financing via a portfolio sale to a linked party) are reported only in Ñandutí/Telefuturo X video posts; deliver if a web article or the document appears?",
+  "C-PUB-42 not delivered: La Política Online (Argentina) 'exclusive' that Brazil's FM Mauro Vieira asked for Itaipú director Zárate's removal — unconfirmed.",
+  "C-IPS-16 not delivered: Unicanal X post says IPS would recover only ~USD 700,000 of ~USD 516M so far — basis unknown.",
+  "C-PUB-39 (pensions superintendent Figueredo resignation) still held: no party id in VOCAB; ABC (30 Nov) says she resigned 'este lunes' but quotes her as deciding Friday.",
+  "E_MVAZ: ABC names the neighbourhood of Vázquez's residence; omitted from the row per the no-addresses rule."
+ ]
+}
