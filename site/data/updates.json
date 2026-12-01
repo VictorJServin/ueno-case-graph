@@ -1,5 +1,69 @@
 [
  {
+  "executed_at": "2026-12-01T07:11:00-08:00",
+  "run": "2026-12-01_0632",
+  "data_to": "2026-12-01",
+  "input": {
+   "en": "Monitoring dossier v3.6, generated 1 Dec 2026 06:43 PT",
+   "es": "Dossier de monitoreo v3.6, generado el 1 Dec 2026 06:43 PT"
+  },
+  "counts": {
+   "events": 8,
+   "figures": 0,
+   "sources": 8
+  },
+  "items": [
+   {
+    "en": "The Comptroller's office filed a criminal complaint against ex-President Peña over an allegedly undeclared USD 554,847 in his house's cost.",
+    "es": "La Contraloría denunció penalmente al expresidente Peña por USD 554.847 presuntamente no declarados en el costo de su casa.",
+    "refs": [
+     "bot:event:0121"
+    ]
+   },
+   {
+    "en": "Charge documents against Peña describe four reserved meetings with Miguel Vázquez, Última Hora reports.",
+    "es": "Las actas de imputación contra Peña describen cuatro reuniones reservadas con Miguel Vázquez, según Última Hora.",
+    "refs": [
+     "bot:event:0127"
+    ]
+   },
+   {
+    "en": "Gustale was due to extend his statement and Julio Rey's lawyer filed a third submission.",
+    "es": "Gustale debía ampliar su declaración y el abogado de Julio Rey presentó un tercer escrito.",
+    "refs": [
+     "bot:event:0126",
+     "bot:event:0122"
+    ]
+   },
+   {
+    "en": "Opposition senators' extended complaint over Itaipú and Yacyretá deposits in ueno was reported.",
+    "es": "Se conoció la ampliación de la denuncia de senadores opositores por depósitos de Itaipú y Yacyretá en ueno.",
+    "refs": [
+     "bot:event:0123"
+    ]
+   },
+   {
+    "en": "Workers protested at Congress; Senate leaders keep the five-minimum-wage cap; about 400 ueno staff were already paid.",
+    "es": "Trabajadores protestaron ante el Congreso; líderes del Senado mantienen el tope de cinco salarios mínimos; unos 400 empleados de ueno ya cobraron.",
+    "refs": [
+     "bot:event:0128",
+     "bot:event:0125"
+    ]
+   },
+   {
+    "en": "IPS staff and retiree loans, halted since the closure, may resume this week via other banks.",
+    "es": "Los préstamos del IPS a funcionarios y jubilados, paralizados desde el cierre, podrían reanudarse esta semana por otros bancos.",
+    "refs": [
+     "bot:event:0124"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-11-30T19:09:03-08:00",
   "run": "2026-11-30_1836",
   "data_to": "2026-11-30",
