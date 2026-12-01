@@ -1,0 +1,134 @@
+{
+ "generated_at": "2026-12-01T06:43:00-08:00",
+ "dossier_version": "v3.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-01_0632.json",
+ "previous_run": "2026-11-30_1836",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-01-contraloria-denuncia-pena",
+   "src:abc-2026-12-01-julio-rey-nuevos-documentos",
+   "src:abc-2026-12-01-zarate-mendoza-benitez-denunciados",
+   "src:abc-2026-12-01-prestamos-ips-paralizados",
+   "src:hoy-2026-12-01-bcp-liquido-400-trabajadores",
+   "src:abc-2026-12-01-gustale-declara-hoy",
+   "src:ultimahora-2026-12-01-reuniones-clandestinas-pena-vazquez",
+   "src:abc-2026-12-01-trabajadores-grupo-vazquez-congreso"
+  ],
+  "events": [
+   "bot:event:0121",
+   "bot:event:0122",
+   "bot:event:0123",
+   "bot:event:0124",
+   "bot:event:0125",
+   "bot:event:0126",
+   "bot:event:0127",
+   "bot:event:0128"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-43": [
+   "bot:event:0121"
+  ],
+  "C-DIR-17": [
+   "bot:event:0122"
+  ],
+  "C-PUB-43": [
+   "bot:event:0123"
+  ],
+  "C-IPS-17": [
+   "bot:event:0124"
+  ],
+  "C-OTH-55": [
+   "bot:event:0125"
+  ],
+  "C-DIR-15": [
+   "bot:event:0126"
+  ],
+  "C-PEN-42": [
+   "bot:event:0127"
+  ],
+  "C-OTH-49": [
+   "bot:event:0128"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-44",
+   "reason": "conflicting, unconfirmed reports of a detention order for the ex-First Lady (a prosecutor told ABC there is no order yet); no official act — unverified, relative of a defendant"
+  },
+  {
+   "claim": "C-OTH-56",
+   "reason": "single-outlet feature with witness accounts of private persons; no case development"
+  },
+  {
+   "claim": "C-OTH-57",
+   "reason": "economic colour (shops' return to cash/credit books); no case development"
+  },
+  {
+   "claim": "C-OTH-37",
+   "reason": "extra sources only (agenda; commissions to be treated Wed)"
+  },
+  {
+   "claim": "C-OTH-43",
+   "reason": "opinion (bishop's homily)"
+  },
+  {
+   "claim": "C-OTH-53",
+   "reason": "extra source only (780 AM X post)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Comptroller's office filed a criminal complaint against ex-President Peña over an undeclared USD 554,847 in his house's cost.",
+   "es": "La Contraloría denunció penalmente al expresidente Peña por USD 554.847 no declarados en el costo de su casa.",
+   "refs": [
+    "bot:event:0121"
+   ]
+  },
+  {
+   "en": "Charge documents against Peña describe four reserved meetings with Miguel Vázquez, Última Hora reports.",
+   "es": "Las actas de imputación contra Peña describen cuatro reuniones reservadas con Miguel Vázquez, según Última Hora.",
+   "refs": [
+    "bot:event:0127"
+   ]
+  },
+  {
+   "en": "Gustale was due to extend his statement and Julio Rey's lawyer filed a third submission.",
+   "es": "Gustale debía ampliar su declaración y el abogado de Julio Rey presentó un tercer escrito.",
+   "refs": [
+    "bot:event:0126",
+    "bot:event:0122"
+   ]
+  },
+  {
+   "en": "Opposition senators' extended complaint over Itaipú and Yacyretá deposits in ueno was reported.",
+   "es": "Se conoció la ampliación de la denuncia de senadores opositores por depósitos de Itaipú y Yacyretá en ueno.",
+   "refs": [
+    "bot:event:0123"
+   ]
+  },
+  {
+   "en": "Workers protested at Congress; Senate leaders keep the five-minimum-wage cap; about 400 ueno staff were already paid.",
+   "es": "Trabajadores protestaron ante el Congreso; líderes del Senado mantienen el tope de cinco salarios mínimos; unos 400 empleados de ueno ya cobraron.",
+   "refs": [
+    "bot:event:0128",
+    "bot:event:0125"
+   ]
+  },
+  {
+   "en": "IPS staff and retiree loans, halted since the closure, may resume this week via other banks.",
+   "es": "Los préstamos del IPS a funcionarios y jubilados, paralizados desde el cierre, podrían reanudarse esta semana por otros bancos.",
+   "refs": [
+    "bot:event:0124"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PEN-44 not delivered: on 1 Dec several outlets (El Nacional, 5Días, Ñandutí) reported a detention order for ex-First Lady Leticia Ocampos while a prosecutor told ABC 'no hay aún orden de detención'; deliver once the MP or a court confirms an act?",
+  "E_SENC names no individuals in the row; ABC names Itaipú's Zárate and Mendoza and Yacyretá's Benítez Cuevas as targets of the senators' complaint — add person parties if the reviewer wants them.",
+  "E_CGR: the builder Constructora Gómez Abente S.A. has no party id (not added as a stub); it is distinct from ueno director Alejandro Gómez Abente."
+ ]
+}
