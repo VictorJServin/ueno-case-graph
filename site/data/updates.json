@@ -1,5 +1,40 @@
 [
  {
+  "executed_at": "2026-12-01T13:26:00-08:00",
+  "run": "manual-2026-12-01-gustale",
+  "data_to": "2026-12-01",
+  "input": {
+   "en": "Statement record of Juan Manuel Gustale (Case 89/2026, 1 December 2026), supplied to the editor",
+   "es": "Acta de declaración indagatoria de Juan Manuel Gustale (Causa 89/2026, 1 de diciembre de 2026), aportada al editor"
+  },
+  "counts": {
+   "events": 42,
+   "figures": 0,
+   "sources": 30
+  },
+  "items": [
+   {
+    "en": "Former president Juan Manuel Gustale gave his statement to prosecutors on 1 December; the record lists four offences for him. He is presumed innocent.",
+    "es": "El expresidente Juan Manuel Gustale prestó declaración indagatoria el 1 de diciembre; el acta le atribuye cuatro hechos punibles. Se presume inocente.",
+    "refs": [
+     "gus:event:0001"
+    ]
+   },
+   {
+    "en": "New tabs: Rey's version, Gustale's version and a side-by-side comparison of 20 topics (3 where the accounts contradict each other). Both are unverified statements by charged persons.",
+    "es": "Nuevas pestañas: la versión de Rey, la versión de Gustale y una comparación de 20 temas (3 en los que las versiones se contradicen). Ambas son declaraciones sin verificar de personas imputadas.",
+    "refs": [
+     "gus:event:0002",
+     "gus:event:0025"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Edited by hand from the statement record. Not updated: the missing-money estimate, the charges table and the written reports.",
+   "es": "Editado a mano a partir del acta. No actualizado: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos."
+  }
+ },
+ {
   "executed_at": "2026-12-01T07:11:00-08:00",
   "run": "2026-12-01_0632",
   "data_to": "2026-12-01",
