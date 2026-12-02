@@ -1,0 +1,162 @@
+{
+ "generated_at": "2026-12-01T18:50:40-08:00",
+ "dossier_version": "v3.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-01_1836.json",
+ "previous_run": "2026-12-01_1232",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-01-senado-completa-vacancias-bcp",
+   "src:abc-2026-12-01-rescate-fondos-mutuos-valor",
+   "src:1000noticias-2026-12-01-exdirector-juridico-bcp",
+   "src:1000noticias-2026-12-01-juez-rechaza-nulidad-grupo-vazquez",
+   "src:ultimahora-2026-12-01-bcp-solto-la-mano-ueno",
+   "src:lanacion-2026-12-01-preda-pagos-leticia-pena",
+   "src:5dias-2026-12-01-grupo-vazquez-retuvo-aportes-ips",
+   "src:forbespy-2026-12-01-sp-mantiene-grado-inversion",
+   "src:abc-2026-12-01-ocampos-detenida-celular-incautado"
+  ],
+  "events": [
+   "bot:event:0142",
+   "bot:event:0143",
+   "bot:event:0144",
+   "bot:event:0145",
+   "bot:event:0146",
+   "bot:event:0147",
+   "bot:event:0148",
+   "bot:event:0149",
+   "bot:event:0150"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-21": [
+   "bot:event:0142"
+  ],
+  "C-COL-44": [
+   "bot:event:0143"
+  ],
+  "C-CB-22": [
+   "bot:event:0144"
+  ],
+  "C-LEG-62": [
+   "bot:event:0145"
+  ],
+  "C-DIR-21": [
+   "bot:event:0146"
+  ],
+  "C-PEN-46": [
+   "bot:event:0147"
+  ],
+  "C-PEN-45": [
+   "bot:event:0148"
+  ],
+  "C-IPS-18": [
+   "bot:event:0149"
+  ],
+  "C-OTH-61": [
+   "bot:event:0150"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-DIR-22",
+   "reason": "rests on the defence lawyer's broadcast remarks (X posts) plus an ABC item about a third party with an alias; social-only / third-party allegation"
+  },
+  {
+   "claim": "C-DIR-23",
+   "reason": "social-only (four Ñandutí X posts of one interview with Vázquez's lawyer)"
+  },
+  {
+   "claim": "C-MUN-28",
+   "reason": "municipal November revenue is not a ueno development (no change on the frozen ueno accounts)"
+  },
+  {
+   "claim": "C-OTH-42",
+   "reason": "ÚH single-outlet documentary investigation into a former minister's company (Low by delivery policy)"
+  },
+  {
+   "claim": "C-CB-20",
+   "reason": "superseded by C-CB-21 (Senate plenary outcome)"
+  },
+  {
+   "claim": "C-DIR-18",
+   "reason": "only cross-references to C-DIR-21/22/23 added"
+  },
+  {
+   "claim": "C-CB-04",
+   "reason": "only an extra source and pointer to C-CB-22"
+  },
+  {
+   "claim": "C-COL-32",
+   "reason": "pointer to C-COL-44 only"
+  },
+  {
+   "claim": "C-OTH-59",
+   "reason": "extra sources only"
+  },
+  {
+   "claim": "C-OTH-60",
+   "reason": "extra source only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Former First Lady Leticia Ocampos was held overnight after her detention; prosecutors seized her phone; questioning is set for 2 December.",
+   "es": "La ex primera dama Leticia Ocampos pasó la noche detenida; la Fiscalía incautó su teléfono; la indagatoria está fijada para el 2 de diciembre.",
+   "refs": [
+    "bot:event:0148"
+   ]
+  },
+  {
+   "en": "Peña's lawyer says the cash payments for the San Bernardino house came from Peña, not from Ocampos.",
+   "es": "El abogado de Peña dice que los pagos en efectivo por la casa de San Bernardino provenían de Peña y no de Ocampos.",
+   "refs": [
+    "bot:event:0147"
+   ]
+  },
+  {
+   "en": "Gustale told prosecutors the central bank knew of ueno's problem since June and withdrew support abruptly (defendant's account).",
+   "es": "Gustale dijo a la Fiscalía que el Banco Central conocía el problema de ueno desde junio y retiró su apoyo abruptamente (versión de un imputado).",
+   "refs": [
+    "bot:event:0146"
+   ]
+  },
+  {
+   "en": "The Senate completed the central bank board with two new directors.",
+   "es": "El Senado completó el directorio del Banco Central con dos nuevos directores.",
+   "refs": [
+    "bot:event:0142"
+   ]
+  },
+  {
+   "en": "Ueno mutual funds were valued 7.94% (USD) and 4.76% (PYG) below 2 November for redemptions.",
+   "es": "Los fondos mutuos de Ueno se valuaron 7,94% (USD) y 4,76% (PYG) por debajo del 2 de noviembre para los rescates.",
+   "refs": [
+    "bot:event:0143"
+   ]
+  },
+  {
+   "en": "S&P kept Paraguay at BBB- but said the ueno collapse exposed supervision and governance failings.",
+   "es": "S&P mantuvo a Paraguay en BBB- pero señaló que la caída de ueno expuso fallas de supervisión y gobernanza.",
+   "refs": [
+    "bot:event:0150"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Ueno Cash mutual-fund redemptions are being processed at the published valuation (Cash Dólares -7.94%, Cash Guaraníes -4.76% since 2 November), with Investor Casa de Bolsa as paying agent; confirmation of first payments not yet located.",
+   "es": "Los rescates de los fondos mutuos Ueno Cash se procesan con la valoración publicada (Cash Dólares -7,94%, Cash Guaraníes -4,76% desde el 2 de noviembre), con Investor Casa de Bolsa como agente de pago; aún no se localizó confirmación de los primeros pagos.",
+   "refs": [
+    "bot:event:0143"
+   ]
+  }
+ ],
+ "needs_human": [
+  "No party ids exist for Leticia Ocampos, Holger Insfrán, the new BCP directors (Fernando Escobar Espínola, Gerardo Ruiz Díaz Franco), Mónica Recalde or S&P Global Ratings; they appear only in the text of E_OCA2, E_GUS3, E_BCPS, E_IPS4 and E_SP. Please add entity rows if wanted.",
+  "E_IPS4: worker count conflict — 3,610 (5Días/Labour minister) vs 3,682 (Senate bill, bot:event:0131) vs ~4,000 (government); delivered as a separate row per the conflicting-figures rule.",
+  "Not delivered (social-only): Gustale's lawyer says the BCP demanded that Rey and Torres leave the ueno board and that Gustale was asked to stay (Unicanal X, 1 Dec); Vázquez's lawyer says his client is preparing his statement (Ñandutí X). Deliver if a press article confirms.",
+  "Not delivered (Low by policy): ÚH (1 Dec) documents an MOPC contract of the company later sold by ex-MITIC minister Villate's wife to itti's CEO (single-outlet investigation)."
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-01T12:44:00-08:00",
+ "dossier_version": "v3.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-01_1232.json",
+ "previous_run": "2026-12-01_0632",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-01-fiscalia-ordena-detencion-ocampos",
+   "src:abc-2026-12-01-esto-revelo-gustale",
+   "src:ultimahora-2026-12-01-senado-fondo-62000-millones",
+   "src:abc-2026-12-01-senado-remate-bienes-victimas",
+   "src:abc-2026-12-01-juez-bloquea-750000-dominguez",
+   "src:lanacion-2026-12-01-bcp-extiende-plazo-18-diciembre",
+   "src:lanacion-2026-12-01-alliana-11000-ahorristas",
+   "src:ultimahora-2026-12-01-ueno-condiciono-petropar",
+   "src:rdn-2026-12-01-caja-bancaria-ueno",
+   "src:ultimahora-2026-12-01-denuncia-datos-biometricos",
+   "src:ultimahora-2026-12-01-nuevo-libelo-contralor",
+   "src:lanacion-2026-12-01-mef-contratos-grupo-vazquez",
+   "src:abc-2026-12-01-prestamos-ips-3500-pedidos"
+  ],
+  "events": [
+   "bot:event:0129",
+   "bot:event:0130",
+   "bot:event:0131",
+   "bot:event:0132",
+   "bot:event:0133",
+   "bot:event:0134",
+   "bot:event:0135",
+   "bot:event:0136",
+   "bot:event:0137",
+   "bot:event:0138",
+   "bot:event:0139",
+   "bot:event:0140",
+   "bot:event:0141"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-45": [
+   "bot:event:0129"
+  ],
+  "C-DIR-18": [
+   "bot:event:0130"
+  ],
+  "C-OTH-58": [
+   "bot:event:0131"
+  ],
+  "C-OTH-59": [
+   "bot:event:0132"
+  ],
+  "C-LEG-61": [
+   "bot:event:0133"
+  ],
+  "C-COL-43": [
+   "bot:event:0134"
+  ],
+  "C-COL-42": [
+   "bot:event:0135"
+  ],
+  "C-PUB-44": [
+   "bot:event:0136"
+  ],
+  "C-PUB-45": [
+   "bot:event:0137"
+  ],
+  "C-OTH-60": [
+   "bot:event:0138"
+  ],
+  "C-LEG-27": [
+   "bot:event:0139"
+  ],
+  "C-PUB-47": [
+   "bot:event:0140"
+  ],
+  "C-IPS-17": [
+   "bot:event:0141"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-44",
+   "reason": "superseded: the conflict is resolved by the official detention order delivered as C-PEN-45"
+  },
+  {
+   "claim": "C-DIR-15",
+   "reason": "superseded by C-DIR-18 (content of the ampliatoria)"
+  },
+  {
+   "claim": "C-OTH-49",
+   "reason": "superseded by C-OTH-58 (Senate vote outcome)"
+  },
+  {
+   "claim": "C-DIR-19",
+   "reason": "single-outlet account of a co-defendant's accusations against named persons; unverified"
+  },
+  {
+   "claim": "C-DIR-20",
+   "reason": "Low; radio X posts only (social-only)"
+  },
+  {
+   "claim": "C-PUB-46",
+   "reason": "minor statement; the shareholder assertion is a single outlet's claim"
+  },
+  {
+   "claim": "C-PUB-41",
+   "reason": "no development (senators' positions on a pending confirmation)"
+  },
+  {
+   "claim": "C-PUB-42",
+   "reason": "Low; unconfirmed foreign-media report relayed by ABC"
+  },
+  {
+   "claim": "C-PEN-41",
+   "reason": "politician's request (opinion); Comepar's filing reported only on X"
+  },
+  {
+   "claim": "C-COL-32",
+   "reason": "extra sources only (T4 X post; scheduled start already delivered)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Prosecutors ordered and executed the detention of former First Lady Leticia Ocampos (alleged illicit enrichment, criminal association, laundering).",
+   "es": "La Fiscalía ordenó y ejecutó la detención de la ex primera dama Leticia Ocampos (supuesto enriquecimiento ilícito, asociación criminal, lavado).",
+   "refs": [
+    "bot:event:0129"
+   ]
+  },
+  {
+   "en": "Former ueno president Gustale told prosecutors he did not know of the linked-firm loans and blamed other directors.",
+   "es": "El expresidente de ueno Gustale dijo a la Fiscalía que desconocía los préstamos a vinculadas y culpó a otros directores.",
+   "refs": [
+    "bot:event:0130"
+   ]
+  },
+  {
+   "en": "The Senate approved the severance advance for Grupo Vázquez workers and sending confiscated-asset proceeds to victims.",
+   "es": "El Senado aprobó el anticipo de liquidación para trabajadores del Grupo Vázquez y destinar lo comisado a las víctimas.",
+   "refs": [
+    "bot:event:0131",
+    "bot:event:0132"
+   ]
+  },
+  {
+   "en": "A judge froze USD 750,000 deposited by CONMEBOL's Alejandro Domínguez in a suit against Grupo Vázquez.",
+   "es": "Un juez inmovilizó USD 750.000 depositados por Alejandro Domínguez, de la Conmebol, en una demanda contra el Grupo Vázquez.",
+   "refs": [
+    "bot:event:0133"
+   ]
+  },
+  {
+   "en": "Alliana says some 11,000 ueno clients start moving to other banks this week; late-payment interest waived to 18 Dec.",
+   "es": "Alliana dice que unos 11.000 clientes de ueno empiezan a traspasarse esta semana; sin intereses moratorios hasta el 18 de diciembre.",
+   "refs": [
+    "bot:event:0135",
+    "bot:event:0134"
+   ]
+  },
+  {
+   "en": "A ueno–Petropar deal tied fuel refunds to USD 55 million in deposits, a deputy revealed.",
+   "es": "Un acuerdo ueno–Petropar ataba reintegros de combustible a USD 55 millones en depósitos, reveló una diputada.",
+   "refs": [
+    "bot:event:0136"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "No party ids exist for Leticia Ocampos, Petropar, the Caja Bancaria or Dep. Alexandra Zena, and strict validation rejects new ids without entity rows (entity rows are held back by deliver.py), so they appear only in the text of E_OCA, E_PET, E_CAJA and E_BIO; please add entity rows (Ocampos is named in an official detention order; MP communiqué https://www.ministeriopublico.gov.py/nota/caso-ueno-bank-ministerio-publico-ordeno-la-detencion-de-la-exprimera-dama-de-la-republica-19245 — not used as row source because the MP site timed out on quote re-check).",
+  "E_OCA: offence list differs by source — the MP communiqué lists enriquecimiento ilícito, asociación criminal and lavado; RDN also mentions co-authorship of administración en provecho propio. Formal charges expected with the imputation (indagatoria set for 2 Dec).",
+  "E_ALL: Alliana's ~11,000 clients conflicts with the BCP board's ~1,100 remaining depositors (26 Nov); kept as the President's statement — add a separate conflicting row if the reviewer prefers.",
+  "C-DIR-19 not delivered: ÚH reports Gustale alleged a credit-card fee rise for >600,000 clients without notice ordered by Torres/Rey; single outlet, co-defendant's accusation."
+ ]
+}

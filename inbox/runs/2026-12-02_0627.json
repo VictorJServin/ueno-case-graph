@@ -1,0 +1,186 @@
+{
+ "generated_at": "2026-12-02T06:42:29-08:00",
+ "dossier_version": "v3.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-02_0627.json",
+ "previous_run": "2026-12-01_1836",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-02-detienen-aeropuerto-director-grupo-hendy",
+   "src:ultimahora-2026-12-02-creditos-sin-respaldo-detenido-aeropuerto",
+   "src:abc-2026-12-02-perdida-ueno-supera-1500-millones-rivarola",
+   "src:hoy-2026-12-02-bcp-preve-pago-grandes-ahorristas-viernes",
+   "src:hoy-2026-12-02-exdirector-bcp-pidio-vacaciones-carcel",
+   "src:hoy-2026-12-02-ultimas-horas-ueno-giro-bcp-auditores",
+   "src:ultimahora-2026-12-02-leticia-ocampos-llega-fiscalia-declaracion",
+   "src:lanacion-2026-12-02-preda-niega-emision-facturas",
+   "src:abc-2026-12-02-pena-subdeclaro-casa-asuncion",
+   "src:ultimahora-2026-12-02-fiscalia-pide-informe-dnit-ocampos"
+  ],
+  "events": [
+   "bot:event:0151",
+   "bot:event:0152",
+   "bot:event:0153",
+   "bot:event:0154",
+   "bot:event:0155",
+   "bot:event:0156",
+   "bot:event:0157",
+   "bot:event:0158",
+   "bot:event:0159",
+   "bot:event:0160"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-DIR-24": [
+   "bot:event:0151"
+  ],
+  "C-DIR-25": [
+   "bot:event:0152"
+  ],
+  "C-COL-45": [
+   "bot:event:0153"
+  ],
+  "C-COL-46": [
+   "bot:event:0154"
+  ],
+  "C-CB-23": [
+   "bot:event:0155"
+  ],
+  "C-DIR-27": [
+   "bot:event:0156"
+  ],
+  "C-PEN-47": [
+   "bot:event:0157",
+   "bot:event:0158"
+  ],
+  "C-PEN-48": [
+   "bot:event:0159"
+  ],
+  "C-PEN-49": [
+   "bot:event:0160"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-DIR-26",
+   "reason": "defence account naming a third party with alleged criminal links and a deceased prosecutor; unverified accusation against a named person"
+  },
+  {
+   "claim": "C-DIR-28",
+   "reason": "announced filing against a named ex-official whose content is still to be verified (no development yet)"
+  },
+  {
+   "claim": "C-IPS-19",
+   "reason": "stakeholder estimate/speculation by a retirees' spokesperson (private non-party), contested by the central bank"
+  },
+  {
+   "claim": "C-OTH-62",
+   "reason": "Senate agenda only; vote outcome not known (no development yet)"
+  },
+  {
+   "claim": "C-OTH-63",
+   "reason": "one-month recap plus a detainee count from a social post only; counts conflict"
+  },
+  {
+   "claim": "C-COL-11",
+   "reason": "pointer to C-COL-45 only"
+  },
+  {
+   "claim": "C-PEN-43",
+   "reason": "pointer to C-PEN-48 only"
+  },
+  {
+   "claim": "C-DIR-17",
+   "reason": "pointer to C-DIR-28 only"
+  },
+  {
+   "claim": "C-PEN-45",
+   "reason": "pointer to C-PEN-47 and extra sources only"
+  },
+  {
+   "claim": "C-DIR-21",
+   "reason": "pointers to C-DIR-26/27 and extra sources only"
+  },
+  {
+   "claim": "C-LEG-61",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-MUN-28",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-OTH-61",
+   "reason": "extra social source only"
+  },
+  {
+   "claim": "C-OTH-60",
+   "reason": "expert comment only (opinion)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Grupo Hendy director Miguel Ángel Garay, charged in the ueno case, was detained at Asunción airport before a flight to Miami.",
+   "es": "El director del Grupo Hendy Miguel Ángel Garay, imputado en la causa ueno, fue detenido en el aeropuerto de Asunción antes de un vuelo a Miami.",
+   "refs": [
+    "bot:event:0151",
+    "bot:event:0152"
+   ]
+  },
+  {
+   "en": "Leticia Ocampos was taken to anti-corruption prosecutors for questioning; her lawyer denies any role in the disputed invoices.",
+   "es": "Leticia Ocampos fue llevada ante los fiscales anticorrupción para su indagatoria; su abogado niega intervención en las facturas cuestionadas.",
+   "refs": [
+    "bot:event:0157",
+    "bot:event:0158"
+   ]
+  },
+  {
+   "en": "Central bank director Rivarola says ueno's loss exceeds USD 1.5 billion and may grow.",
+   "es": "El director del Banco Central Rivarola dice que la pérdida de ueno supera los USD 1.500 millones y podría crecer.",
+   "refs": [
+    "bot:event:0153"
+   ]
+  },
+  {
+   "en": "The central bank expects to award ueno asset bids on Thursday and start paying larger depositors on Friday; coverage figures differ between directors.",
+   "es": "El Banco Central prevé adjudicar el jueves las ofertas por activos de ueno y empezar a pagar a grandes ahorristas el viernes; las cifras de cobertura difieren entre directores.",
+   "refs": [
+    "bot:event:0154",
+    "bot:event:0153"
+   ]
+  },
+  {
+   "en": "The Comptroller's complaint compares the builder's invoices for Peña's Asunción house with his declared value; the tax authority is preparing a report on alleged invoice simulation.",
+   "es": "La denuncia de la Contraloría compara lo facturado por la constructora por la casa de Peña en Asunción con lo declarado; la DNIT prepara un informe sobre la presunta simulación de facturas.",
+   "refs": [
+    "bot:event:0159",
+    "bot:event:0160"
+   ]
+  },
+  {
+   "en": "Gustale's lawyer says outside auditors wrote off ten loans the weekend before the resolution (defendant's account).",
+   "es": "El abogado de Gustale dice que auditores externos dieron por incobrables diez préstamos el fin de semana previo a la resolución (versión de un imputado).",
+   "refs": [
+    "bot:event:0156"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Central bank director Pedro Acosta says bids for ueno's assets are to be awarded on Thursday and winning banks would start paying depositors above the guarantee from Friday; per-depositor coverage figures differ (up to G. 500 million per account vs G. 2,000–5,000 million per person).",
+   "es": "El director del Banco Central Pedro Acosta dice que las ofertas por los activos de ueno se adjudicarán el jueves y que las entidades adjudicadas comenzarían a pagar a los ahorristas por encima de la garantía desde el viernes; las cifras de cobertura por depositante difieren (hasta G. 500 millones por cuenta frente a G. 2.000–5.000 millones por persona).",
+   "refs": [
+    "bot:event:0154",
+    "bot:event:0153"
+   ]
+  }
+ ],
+ "needs_human": [
+  "No party ids exist for Leticia Ocampos or the tax authority (DNIT); they appear only in the text of E_OCA3, E_PRD and E_DNIT.",
+  "E_RIV / E_ACO: per-depositor coverage conflict (G. 2,000–5,000 million per person, Rivarola, vs up to G. 500 million per account, Acosta) — kept in separate rows per the conflicting-figures rule. ABC prints the tender dates as 5/6 December, which do not match Thursday/Friday in 2026 (3/4 December); HOY gives weekdays only.",
+  "E_GAR: conflicting details in press — directorship until 4 Nov 2025 (ÚH, citing the charging document) vs 'not a director since 2023' (defence); travelling alone (police) vs with family (HOY/Telefuturo). A late 780 AM post says he appeared before judge Estigarribia for a measures hearing; outcome not known at cut-off.",
+  "Not delivered: Gustale defence's 2021 account involving a named third party and the late prosecutor Pecci (C-DIR-26) and El Nacional's single-outlet report of Gustale's claims about sponsorship spending (part of C-DIR-27) — third-party allegations; Julio Rey's announced filing about ex-IPS president Jorge Brítez (C-DIR-28) — content still unverified."
+ ]
+}
