@@ -1,0 +1,157 @@
+{
+ "generated_at": "2026-12-02T12:48:00-08:00",
+ "dossier_version": "v4.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-02_1233.json",
+ "previous_run": "2026-12-02_0627",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-02-fiscalia-amplia-imputacion-pena-enriquecimiento-lavado",
+   "src:1000noticias-2026-12-02-fiscalia-amplio-imputacion-pena-complice-exprimera-dama",
+   "src:ultimahora-2026-12-02-juez-admite-imputacion-leticia-ocampos-audiencia",
+   "src:1000noticias-2026-12-02-juez-concede-medidas-alternativas-director-grupo-hendy",
+   "src:abc-2026-12-02-diputados-sanciona-proyecto-pago-4000-desempleados",
+   "src:ultimahora-2026-12-02-patrocinio-ueno-snd-pago-itti",
+   "src:elnacional-2026-12-02-fiscalia-pide-dnit-rastrear-facturas-ocampos"
+  ],
+  "events": [
+   "bot:event:0161",
+   "bot:event:0162",
+   "bot:event:0163",
+   "bot:event:0164",
+   "bot:event:0165",
+   "bot:event:0166",
+   "bot:event:0167"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-50": [
+   "bot:event:0161"
+  ],
+  "C-PEN-51": [
+   "bot:event:0162"
+  ],
+  "C-PEN-52": [
+   "bot:event:0163"
+  ],
+  "C-DIR-29": [
+   "bot:event:0164"
+  ],
+  "C-OTH-64": [
+   "bot:event:0165"
+  ],
+  "C-PUB-48": [
+   "bot:event:0166"
+  ],
+  "C-PEN-49": [
+   "bot:event:0167"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-53",
+   "reason": "defence lawyer's single-outlet statement about detention comforts; not material"
+  },
+  {
+   "claim": "C-OTH-65",
+   "reason": "Senate approval of the commission rests only on the Senate's social posts; SILpy page still shows the earlier postponement; no article yet"
+  },
+  {
+   "claim": "C-OTH-66",
+   "reason": "legislators' accusations against named officials (SEPRELAD head, Comptroller) and an unverified allegation about party primaries"
+  },
+  {
+   "claim": "C-COL-47",
+   "reason": "Vice-President's general remark that bondholders are next; no mechanism, date or amount (no development)"
+  },
+  {
+   "claim": "C-CB-24",
+   "reason": "social-only (outlet X posts); defence statements"
+  },
+  {
+   "claim": "C-DIR-30",
+   "reason": "social-only; co-defendant's allegations against named companies"
+  },
+  {
+   "claim": "C-DIR-28",
+   "reason": "filing naming an ex-official whose relevance is still unverified (lawyer says no wrongdoing is alleged)"
+  },
+  {
+   "claim": "C-CB-23",
+   "reason": "only extra sources"
+  },
+  {
+   "claim": "C-OTH-60",
+   "reason": "only an extra social source"
+  },
+  {
+   "claim": "C-PEN-45",
+   "reason": "pointer/defence denial only (social)"
+  },
+  {
+   "claim": "C-PEN-47",
+   "reason": "pointer only; superseded by E_IMP/E_OCA4/E_JUEZ"
+  },
+  {
+   "claim": "C-DIR-24",
+   "reason": "pointer only; superseded by E_GAR2"
+  },
+  {
+   "claim": "C-OTH-62",
+   "reason": "pointer only"
+  },
+  {
+   "claim": "C-OTH-58",
+   "reason": "pointer only; superseded by E_LEY"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Prosecutors charged former President Santiago Peña with illicit enrichment and money laundering and former First Lady Leticia Ocampos as accomplice and co-author; both are presumed innocent.",
+   "es": "La Fiscalía imputó al expresidente Santiago Peña por enriquecimiento ilícito y lavado de activos y a la ex primera dama Leticia Ocampos como cómplice y coautora; ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0161"
+   ]
+  },
+  {
+   "en": "Prosecutors asked for house arrest with an ankle monitor for Leticia Ocampos; the judge admitted the charge and held the measures hearing the same day (outcome pending). She is presumed innocent.",
+   "es": "La Fiscalía pidió arresto domiciliario con tobillera para Leticia Ocampos; el juez admitió la imputación y realizó la audiencia de medidas el mismo día (resultado pendiente). Se presume inocente.",
+   "refs": [
+    "bot:event:0162",
+    "bot:event:0163"
+   ]
+  },
+  {
+   "en": "Grupo Hendy director Miguel Ángel Garay was released under alternative measures hours after his airport arrest; he is presumed innocent.",
+   "es": "El director del Grupo Hendy Miguel Ángel Garay fue liberado con medidas alternativas horas después de su detención en el aeropuerto; se presume inocente.",
+   "refs": [
+    "bot:event:0164"
+   ]
+  },
+  {
+   "en": "Deputies passed the law advancing up to G. 62,000 million in severance to former Grupo Vázquez workers; it now goes to the Executive.",
+   "es": "Diputados sancionó la ley que adelanta hasta G. 62.000 millones en liquidaciones a extrabajadores del Grupo Vázquez; pasa al Ejecutivo.",
+   "refs": [
+    "bot:event:0165"
+   ]
+  },
+  {
+   "en": "The tax authority opened an audit of invoices linked to the San Bernardino house; itti, not ueno, paid the national arena sponsorship.",
+   "es": "La DNIT abrió una fiscalización de las facturas ligadas a la casa de San Bernardino; itti, y no ueno, pagó el patrocinio de la Arena de la SND.",
+   "refs": [
+    "bot:event:0167",
+    "bot:event:0166"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "No party ids exist for Leticia Ocampos, the tax authority (DNIT) or the National Sports Secretariat (SND); they appear only in the text of E_IMP, E_OCA4, E_JUEZ, E_DNIT2 and E_SND.",
+  "E_JUEZ: the measures hearing (17:30 Paraguay, 12:30 PT) was under way at cut-off; the outcome will need a follow-up row next run.",
+  "E_IMP: variants in press — Última Hora names the interior firm 'SV Estudios EAS Unipersonal' and writes 'siete pagos de USD 350.000' (MP: CV Studio E.A.S. Unipersonal; seven instalments for about USD 350,000 in total); some outlets list seven prosecutors, the MP eight. The MP's G. 1,034.7 million house under-valuation differs in basis from the ABC comparison delivered in bot:event:0121's line (land included there).",
+  "E_GAR2: wording differs between 'caución de Gs. 500 millones' (1000 Noticias social post) and 'embargo preventivo de inmuebles' up to G. 500 million (article); the row follows the article.",
+  "E_LEY: beneficiary counts conflict — 3,682 workers in 29 firms (Última Hora, El Nacional), about 4,000 (ABC), more than 4,000 with unions estimating about 6,000 (1000 Noticias).",
+  "Not delivered: the Senate's approval of a merged special commission on ueno (only the Senate's X posts so far); senators' accusations against the SEPRELAD head and the Comptroller and an allegation of ueno money in party primaries (accusations against named people)."
+ ]
+}
