@@ -1,5 +1,196 @@
 [
  {
+  "executed_at": "2026-12-02T08:12:46-08:00",
+  "run": "2026-12-02_0627",
+  "data_to": "2026-12-02",
+  "input": {
+   "en": "Monitoring dossier v3.9, generated 2 Dec 2026 06:42 PT",
+   "es": "Dossier de monitoreo v3.9, generado el 2 Dec 2026 06:42 PT"
+  },
+  "counts": {
+   "events": 9,
+   "figures": 0,
+   "sources": 9
+  },
+  "items": [
+   {
+    "en": "Grupo Hendy director Miguel Ángel Garay, charged in the ueno case, was detained at Asunción airport before a flight to Miami. He is presumed innocent.",
+    "es": "El director del Grupo Hendy Miguel Ángel Garay, imputado en la causa ueno, fue detenido en el aeropuerto de Asunción antes de un vuelo a Miami. Se presume inocente.",
+    "refs": [
+     "bot:event:0151",
+     "bot:event:0152"
+    ]
+   },
+   {
+    "en": "Leticia Ocampos was taken to anti-corruption prosecutors for questioning. She has not been charged and is presumed innocent.",
+    "es": "Leticia Ocampos fue llevada ante los fiscales anticorrupción para su indagatoria. No está imputada y se presume inocente.",
+    "refs": [
+     "bot:event:0157"
+    ]
+   },
+   {
+    "en": "Central bank director Rivarola says ueno's loss exceeds USD 1.5 billion and may grow.",
+    "es": "El director del Banco Central Rivarola dice que la pérdida de ueno supera los USD 1.500 millones y podría crecer.",
+    "refs": [
+     "bot:event:0153"
+    ]
+   },
+   {
+    "en": "The central bank expects to award ueno asset bids on Thursday and start paying larger depositors on Friday; coverage figures differ between directors.",
+    "es": "El Banco Central prevé adjudicar el jueves las ofertas por activos de ueno y empezar a pagar a grandes ahorristas el viernes; las cifras de cobertura difieren entre directores.",
+    "refs": [
+     "bot:event:0154",
+     "bot:event:0153"
+    ]
+   },
+   {
+    "en": "The Comptroller's complaint compares the builder's invoices for Peña's Asunción house with his declared value; the tax authority is preparing a report on alleged invoice simulation.",
+    "es": "La denuncia de la Contraloría compara lo facturado por la constructora por la casa de Peña en Asunción con lo declarado; la DNIT prepara un informe sobre la presunta simulación de facturas.",
+    "refs": [
+     "bot:event:0159",
+     "bot:event:0160"
+    ]
+   },
+   {
+    "en": "Gustale's lawyer says outside auditors wrote off ten loans the weekend before the resolution (defendant's account).",
+    "es": "El abogado de Gustale dice que auditores externos dieron por incobrables diez préstamos el fin de semana previo a la resolución (versión de un imputado).",
+    "refs": [
+     "bot:event:0156"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check. One delivered row (bot:event:0158) was withheld at review under the editorial rules.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana. Una fila entregada (bot:event:0158) fue retenida en la revisión por las reglas editoriales."
+  }
+ },
+ {
+  "executed_at": "2026-12-02T08:12:46-08:00",
+  "run": "2026-12-01_1836",
+  "data_to": "2026-12-01",
+  "input": {
+   "en": "Monitoring dossier v3.8, generated 1 Dec 2026 18:50 PT",
+   "es": "Dossier de monitoreo v3.8, generado el 1 Dec 2026 18:50 PT"
+  },
+  "counts": {
+   "events": 9,
+   "figures": 0,
+   "sources": 9
+  },
+  "items": [
+   {
+    "en": "Former First Lady Leticia Ocampos was held overnight after her detention; prosecutors seized her phone; questioning is set for 2 December. She has not been charged and is presumed innocent.",
+    "es": "La ex primera dama Leticia Ocampos pasó la noche detenida; la Fiscalía incautó su teléfono; la indagatoria está fijada para el 2 de diciembre. No está imputada y se presume inocente.",
+    "refs": [
+     "bot:event:0148"
+    ]
+   },
+   {
+    "en": "Peña's lawyer says the cash payments for the San Bernardino house came from Peña, not from Ocampos.",
+    "es": "El abogado de Peña dice que los pagos en efectivo por la casa de San Bernardino provenían de Peña y no de Ocampos.",
+    "refs": [
+     "bot:event:0147"
+    ]
+   },
+   {
+    "en": "Gustale told prosecutors the central bank knew of ueno's problem since June and withdrew support abruptly (defendant's account).",
+    "es": "Gustale dijo a la Fiscalía que el Banco Central conocía el problema de ueno desde junio y retiró su apoyo abruptamente (versión de un imputado).",
+    "refs": [
+     "bot:event:0146"
+    ]
+   },
+   {
+    "en": "The Senate completed the central bank board with two new directors.",
+    "es": "El Senado completó el directorio del Banco Central con dos nuevos directores.",
+    "refs": [
+     "bot:event:0142"
+    ]
+   },
+   {
+    "en": "Ueno mutual funds were valued 7.94% (USD) and 4.76% (PYG) below 2 November for redemptions.",
+    "es": "Los fondos mutuos de Ueno se valuaron 7,94% (USD) y 4,76% (PYG) por debajo del 2 de noviembre para los rescates.",
+    "refs": [
+     "bot:event:0143"
+    ]
+   },
+   {
+    "en": "S&P kept Paraguay at BBB- but said the ueno collapse exposed supervision and governance failings.",
+    "es": "S&P mantuvo a Paraguay en BBB- pero señaló que la caída de ueno expuso fallas de supervisión y gobernanza.",
+    "refs": [
+     "bot:event:0150"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-02T08:12:46-08:00",
+  "run": "2026-12-01_1232",
+  "data_to": "2026-12-01",
+  "input": {
+   "en": "Monitoring dossier v3.7, generated 1 Dec 2026 12:44 PT",
+   "es": "Dossier de monitoreo v3.7, generado el 1 Dec 2026 12:44 PT"
+  },
+  "counts": {
+   "events": 13,
+   "figures": 0,
+   "sources": 13
+  },
+  "items": [
+   {
+    "en": "Prosecutors ordered and executed the detention of former First Lady Leticia Ocampos (alleged illicit enrichment, criminal association, laundering). She has not been charged and is presumed innocent.",
+    "es": "La Fiscalía ordenó y ejecutó la detención de la ex primera dama Leticia Ocampos (supuesto enriquecimiento ilícito, asociación criminal, lavado). No está imputada y se presume inocente.",
+    "refs": [
+     "bot:event:0129"
+    ]
+   },
+   {
+    "en": "Former ueno president Gustale told prosecutors he did not know of the linked-firm loans and blamed other directors (defendant's account; all are presumed innocent).",
+    "es": "El expresidente de ueno Gustale dijo a la Fiscalía que desconocía los préstamos a vinculadas y culpó a otros directores (versión de un imputado; todos se presumen inocentes).",
+    "refs": [
+     "bot:event:0130"
+    ]
+   },
+   {
+    "en": "The Senate approved the severance advance for Grupo Vázquez workers and sending confiscated-asset proceeds to victims.",
+    "es": "El Senado aprobó el anticipo de liquidación para trabajadores del Grupo Vázquez y destinar lo comisado a las víctimas.",
+    "refs": [
+     "bot:event:0131",
+     "bot:event:0132"
+    ]
+   },
+   {
+    "en": "A judge froze USD 750,000 deposited by CONMEBOL's Alejandro Domínguez in a suit against Grupo Vázquez.",
+    "es": "Un juez inmovilizó USD 750.000 depositados por Alejandro Domínguez, de la Conmebol, en una demanda contra el Grupo Vázquez.",
+    "refs": [
+     "bot:event:0133"
+    ]
+   },
+   {
+    "en": "Alliana says some 11,000 ueno clients start moving to other banks this week; late-payment interest waived to 18 Dec.",
+    "es": "Alliana dice que unos 11.000 clientes de ueno empiezan a traspasarse esta semana; sin intereses moratorios hasta el 18 de diciembre.",
+    "refs": [
+     "bot:event:0135",
+     "bot:event:0134"
+    ]
+   },
+   {
+    "en": "A ueno–Petropar deal tied fuel refunds to USD 55 million in deposits, a deputy revealed.",
+    "es": "Un acuerdo ueno–Petropar ataba reintegros de combustible a USD 55 millones en depósitos, reveló una diputada.",
+    "refs": [
+     "bot:event:0136"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-01T13:26:00-08:00",
   "run": "manual-2026-12-01-gustale",
   "data_to": "2026-12-01",

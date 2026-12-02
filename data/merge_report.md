@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 128 | 0 |
+| bot.events.jsonl | 159 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 134 | 0 |
+| bot.sources.jsonl | 165 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -83,11 +83,11 @@ Every correction could be applied.
 - `org:wepa` -> `org:redisa` (applied): Press and Solventa give Wepa as the brand of Red Digital S.A. (REDISA); Rey says WEPA ran the former Visión Banco branches. Caveat: ABC (12 Oct) pairs the brands the other way round ("Redipro (Wepa)"); medium confidence.
 - `org:bankitti` -> `org:itti` (applied): "Bankitti" is ITTI's banking-software product/brand (press:fact:0218 files Bankitti metrics under org:itti); the record says L. F. Ríos is an "employee" at Bankitti. Medium confidence; if kept separate, add a brand_of link.
 
-- alias in force: `auth:diputados` -> `auth:camara-de-diputados` (4 references rewritten)
+- alias in force: `auth:diputados` -> `auth:camara-de-diputados` (6 references rewritten)
 - alias in force: `org:bankitti` -> `org:itti` (3 references rewritten)
 - alias in force: `org:credicentro` -> `org:ueno-holding` (3 references rewritten)
 - alias in force: `org:muv` -> `org:click-sa-muv` (2 references rewritten)
-- alias in force: `org:wepa` -> `org:redisa` (3 references rewritten)
+- alias in force: `org:wepa` -> `org:redisa` (4 references rewritten)
 - alias in force: `person:luis-pinanez` -> `person:luis-lionel-pinanez` (4 references rewritten)
 
 ## Verification marks, hidden rows, source kinds
@@ -291,9 +291,12 @@ None.
 - src:1000noticias-2026-11-27-itaipu-desmiente-royalties: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-11-27-juez-rechaza-pedido-grupo-vazquez: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-11-28-fiscalia-imputa-exministro-mef-prision: source date 2026-11-28 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-01-exdirector-juridico-bcp: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-01-juez-rechaza-nulidad-grupo-vazquez: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-21-cpm: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-afpisa-plan: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-liquidacion-fondos: source date 2026-11-25 is after the 2026-11-20 cutoff
+- src:5dias-2026-12-01-grupo-vazquez-retuvo-aportes-ips: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-11-21-cramer: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:abc-2026-11-21-ejercito-itti: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:abc-2026-11-21-gsr-family: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -356,11 +359,20 @@ None.
 - src:abc-2026-11-30-luz-verde-transferir-depositos: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:abc-2026-11-30-maidana-dictamen-senabico: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:abc-2026-11-30-miguel-vazquez-hablara: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-esto-revelo-gustale: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-gustale-declara-hoy: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-juez-bloquea-750000-dominguez: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-julio-rey-nuevos-documentos: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-ocampos-detenida-celular-incautado: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-prestamos-ips-3500-pedidos: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-prestamos-ips-paralizados: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-rescate-fondos-mutuos-valor: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-senado-completa-vacancias-bcp: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-01-senado-remate-bienes-victimas: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-trabajadores-grupo-vazquez-congreso: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-zarate-mendoza-benitez-denunciados: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-02-pena-subdeclaro-casa-asuncion: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:abc-2026-12-02-perdida-ueno-supera-1500-millones-rivarola: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -387,6 +399,7 @@ None.
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-rolon-onu: source date 2026-11-21 is after the 2026-11-20 cutoff
+- src:forbespy-2026-12-01-sp-mantiene-grado-inversion: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:gustale-acta-p01: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:gustale-acta-p15: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:gustale-acta-p17: source date 2026-12-01 is after the 2026-11-20 cutoff
@@ -431,6 +444,9 @@ None.
 - src:hoy-2026-11-30-gustale-subgrupo: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:hoy-2026-11-30-senado-extraordinaria-bcp: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:hoy-2026-12-01-bcp-liquido-400-trabajadores: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:hoy-2026-12-02-bcp-preve-pago-grandes-ahorristas-viernes: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:hoy-2026-12-02-exdirector-bcp-pidio-vacaciones-carcel: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:hoy-2026-12-02-ultimas-horas-ueno-giro-bcp-auditores: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-afd-ips: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-itaipu-bancos: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-schreiner: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -462,7 +478,12 @@ None.
 - src:lanacion-2026-11-29-gobierno-fondo-trabajadores-grupo-vazquez: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-30-bcp-devolver-hasta-1000-millones: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-30-diputados-analiza-ueno: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-01-alliana-11000-ahorristas: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-01-bcp-extiende-plazo-18-diciembre: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-01-contraloria-denuncia-pena: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-01-mef-contratos-grupo-vazquez: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-01-preda-pagos-leticia-pena: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-02-detienen-aeropuerto-director-grupo-hendy: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
 - src:mediosdelestado-2026-11-27-ips-cobertura-trabajadores-grupo-vazquez: source date 2026-11-27 is after the 2026-11-20 cutoff
@@ -481,6 +502,7 @@ None.
 - src:rdn-2026-11-27-senabico-subasta-bienes: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:rdn-2026-11-30-britez-no-procesado: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:rdn-2026-11-30-otp-niega-pago-dominguez: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:rdn-2026-12-01-caja-bancaria-ueno: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:senado-2026-11-23-unificar: source date 2026-11-23 is after the 2026-11-20 cutoff
 - src:senado-2026-11-30-aconsejan-anticipo: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:senado-2026-11-30-sesion-extraordinaria: source date 2026-11-30 is after the 2026-11-20 cutoff
@@ -528,7 +550,16 @@ None.
 - src:ultimahora-2026-11-30-nakayama-rechaza-acuerdo-zarate: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-rivarola-debio-intervenir: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-11-30-zarate-lista-espera: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-01-bcp-solto-la-mano-ueno: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-01-denuncia-datos-biometricos: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-01-fiscalia-ordena-detencion-ocampos: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-01-nuevo-libelo-contralor: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-01-reuniones-clandestinas-pena-vazquez: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-01-senado-fondo-62000-millones: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-01-ueno-condiciono-petropar: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-02-creditos-sin-respaldo-detenido-aeropuerto: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-02-fiscalia-pide-informe-dnit-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-02-leticia-ocampos-llega-fiscalia-declaracion: source date 2026-12-02 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -657,6 +688,36 @@ None.
 - bot:event:0126: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0127: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0128: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0129: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0130: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0131: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0132: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0133: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0134: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0135: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0137: date 2026-11-26 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0138: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0139: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0140: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0141: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0142: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0143: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0144: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0145: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0146: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0147: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0148: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0149: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0150: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0151: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0152: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0153: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0154: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0155: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0156: date 2026-12-01 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0157: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0159: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0160: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
