@@ -1,5 +1,62 @@
 [
  {
+  "executed_at": "2026-12-02T13:09:08-08:00",
+  "run": "2026-12-02_1233",
+  "data_to": "2026-12-02",
+  "input": {
+   "en": "Monitoring dossier v4.0, generated 2 Dec 2026 12:48 PT",
+   "es": "Dossier de monitoreo v4.0, generado el 2 Dec 2026 12:48 PT"
+  },
+  "counts": {
+   "events": 7,
+   "figures": 0,
+   "sources": 7
+  },
+  "items": [
+   {
+    "en": "Prosecutors charged former President Santiago Peña with illicit enrichment and money laundering and former First Lady Leticia Ocampos as accomplice and co-author; both are presumed innocent.",
+    "es": "La Fiscalía imputó al expresidente Santiago Peña por enriquecimiento ilícito y lavado de activos y a la ex primera dama Leticia Ocampos como cómplice y coautora; ambos se presumen inocentes.",
+    "refs": [
+     "bot:event:0161"
+    ]
+   },
+   {
+    "en": "Prosecutors asked for house arrest with an ankle monitor for Leticia Ocampos; the judge admitted the charge and held the measures hearing the same day (outcome pending). She is presumed innocent.",
+    "es": "La Fiscalía pidió arresto domiciliario con tobillera para Leticia Ocampos; el juez admitió la imputación y realizó la audiencia de medidas el mismo día (resultado pendiente). Se presume inocente.",
+    "refs": [
+     "bot:event:0162",
+     "bot:event:0163"
+    ]
+   },
+   {
+    "en": "Grupo Hendy director Miguel Ángel Garay was released under alternative measures hours after his airport arrest; he is presumed innocent.",
+    "es": "El director del Grupo Hendy Miguel Ángel Garay fue liberado con medidas alternativas horas después de su detención en el aeropuerto; se presume inocente.",
+    "refs": [
+     "bot:event:0164"
+    ]
+   },
+   {
+    "en": "Deputies passed the law advancing up to G. 62,000 million in severance to former Grupo Vázquez workers; it now goes to the Executive.",
+    "es": "Diputados sancionó la ley que adelanta hasta G. 62.000 millones en liquidaciones a extrabajadores del Grupo Vázquez; pasa al Ejecutivo.",
+    "refs": [
+     "bot:event:0165"
+    ]
+   },
+   {
+    "en": "The tax authority opened an audit of invoices linked to the San Bernardino house; itti, not ueno, paid the national arena sponsorship.",
+    "es": "La DNIT abrió una fiscalización de las facturas ligadas a la casa de San Bernardino; itti, y no ueno, pagó el patrocinio de la Arena de la SND.",
+    "refs": [
+     "bot:event:0167",
+     "bot:event:0166"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 6 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 6 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-02T08:12:46-08:00",
   "run": "2026-12-02_0627",
   "data_to": "2026-12-02",

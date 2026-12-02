@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 159 | 0 |
+| bot.events.jsonl | 166 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 165 | 0 |
+| bot.sources.jsonl | 172 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -293,6 +293,8 @@ None.
 - src:1000noticias-2026-11-28-fiscalia-imputa-exministro-mef-prision: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-01-exdirector-juridico-bcp: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-01-juez-rechaza-nulidad-grupo-vazquez: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-02-fiscalia-amplio-imputacion-pena-complice-exprimera-dama: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-02-juez-concede-medidas-alternativas-director-grupo-hendy: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-21-cpm: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-afpisa-plan: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-liquidacion-fondos: source date 2026-11-25 is after the 2026-11-20 cutoff
@@ -371,6 +373,7 @@ None.
 - src:abc-2026-12-01-senado-remate-bienes-victimas: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-trabajadores-grupo-vazquez-congreso: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-zarate-mendoza-benitez-denunciados: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-02-diputados-sanciona-proyecto-pago-4000-desempleados: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-pena-subdeclaro-casa-asuncion: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-perdida-ueno-supera-1500-millones-rivarola: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -395,6 +398,7 @@ None.
 - src:elnacional-2026-11-27-abreu-no-imputado: source date 2026-11-27 is after the 2026-11-20 cutoff
 - src:elnacional-2026-11-29-bcp-balance-exclusion: source date 2026-11-29 is after the 2026-11-20 cutoff
 - src:elnacional-2026-11-30-rivarola-intervenir-julio: source date 2026-11-30 is after the 2026-11-20 cutoff
+- src:elnacional-2026-12-02-fiscalia-pide-dnit-rastrear-facturas-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-21-csj: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -558,8 +562,11 @@ None.
 - src:ultimahora-2026-12-01-senado-fondo-62000-millones: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-01-ueno-condiciono-petropar: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-02-creditos-sin-respaldo-detenido-aeropuerto: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-02-fiscalia-amplia-imputacion-pena-enriquecimiento-lavado: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-02-fiscalia-pide-informe-dnit-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-02-juez-admite-imputacion-leticia-ocampos-audiencia: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-02-leticia-ocampos-llega-fiscalia-declaracion: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-02-patrocinio-ueno-snd-pago-itti: source date 2026-12-02 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -718,6 +725,13 @@ None.
 - bot:event:0157: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0159: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0160: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0161: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0162: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0163: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0164: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0165: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0166: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0167: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
