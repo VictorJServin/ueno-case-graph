@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -466,6 +466,29 @@
    },
    "refs": [
     "bot:event:0169"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "s": "done",
+   "t": {
+    "en": "ABC Color, one month after the resolution: the BCP has credited G. 3.9 trillion (about USD 650 million) to 1,812,348 beneficiaries as the advance of up to 40 minimum wages; up to G. 106.54 million per holder of the full guarantee remains pending, net of debts. Amounts above the guarantee await the transfer to other banks",
+    "es": "ABC Color, a un mes de la resolución: el BCP acreditó G. 3,9 billones (unos USD 650 millones) a 1.812.348 beneficiarios como anticipo de hasta 40 salarios mínimos; queda pendiente hasta G. 106,54 millones por titular del total garantizado, descontadas las deudas. Los montos por encima de la garantía esperan el traspaso a otros bancos"
+   },
+   "refs": [
+    "bot:event:0175"
+   ]
+  },
+  {
+   "d": "2026-12-03",
+   "s": "done",
+   "t": {
+    "en": "El Nacional, citing BCP director Acosta: interested banks and finance companies had until 10:00 on Thursday 3 Dec to submit sealed bids for ueno's deposits and loans, followed by adjudication; the BCP expects large depositors to begin recovering deposits through the awarded institution from Friday 4 Dec, depending on operational steps. This differs from the earlier report that the offers were received on 2 Dec; no adjudication had been reported when this was prepared",
+    "es": "El Nacional, citando al director del BCP Acosta: los bancos y financieras interesados tenían plazo hasta las 10:00 del jueves 3 dic para presentar ofertas en sobre cerrado por los depósitos y créditos de ueno, seguidas de la adjudicación; el BCP prevé que los grandes ahorristas empiecen a recuperar sus depósitos a través de la entidad adjudicada desde el viernes 4 dic, según se cumplan los pasos operativos. Difiere del informe anterior según el cual las ofertas se recibieron el 2 dic; no se había informado una adjudicación al preparar esta actualización"
+   },
+   "refs": [
+    "bot:event:0176",
+    "bot:event:0170"
    ]
   },
   {

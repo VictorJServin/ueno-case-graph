@@ -1,5 +1,68 @@
 [
  {
+  "executed_at": "2026-12-03T07:15:04-08:00",
+  "run": "2026-12-03_0634",
+  "data_to": "2026-12-03",
+  "input": {
+   "en": "Monitoring dossier v4.2, generated 3 Dec 2026 06:47 PT",
+   "es": "Dossier de monitoreo v4.2, generado el 3 Dec 2026 06:47 PT"
+  },
+  "counts": {
+   "events": 7,
+   "figures": 0,
+   "sources": 7
+  },
+  "items": [
+   {
+    "en": "A judge imposed a general freeze on former First Lady Leticia Ocampos's assets and immobilised her accounts; she is presumed innocent.",
+    "es": "Un juez decretó la inhibición general de bienes de la ex primera dama Leticia Ocampos e inmovilizó sus cuentas; se presume inocente.",
+    "refs": [
+     "bot:event:0174"
+    ]
+   },
+   {
+    "en": "One month on, the guarantee-fund advance has reached 1.81 million depositors (G. 3.9 trillion).",
+    "es": "A un mes, el anticipo del Fondo de Garantía llegó a 1,81 millones de depositantes (G. 3,9 billones).",
+    "refs": [
+     "bot:event:0175"
+    ]
+   },
+   {
+    "en": "Large depositors could start recovering funds from Friday 4 December after a sealed-bid tender; reports differ on the bid date.",
+    "es": "Los grandes ahorristas podrían empezar a cobrar desde el viernes 4 de diciembre tras una licitación en sobre cerrado; los reportes difieren sobre la fecha de las ofertas.",
+    "refs": [
+     "bot:event:0176"
+    ]
+   },
+   {
+    "en": "The deposit-guarantee reform (Message 453) is in Senate committees and would bar lawsuits during a special liquidation stage.",
+    "es": "La reforma de la garantía de depósitos (Mensaje N.º 453) está en comisiones del Senado y suspendería juicios durante una etapa especial de liquidación.",
+    "refs": [
+     "bot:event:0177"
+    ]
+   },
+   {
+    "en": "Itaipú ordered a 30-day special audit of its ueno deposits; IPS and the Central Bank discussed recovering IPS's USD 516 million.",
+    "es": "Itaipú ordenó una auditoría especial de 30 días sobre sus depósitos en ueno; IPS y el BCP analizaron cómo recuperar los USD 516 millones del IPS.",
+    "refs": [
+     "bot:event:0179",
+     "bot:event:0178"
+    ]
+   },
+   {
+    "en": "The Senate's ueno commission is a single-chamber body created by merging two proposals.",
+    "es": "La comisión del Senado sobre ueno es unicameral y surgió de unificar dos propuestas.",
+    "refs": [
+     "bot:event:0180"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-02T19:14:12-08:00",
   "run": "2026-12-02_1844",
   "data_to": "2026-12-02",
