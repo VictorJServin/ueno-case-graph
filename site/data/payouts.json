@@ -492,6 +492,17 @@
    ]
   },
   {
+   "d": "2026-12-03",
+   "s": "done",
+   "t": {
+    "en": "Diario HOY: a group of affected ueno depositors called a peaceful rally outside the BCP for 12:30 on Friday 4 Dec to demand the start of the transfers of their savings; the group argues that full repayment is possible under the existing guarantee law. This is the group's position, not an official timetable",
+    "es": "Diario HOY: un grupo de ahorristas afectados de ueno convocó una manifestación pacífica frente al BCP para las 12:30 del viernes 4 dic para exigir el inicio de los traspasos de sus ahorros; el grupo sostiene que la devolución total es posible con la ley de garantía vigente. Es la posición del grupo, no un calendario oficial"
+   },
+   "refs": [
+    "bot:event:0191"
+   ]
+  },
+  {
    "d": "2026-12-02",
    "s": "next",
    "t": {

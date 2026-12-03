@@ -1,5 +1,69 @@
 [
  {
+  "executed_at": "2026-12-03T13:09:07-08:00",
+  "run": "2026-12-03_1234",
+  "data_to": "2026-12-03",
+  "input": {
+   "en": "Monitoring dossier v4.3, generated 3 Dec 2026 12:54 PT",
+   "es": "Dossier de monitoreo v4.3, generado el 3 Dec 2026 12:54 PT"
+  },
+  "counts": {
+   "events": 15,
+   "figures": 0,
+   "sources": 15
+  },
+  "items": [
+   {
+    "en": "Senate committees backed the deposit-guarantee reform for ueno with amendments; ABC reports the Treasury bond issuance was rejected and the floor vote is set for 9 December.",
+    "es": "Comisiones del Senado respaldaron con cambios la reforma de la garantía de depósitos para ueno; ABC informa que se rechazó la emisión de bonos y que el pleno la tratará el 9 de diciembre.",
+    "refs": [
+     "bot:event:0182",
+     "bot:event:0183"
+    ]
+   },
+   {
+    "en": "Prosecutors searched and inventoried an estate linked to Francisco Peña for handover to the seized-assets agency; he is presumed innocent.",
+    "es": "La Fiscalía allanó e inventarió una estancia vinculada a Francisco Peña para entregarla a la Senabico; se presume inocente.",
+    "refs": [
+     "bot:event:0181"
+    ]
+   },
+   {
+    "en": "Itaipú's acting director told senators 65% of its dollar deposits were at ueno; a committee backed the four Itaipú nominees.",
+    "es": "El director interino de Itaipú dijo a senadores que el 65% de sus depósitos en dólares estaba en ueno; una comisión respaldó a los cuatro candidatos de Itaipú.",
+    "refs": [
+     "bot:event:0186",
+     "bot:event:0185"
+    ]
+   },
+   {
+    "en": "The President says up to 80% of trapped pension funds could be recovered in three months and 95% in six, per the Central Bank.",
+    "es": "El presidente dice que, según el BCP, se podría recuperar hasta el 80% de los fondos previsionales en tres meses y el 95% en seis.",
+    "refs": [
+     "bot:event:0188"
+    ]
+   },
+   {
+    "en": "Depositors called a rally at the Central Bank for Friday 4 December, the target date for portfolio transfers.",
+    "es": "Ahorristas convocaron una manifestación frente al BCP para el viernes 4 de diciembre, fecha prevista para los traspasos.",
+    "refs": [
+     "bot:event:0191"
+    ]
+   },
+   {
+    "en": "A Central Bank director told prosecutors his supervision unit flagged ueno irregularities before July 2026.",
+    "es": "Un director del BCP declaró ante la Fiscalía que su área de supervisión detectó irregularidades en ueno antes de julio de 2026.",
+    "refs": [
+     "bot:event:0190"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-03T07:15:04-08:00",
   "run": "2026-12-03_0634",
   "data_to": "2026-12-03",
