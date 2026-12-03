@@ -1,0 +1,185 @@
+{
+ "generated_at": "2026-12-03T06:47:00-08:00",
+ "dossier_version": "v4.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-03_0634.json",
+ "previous_run": "2026-12-02_1844",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-03-juez-bloqueo-bienes-cuentas-leticia-ocampos",
+   "src:abc-2026-12-03-un-mes-caida-ueno-cuanto-se-libero",
+   "src:elnacional-2026-12-03-pago-grandes-ahorristas-viernes",
+   "src:rdn-2026-12-03-ejecutivo-pide-emitir-bonos-fgd",
+   "src:lanacion-2026-12-03-plantean-nueva-ley-titulos-ips",
+   "src:abc-2026-12-03-itaipu-ordena-auditoria-ueno",
+   "src:hoy-2026-12-03-crean-comision-unicameral-caso-ueno"
+  ],
+  "events": [
+   "bot:event:0174",
+   "bot:event:0175",
+   "bot:event:0176",
+   "bot:event:0177",
+   "bot:event:0178",
+   "bot:event:0179",
+   "bot:event:0180"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-56": [
+   "bot:event:0174"
+  ],
+  "C-COL-51": [
+   "bot:event:0175"
+  ],
+  "C-COL-52": [
+   "bot:event:0176"
+  ],
+  "C-COL-48": [
+   "bot:event:0177"
+  ],
+  "C-IPS-20": [
+   "bot:event:0178"
+  ],
+  "C-PUB-49": [
+   "bot:event:0179"
+  ],
+  "C-OTH-69": [
+   "bot:event:0180"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-57",
+   "reason": "defence lawyer's statements only (no new act)"
+  },
+  {
+   "claim": "C-IPS-21",
+   "reason": "self-interested statements by a former official; no new act"
+  },
+  {
+   "claim": "C-IPS-22",
+   "reason": "Low: social-media insinuation with no names or evidence"
+  },
+  {
+   "claim": "C-OTH-70",
+   "reason": "political allegation/opinion by a senator; no act"
+  },
+  {
+   "claim": "C-DIR-34",
+   "reason": "co-defendants' mutual allegations involving private relatives"
+  },
+  {
+   "claim": "C-DIR-35",
+   "reason": "defence lawyer's statements only (no new act)"
+  },
+  {
+   "claim": "C-LEG-63",
+   "reason": "recap tallies with different bases; no new act"
+  },
+  {
+   "claim": "C-MUN-30",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-OTH-68",
+   "reason": "complaint expansion reported only in a radio social post"
+  },
+  {
+   "claim": "C-DIR-29",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-OTH-64",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-PEN-54",
+   "reason": "extra sources only; detail delivered as E_INHIB"
+  },
+  {
+   "claim": "C-COL-49",
+   "reason": "pointer only; superseded by E_TEND"
+  },
+  {
+   "claim": "C-CB-25",
+   "reason": "extra sources only"
+  },
+  {
+   "claim": "C-OTH-67",
+   "reason": "pointer only; superseded by E_COM2"
+  },
+  {
+   "claim": "C-DIR-31",
+   "reason": "pointer only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge imposed a general freeze on former First Lady Leticia Ocampos's assets and immobilised her accounts; she is presumed innocent.",
+   "es": "Un juez decretó la inhibición general de bienes de la ex primera dama Leticia Ocampos e inmovilizó sus cuentas; se presume inocente.",
+   "refs": [
+    "bot:event:0174"
+   ]
+  },
+  {
+   "en": "One month on, the guarantee-fund advance has reached 1.81 million depositors (G. 3.9 trillion).",
+   "es": "A un mes, el anticipo del Fondo de Garantía llegó a 1,81 millones de depositantes (G. 3,9 billones).",
+   "refs": [
+    "bot:event:0175"
+   ]
+  },
+  {
+   "en": "Large depositors could start recovering funds from Friday 4 December after a sealed-bid tender; reports differ on the bid date.",
+   "es": "Los grandes ahorristas podrían empezar a cobrar desde el viernes 4 de diciembre tras una licitación en sobre cerrado; los reportes difieren sobre la fecha de las ofertas.",
+   "refs": [
+    "bot:event:0176"
+   ]
+  },
+  {
+   "en": "The deposit-guarantee reform (Message 453) is in Senate committees and would bar lawsuits during a special liquidation stage.",
+   "es": "La reforma de la garantía de depósitos (Mensaje N.º 453) está en comisiones del Senado y suspendería juicios durante una etapa especial de liquidación.",
+   "refs": [
+    "bot:event:0177"
+   ]
+  },
+  {
+   "en": "Itaipú ordered a 30-day special audit of its ueno deposits; IPS and the Central Bank discussed recovering IPS's USD 516 million.",
+   "es": "Itaipú ordenó una auditoría especial de 30 días sobre sus depósitos en ueno; IPS y el BCP analizaron cómo recuperar los USD 516 millones del IPS.",
+   "refs": [
+    "bot:event:0179",
+    "bot:event:0178"
+   ]
+  },
+  {
+   "en": "The Senate's ueno commission is a single-chamber body created by merging two proposals.",
+   "es": "La comisión del Senado sobre ueno es unicameral y surgió de unificar dos propuestas.",
+   "refs": [
+    "bot:event:0180"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "The guarantee-fund advance has reached 1,812,348 beneficiaries (G. 3.9 trillion); up to G. 106.54 million per holder remains pending.",
+   "es": "El anticipo del Fondo de Garantía llegó a 1.812.348 beneficiarios (G. 3,9 billones); quedan pendientes hasta G. 106,54 millones por titular.",
+   "refs": [
+    "bot:event:0175"
+   ]
+  },
+  {
+   "en": "Sealed bids for ueno's deposits and loans were due Thursday 3 December; transfers to awarded banks are expected from Friday 4 December.",
+   "es": "Las ofertas en sobre cerrado por los depósitos y créditos de ueno vencían el jueves 3 de diciembre; se prevén traspasos a los bancos adjudicados desde el viernes 4 de diciembre.",
+   "refs": [
+    "bot:event:0176"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #17 was merged before this run; bot/inbox was recreated from origin/main.",
+  "CORRECTION for reviewers: the v4.1 run notes attributed the X account @agparaguay to the state news agency IP; it is Agenda Paraguay, a private outlet. No delivered row cited that account (social links are refused), but bot:event:0169's provenance note mentions 'the state agency IP' — that should read Agenda Paraguay.",
+  "E_TEND conflicts with bot:event:0170: offers received Wednesday 2 Dec (ABC) vs sealed bids due Thursday 3 Dec 10:00 (El Nacional, 5Días); per-depositor ceiling G. 500M (5Días) vs G. 1,000/5,000M (ABC) vs 'up to G. 5,000M' first round (RDN citing Schreiner). No adjudication announced at cut-off.",
+  "No party id exists for Leticia Ocampos, Hugo Zárate or the cooperatives institute (INCOOP); they appear only in text.",
+  "Not delivered: co-defendants Rey and Gustale's mutual allegations (involving private relatives); defence statements on the 'Hotel La Misión' meeting; Sen. Líder Amarilla's demand to remove the Comptroller (political allegation)."
+ ]
+}
