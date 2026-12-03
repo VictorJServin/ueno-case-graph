@@ -1,0 +1,181 @@
+{
+ "generated_at": "2026-12-02T18:44:00-08:00",
+ "dossier_version": "v4.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-02_1844.json",
+ "previous_run": "2026-12-02_1233",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-02-juzgado-concede-prision-domiciliaria-leticia-ocampos",
+   "src:efe-2026-12-03-alliana-envia-congreso-ley-bienes-ueno",
+   "src:abc-2026-12-02-bcp-recibio-ofertas-bancos-viernes-transferir",
+   "src:lanacion-2026-12-02-juez-autoriza-operaciones-rescates-inversionistas",
+   "src:abc-2026-12-02-alliana-completa-directorio-bcp",
+   "src:abc-2026-12-02-senado-crea-comision-especial-megafraude-ueno"
+  ],
+  "events": [
+   "bot:event:0168",
+   "bot:event:0169",
+   "bot:event:0170",
+   "bot:event:0171",
+   "bot:event:0172",
+   "bot:event:0173"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-54": [
+   "bot:event:0168"
+  ],
+  "C-COL-48": [
+   "bot:event:0169"
+  ],
+  "C-COL-49": [
+   "bot:event:0170"
+  ],
+  "C-COL-50": [
+   "bot:event:0171"
+  ],
+  "C-CB-25": [
+   "bot:event:0172"
+  ],
+  "C-OTH-67": [
+   "bot:event:0173"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-55",
+   "reason": "defence lawyer's statements only (no new act)"
+  },
+  {
+   "claim": "C-DIR-31",
+   "reason": "co-defendant's allegations naming private relatives; single outlet"
+  },
+  {
+   "claim": "C-DIR-32",
+   "reason": "single-outlet investigation with no other outlet or MP statement (Low under delivery policy)"
+  },
+  {
+   "claim": "C-DIR-33",
+   "reason": "single outlet based on a LinkedIn profile and an anonymous source"
+  },
+  {
+   "claim": "C-OWN-07",
+   "reason": "a private party's lawyer's statement; no new court act"
+  },
+  {
+   "claim": "C-MUN-29",
+   "reason": "social-only (radio X summary); no development on the frozen municipal funds"
+  },
+  {
+   "claim": "C-OTH-68",
+   "reason": "two-line note; complainant not identified"
+  },
+  {
+   "claim": "C-PEN-52",
+   "reason": "pointer only; outcome delivered as E_DOM"
+  },
+  {
+   "claim": "C-PEN-51",
+   "reason": "pointer only"
+  },
+  {
+   "claim": "C-CB-21",
+   "reason": "pointer only; superseded by E_DEC"
+  },
+  {
+   "claim": "C-COL-46",
+   "reason": "pointer only; superseded by E_OFER"
+  },
+  {
+   "claim": "C-COL-34",
+   "reason": "pointer only; superseded by E_LEYFGD"
+  },
+  {
+   "claim": "C-OTH-65",
+   "reason": "pointer only; superseded by E_COM"
+  },
+  {
+   "claim": "C-LEG-61",
+   "reason": "pointer only"
+  },
+  {
+   "claim": "C-DIR-13",
+   "reason": "pointer only"
+  },
+  {
+   "claim": "C-COL-44",
+   "reason": "pointer only; superseded by E_FON"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge placed former First Lady Leticia Ocampos under house arrest with an electronic ankle monitor and froze her accounts and assets; she is presumed innocent.",
+   "es": "Un juez dispuso arresto domiciliario con tobillera electrónica para la ex primera dama Leticia Ocampos y congeló sus cuentas y bienes; se presume inocente.",
+   "refs": [
+    "bot:event:0168"
+   ]
+  },
+  {
+   "en": "The Executive sent Congress an urgent bill to use ueno-linked confiscated assets to pay creditors and the deposit guarantee fund, backed by Treasury bonds if needed.",
+   "es": "El Ejecutivo envió al Congreso un proyecto urgente para usar bienes comisados ligados a ueno en el pago a acreedores y al Fondo de Garantía, con bonos del Tesoro si hace falta.",
+   "refs": [
+    "bot:event:0169"
+   ]
+  },
+  {
+   "en": "The Central Bank received bank offers for ueno's portfolios and expects transfers to start on Friday 4 December.",
+   "es": "El BCP recibió ofertas de bancos por las carteras de ueno y prevé iniciar las transferencias el viernes 4 de diciembre.",
+   "refs": [
+    "bot:event:0170"
+   ]
+  },
+  {
+   "en": "A judge authorised redemption payments to the 30,183 Ueno Cash mutual-fund investors.",
+   "es": "Un juez autorizó el pago de rescates a los 30.183 inversionistas de los fondos mutuos Ueno Cash.",
+   "refs": [
+    "bot:event:0171"
+   ]
+  },
+  {
+   "en": "The Central Bank board is complete again after two decrees; the Senate created a special ueno commission.",
+   "es": "El directorio del BCP vuelve a estar completo tras dos decretos; el Senado creó una comisión especial sobre ueno.",
+   "refs": [
+    "bot:event:0172",
+    "bot:event:0173"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Bank offers for ueno's portfolios were received; transfers of deposits and loans could start on Friday 4 December.",
+   "es": "Se recibieron ofertas de bancos por las carteras de ueno; la transferencia de depósitos y créditos podría empezar el viernes 4 de diciembre.",
+   "refs": [
+    "bot:event:0170"
+   ]
+  },
+  {
+   "en": "Ueno Cash fund investors can be paid their redemptions through Investor Casa de Bolsa.",
+   "es": "Los inversionistas de los fondos Ueno Cash pueden cobrar sus rescates a través de Investor Casa de Bolsa.",
+   "refs": [
+    "bot:event:0171"
+   ]
+  },
+  {
+   "en": "A bill in Congress would redirect confiscated assets to creditors and the guarantee fund and set a payment order that includes bondholders.",
+   "es": "Un proyecto en el Congreso destinaría bienes comisados a acreedores y al Fondo de Garantía y fijaría un orden de prelación que incluye a los bonistas.",
+   "refs": [
+    "bot:event:0169"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #16 was merged before this run; bot/inbox was recreated from origin/main.",
+  "No party id exists for Leticia Ocampos, Investor Casa de Bolsa or the securities superintendency; they appear only in the text of E_DOM and E_FON.",
+  "E_LEYFGD rests on an international wire (EFE) because no Paraguayan article was located before the cut-off; the G. 300,000 million Treasury-bond cap comes only from the state agency IP's and 780 AM's social posts and is not in the row. A partisan account calls it 'Mensaje N.º 453' (unconfirmed).",
+  "E_OFER: per-depositor ceiling conflicts — G. 1,000 or 5,000 million depending on offers (ABC) vs up to G. 500 million (5Días and earlier BCP statements); offers received Wednesday (ABC) vs 'this Thursday' (5Días).",
+  "E_COM: ABC (single-chamber special commission, 180 days, up to 15 senators) and Última Hora (merger of joint-commission projects) frame the Senate vote differently.",
+  "Not delivered: Última Hora's single-outlet investigation into powers of attorney from four security firms to a detained ex-manager; Julio Rey's filing against Juan Manuel Gustale naming private relatives."
+ ]
+}
