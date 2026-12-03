@@ -1,0 +1,194 @@
+{
+ "generated_at": "2026-12-03T12:54:04-08:00",
+ "dossier_version": "v4.3",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-03_1234.json",
+ "previous_run": "2026-12-03_0634",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-03-allanan-estancia-francisco-pena-paraguari",
+   "src:senado-2026-12-03-comisiones-dictaminan-ley-garantia-depositos",
+   "src:abc-2026-12-03-comisiones-senado-rechazan-emision-bonos",
+   "src:ultimahora-2026-12-03-ejecutivo-propone-blindar-liquidador",
+   "src:senado-2026-12-03-asuntos-constitucionales-directores-itaipu",
+   "src:ultimahora-2026-12-03-itaipu-65-depositos-dolares-ueno",
+   "src:1000noticias-2026-12-03-exconsejero-us-30-millones-ips-acciones-ueno",
+   "src:lanacion-2026-12-03-bcp-recuperar-95-fondos-previsionales",
+   "src:abc-2026-12-03-ips-acuerdo-banco-atlas-prestamos",
+   "src:1000noticias-2026-12-03-exgerente-bcp-reporto-irregularidades-ueno",
+   "src:hoy-2026-12-03-ahorristas-protesta-bcp-viernes",
+   "src:ultimahora-2026-12-03-ex-trabajadores-urgen-promulgacion",
+   "src:abc-2026-12-03-dnit-delimita-responsabilidad-fiscalia-informes",
+   "src:rdn-2026-12-03-juez-autoriza-aire-heladera-pena",
+   "src:rdn-2026-12-03-diputada-datos-biometricos-ueno"
+  ],
+  "events": [
+   "bot:event:0181",
+   "bot:event:0182",
+   "bot:event:0183",
+   "bot:event:0184",
+   "bot:event:0185",
+   "bot:event:0186",
+   "bot:event:0187",
+   "bot:event:0188",
+   "bot:event:0189",
+   "bot:event:0190",
+   "bot:event:0191",
+   "bot:event:0192",
+   "bot:event:0193",
+   "bot:event:0194",
+   "bot:event:0195"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-58": [
+   "bot:event:0181"
+  ],
+  "C-COL-53": [
+   "bot:event:0182",
+   "bot:event:0183"
+  ],
+  "C-COL-48": [
+   "bot:event:0184"
+  ],
+  "C-PUB-50": [
+   "bot:event:0185",
+   "bot:event:0186"
+  ],
+  "C-IPS-23": [
+   "bot:event:0187"
+  ],
+  "C-PUB-51": [
+   "bot:event:0188"
+  ],
+  "C-IPS-24": [
+   "bot:event:0189"
+  ],
+  "C-CB-26": [
+   "bot:event:0190"
+  ],
+  "C-COL-54": [
+   "bot:event:0191"
+  ],
+  "C-OTH-71": [
+   "bot:event:0192"
+  ],
+  "C-PEN-59": [
+   "bot:event:0193"
+  ],
+  "C-PEN-26": [
+   "bot:event:0194"
+  ],
+  "C-OTH-68": [
+   "bot:event:0195"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-DIR-36",
+   "reason": "co-defendants' lawyers' mutual allegations, mostly radio social posts; involves private relatives"
+  },
+  {
+   "claim": "C-MUN-31",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-PEN-56",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-CB-25",
+   "reason": "extra sources only (BCP's own posts confirm the decrees)"
+  },
+  {
+   "claim": "C-COL-50",
+   "reason": "extra sources only"
+  },
+  {
+   "claim": "C-PUB-49",
+   "reason": "pointer only; superseded by E_ITAS/E_ZAR"
+  },
+  {
+   "claim": "C-IPS-21",
+   "reason": "extra sources only; new detail delivered as E_PER"
+  },
+  {
+   "claim": "C-OTH-69",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-DIR-34",
+   "reason": "pointer only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Senate committees backed the deposit-guarantee reform for ueno with amendments; ABC reports the Treasury bond issuance was rejected and the floor vote is set for 9 December.",
+   "es": "Comisiones del Senado respaldaron con cambios la reforma de la garantía de depósitos para ueno; ABC informa que se rechazó la emisión de bonos y que el pleno la tratará el 9 de diciembre.",
+   "refs": [
+    "bot:event:0182",
+    "bot:event:0183"
+   ]
+  },
+  {
+   "en": "Prosecutors searched and inventoried an estate linked to Francisco Peña for handover to the seized-assets agency; he is presumed innocent.",
+   "es": "La Fiscalía allanó e inventarió una estancia vinculada a Francisco Peña para entregarla a la Senabico; se presume inocente.",
+   "refs": [
+    "bot:event:0181"
+   ]
+  },
+  {
+   "en": "Itaipú's acting director told senators 65% of its dollar deposits were at ueno; a committee backed the four Itaipú nominees.",
+   "es": "El director interino de Itaipú dijo a senadores que el 65% de sus depósitos en dólares estaba en ueno; una comisión respaldó a los cuatro candidatos de Itaipú.",
+   "refs": [
+    "bot:event:0186",
+    "bot:event:0185"
+   ]
+  },
+  {
+   "en": "The President says up to 80% of trapped pension funds could be recovered in three months and 95% in six, per the Central Bank.",
+   "es": "El presidente dice que, según el BCP, se podría recuperar hasta el 80% de los fondos previsionales en tres meses y el 95% en seis.",
+   "refs": [
+    "bot:event:0188"
+   ]
+  },
+  {
+   "en": "Depositors called a rally at the Central Bank for Friday 4 December, the target date for portfolio transfers.",
+   "es": "Ahorristas convocaron una manifestación frente al BCP para el viernes 4 de diciembre, fecha prevista para los traspasos.",
+   "refs": [
+    "bot:event:0191"
+   ]
+  },
+  {
+   "en": "A Central Bank director told prosecutors his supervision unit flagged ueno irregularities before July 2026.",
+   "es": "Un director del BCP declaró ante la Fiscalía que su área de supervisión detectó irregularidades en ueno antes de julio de 2026.",
+   "refs": [
+    "bot:event:0190"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Depositors' rally at the Central Bank on Friday 4 December to demand the start of transfers; no award of ueno's portfolio lots had been reported at cut-off.",
+   "es": "Manifestación de ahorristas frente al BCP el viernes 4 de diciembre para exigir el inicio de los traspasos; al cierre no se había informado la adjudicación de los lotes de ueno.",
+   "refs": [
+    "bot:event:0191"
+   ]
+  },
+  {
+   "en": "Workers' labour-credit advance (up to G. 15.22 million per person) awaits promulgation; payment estimated 7–12 January 2027.",
+   "es": "El anticipo de créditos laborales (hasta G. 15,22 millones por persona) espera promulgación; pago estimado entre el 7 y el 12 de enero de 2027.",
+   "refs": [
+    "bot:event:0192"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #18 was merged before this run; bot/inbox was recreated from origin/main.",
+  "E_FAZ: reports conflict on the lead prosecutor (MP note/ABC/1000 Noticias: Ybycuí prosecutor Óscar Fernández; Hoy/ADN: prosecutor Ruth Karina Benítez) and the district (María Antonia vs Ybycuí per Última Hora). The row follows the official MP note.",
+  "E_BON: the bond-rejection point rests on ABC's headline; the Senate's own release (E_DICT) does not mention it and the amended text was not located. The BCP announced a press conference for 18:00 PY on 3 Dec (after cut-off).",
+  "No party ids for Hugo Zárate, Leticia Ocampos, DNIT, Banco Atlas or the depositors' group; they appear only in text.",
+  "Not delivered: Gustale vs Rey defence exchange (C-DIR-36, radio social posts); Sen. Filizzola's 'encubrimiento' accusation and VP Barrios's remarks (opinion)."
+ ]
+}
