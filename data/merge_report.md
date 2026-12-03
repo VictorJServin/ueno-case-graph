@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 166 | 0 |
+| bot.events.jsonl | 172 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 172 | 0 |
+| bot.sources.jsonl | 178 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -295,6 +295,7 @@ None.
 - src:1000noticias-2026-12-01-juez-rechaza-nulidad-grupo-vazquez: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-02-fiscalia-amplio-imputacion-pena-complice-exprimera-dama: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-02-juez-concede-medidas-alternativas-director-grupo-hendy: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-02-juzgado-concede-prision-domiciliaria-leticia-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-21-cpm: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-afpisa-plan: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-liquidacion-fondos: source date 2026-11-25 is after the 2026-11-20 cutoff
@@ -373,9 +374,12 @@ None.
 - src:abc-2026-12-01-senado-remate-bienes-victimas: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-trabajadores-grupo-vazquez-congreso: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:abc-2026-12-01-zarate-mendoza-benitez-denunciados: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:abc-2026-12-02-alliana-completa-directorio-bcp: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:abc-2026-12-02-bcp-recibio-ofertas-bancos-viernes-transferir: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-diputados-sanciona-proyecto-pago-4000-desempleados: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-pena-subdeclaro-casa-asuncion: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-perdida-ueno-supera-1500-millones-rivarola: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:abc-2026-12-02-senado-crea-comision-especial-megafraude-ueno: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -390,6 +394,7 @@ None.
 - src:asuncion-gov-2026-11-22-balance-pdf: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:cuartopoder-2026-11-28-dinac-defiende-depositos-ueno: source date 2026-11-28 is after the 2026-11-20 cutoff
 - src:dossier-v2-2026-11-21: source date 2026-11-21 is after the 2026-11-20 cutoff
+- src:efe-2026-12-03-alliana-envia-congreso-ley-bienes-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:elindependiente-2026-11-23-ips-delirio: source date 2026-11-23 is after the 2026-11-20 cutoff
 - src:elnacional-2026-11-21-filizzola: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elnacional-2026-11-21-zarate: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -488,6 +493,7 @@ None.
 - src:lanacion-2026-12-01-mef-contratos-grupo-vazquez: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-01-preda-pagos-leticia-pena: source date 2026-12-01 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-02-detienen-aeropuerto-director-grupo-hendy: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-02-juez-autoriza-operaciones-rescates-inversionistas: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
 - src:mediosdelestado-2026-11-27-ips-cobertura-trabajadores-grupo-vazquez: source date 2026-11-27 is after the 2026-11-20 cutoff
@@ -732,6 +738,12 @@ None.
 - bot:event:0165: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0166: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0167: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0168: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0169: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0170: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0171: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0172: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0173: date 2026-12-02 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

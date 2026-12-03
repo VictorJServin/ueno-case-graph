@@ -436,6 +436,40 @@
   },
   {
    "d": "2026-12-02",
+   "s": "done",
+   "t": {
+    "en": "ABC Color: BCP director Acosta says offers for ueno's loan and deposit portfolios were received on 2 Dec and the board will analyse them on 3 Dec; if satisfactory, transfers could start on Friday 4 Dec. Awarded banks would notify clients directly; the amount per depositor (G. 1,000 or 5,000 million) depends on the offers. This differs from the G. 500 million per account reported by other outlets the same day",
+    "es": "ABC Color: el director del BCP Acosta dice que el 2 dic se recibieron las ofertas por las carteras de créditos y ahorros de ueno y que el directorio las analizará el 3 dic; si son satisfactorias, las transferencias podrían empezar el viernes 4 dic. Los bancos adjudicados avisarán directamente a los clientes; el monto por depositante (G. 1.000 o 5.000 millones) dependerá de las ofertas. Difiere de los G. 500 millones por cuenta informados por otros medios el mismo día"
+   },
+   "refs": [
+    "bot:event:0170",
+    "bot:event:0154"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "s": "done",
+   "t": {
+    "en": "La Nación: a judge authorised the banking operations needed to pay redemptions to the 30,183 holders of the Ueno Cash Guaraníes and Ueno Cash Dólares funds through Investor Casa de Bolsa; the funds' money had been blocked by precautionary measures in the criminal case",
+    "es": "La Nación: un juez autorizó las operaciones bancarias necesarias para pagar los rescates a los 30.183 titulares de los fondos Ueno Cash Guaraníes y Ueno Cash Dólares a través de Investor Casa de Bolsa; los recursos de los fondos habían quedado bloqueados por medidas cautelares de la causa penal"
+   },
+   "refs": [
+    "bot:event:0171"
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "s": "done",
+   "t": {
+    "en": "EFE, citing the Senate: the Executive sent Congress an urgent bill that would redirect assets confiscated in ueno-linked cases to creditors and the deposit guarantee fund, provide for Treasury bonds if those assets do not cover the fund's net loss, and set a payment order that includes bondholders. It is a bill, not yet law",
+    "es": "EFE, citando al Senado: el Ejecutivo envió al Congreso un proyecto urgente que destinaría los bienes comisados en causas vinculadas a ueno a los acreedores y al Fondo de Garantía de Depósitos, prevé bonos del Tesoro si esos bienes no cubren la pérdida neta del fondo y fija un orden de prelación que incluye a los tenedores de bonos. Es un proyecto, aún no es ley"
+   },
+   "refs": [
+    "bot:event:0169"
+   ]
+  },
+  {
+   "d": "2026-12-02",
    "s": "next",
    "t": {
     "en": "Extension ends: exclusion balance and tender of lots to other banks",
