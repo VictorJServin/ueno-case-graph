@@ -1,0 +1,161 @@
+{
+ "generated_at": "2026-12-04T12:53:00-08:00",
+ "dossier_version": "v4.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-04_1234.json",
+ "previous_run": "2026-12-04_0632",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-04-bcp-inicia-transferencias",
+   "src:ultimahora-2026-12-04-ahorristas-reclaman-respuestas",
+   "src:lanacion-2026-12-04-ratifican-prision-directivo-seguridad",
+   "src:abc-2026-12-04-diputado-denuncia-justo-zacarias",
+   "src:ultimahora-2026-12-04-pagos-ex-trabajadores-24-25-diciembre",
+   "src:hoy-2026-12-04-embarazadas-ips-cobertura",
+   "src:hoy-2026-12-04-deliverys-monchis-exigen-liquidacion",
+   "src:ultimahora-2026-12-04-pena-defiende-su-patrimonio"
+  ],
+  "events": [
+   "bot:event:0208",
+   "bot:event:0209",
+   "bot:event:0210",
+   "bot:event:0211",
+   "bot:event:0212",
+   "bot:event:0213",
+   "bot:event:0214",
+   "bot:event:0215"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-60": [
+   "bot:event:0208"
+  ],
+  "C-COL-59": [
+   "bot:event:0209"
+  ],
+  "C-LEG-66": [
+   "bot:event:0210"
+  ],
+  "C-PUB-53": [
+   "bot:event:0211"
+  ],
+  "C-OTH-77": [
+   "bot:event:0212"
+  ],
+  "C-IPS-26": [
+   "bot:event:0213"
+  ],
+  "C-OTH-75": [
+   "bot:event:0214"
+  ],
+  "C-PEN-61": [
+   "bot:event:0215"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-76",
+   "reason": "political statement by the President at a summit; no case development"
+  },
+  {
+   "claim": "C-PUB-54",
+   "reason": "board appointments at Conatel; single outlet; not a case development"
+  },
+  {
+   "claim": "C-DIR-38",
+   "reason": "single outlet quoting an interested party's lawyer; complaint not published"
+  },
+  {
+   "claim": "C-MUN-34",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-OTH-60",
+   "reason": "restates the deputy's complaints already delivered (bot:event:0195)"
+  },
+  {
+   "claim": "C-PEN-50",
+   "reason": "extra official source only (Ministerio Público weekly bulletin confirms the delivered imputation)"
+  },
+  {
+   "claim": "C-PUB-50",
+   "reason": "new element rests only on a radio station's X post (social)"
+  },
+  {
+   "claim": "C-PEN-62",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-LEG-65",
+   "reason": "unverified accusations by a party's lawyer about unpublished evidence"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Central Bank began moving ueno depositors to other banks (up to G. 250 million more each) and launched a second tender to be awarded on 9 December.",
+   "es": "El Banco Central comenzó a trasladar a los ahorristas de ueno a otros bancos (hasta G. 250 millones más cada uno) y lanzó una segunda licitación que se adjudicará el 9 de diciembre.",
+   "refs": [
+    "bot:event:0208"
+   ]
+  },
+  {
+   "en": "Large depositors rallied at the Central Bank demanding full repayment.",
+   "es": "Grandes ahorristas se manifestaron frente al Banco Central y exigieron la devolución total.",
+   "refs": [
+    "bot:event:0209"
+   ]
+  },
+  {
+   "en": "A judge kept a security-firm director charged in a ueno-linked case in pre-trial detention; he is presumed innocent.",
+   "es": "Un juez mantuvo en prisión preventiva al directivo de una empresa de seguridad imputado en una causa vinculada a ueno; se presume inocente.",
+   "refs": [
+    "bot:event:0210"
+   ]
+  },
+  {
+   "en": "A deputy filed a criminal complaint against a former Itaipú director over USD 180 million deposited at ueno; no one has been charged.",
+   "es": "Un diputado denunció penalmente a un exdirector de Itaipú por USD 180 millones depositados en ueno; nadie fue imputado.",
+   "refs": [
+    "bot:event:0211"
+   ]
+  },
+  {
+   "en": "The Government aims to pay the first advances to former Grupo Vázquez workers on 24–25 December.",
+   "es": "El Gobierno apunta a pagar los primeros adelantos a extrabajadores del Grupo Vázquez el 24 y 25 de diciembre.",
+   "refs": [
+    "bot:event:0212"
+   ]
+  },
+  {
+   "en": "Former President Peña told prosecutors his assets were legitimate; he is presumed innocent.",
+   "es": "El expresidente Peña dijo a la Fiscalía que su patrimonio es legítimo; se presume inocente.",
+   "refs": [
+    "bot:event:0215"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "First tender: transfers to acquiring entities from 4 December, up to G. 250 million per depositor on top of the G. 120 million advance; second tender (about USD 200 million in cash) to be awarded on 9 December, aiming at up to G. 5,000 million per depositor.",
+   "es": "Primera licitación: transferencias a las entidades adquirentes desde el 4 de diciembre, hasta G. 250 millones por depositante además del adelanto de G. 120 millones; segunda licitación (unos USD 200 millones en efectivo) a adjudicarse el 9 de diciembre, con el objetivo de llegar a G. 5.000 millones por depositante.",
+   "refs": [
+    "bot:event:0208"
+   ]
+  },
+  {
+   "en": "Law 7751 advance to former workers: first payments targeted for 24–25 December.",
+   "es": "Adelanto de la Ley 7751 a extrabajadores: primeros pagos previstos para el 24 y 25 de diciembre.",
+   "refs": [
+    "bot:event:0212"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #21 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "First-tender award: acquiring banks and adjudicated amount not yet published by the Central Bank (its website returned HTTP 403 to the bot).",
+  "Not delivered (single outlet, interested party): Nubicom S.R.L. (Argentina) says it filed a complaint against Nubicom Paraguay S.A. alleging coercion (ABC).",
+  "Depositor group size conflicts: about 1,800 (ABC) vs more than 2,000 (780 AM X post); not delivered because it rests on spokespeople's statements.",
+  "Law 7751 timing conflict: payments before about 20 December (earlier Labour Ministry reports) vs 24–25 December (Presidency adviser); IPS cover 31 December (IPS legal director) vs June 2027 (Labour Minister, radio X post)."
+ ]
+}
