@@ -1,0 +1,143 @@
+{
+ "generated_at": "2026-12-03T18:45:00-08:00",
+ "dossier_version": "v4.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-03_1834.json",
+ "previous_run": "2026-12-03_1234",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-03-bcp-aprueba-balance-exclusion",
+   "src:ultimahora-2026-12-03-ueno-agujero-casi-usd-2000-millones",
+   "src:elnacional-2026-12-03-ueno-agujero-usd-1900-millones",
+   "src:abc-2026-12-03-bcp-agujero-us-1900-millones-transferir-recursos",
+   "src:abc-2026-12-03-alliana-promulga-ley-adelanto-salarial",
+   "src:abc-2026-12-03-leticia-ocampos-paga-tobillera",
+   "src:ultimahora-2026-12-03-estancia-hermano-pena-vaciada"
+  ],
+  "events": [
+   "bot:event:0196",
+   "bot:event:0197",
+   "bot:event:0198",
+   "bot:event:0199",
+   "bot:event:0200",
+   "bot:event:0201",
+   "bot:event:0202"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-55": [
+   "bot:event:0196",
+   "bot:event:0197",
+   "bot:event:0198"
+  ],
+  "C-COL-56": [
+   "bot:event:0199"
+  ],
+  "C-OTH-71": [
+   "bot:event:0200"
+  ],
+  "C-PEN-60": [
+   "bot:event:0201"
+  ],
+  "C-PEN-58": [
+   "bot:event:0202"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-64",
+   "reason": "rests only on a radio station's X post (social); no article or court record located"
+  },
+  {
+   "claim": "C-CB-27",
+   "reason": "Low confidence; single individual X account"
+  },
+  {
+   "claim": "C-OTH-72",
+   "reason": "opinion/calls at a public event; no development in the case"
+  },
+  {
+   "claim": "C-OTH-73",
+   "reason": "opinion (homilies)"
+  },
+  {
+   "claim": "C-MUN-32",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-OTH-11",
+   "reason": "political allegations by a senator (opinion); named officials not charged"
+  },
+  {
+   "claim": "C-PUB-50",
+   "reason": "new detail concerns a private family relationship (compadrazgo) not named in an official act"
+  },
+  {
+   "claim": "C-COL-52",
+   "reason": "superseded by E_TEND (updates bot:event:0176)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Central Bank approved ueno's exclusion balance: total deficit about G. 12.1 trillion (~USD 1.9 billion), with private and pension deposits fully covered.",
+   "es": "El BCP aprobó el balance de exclusión de ueno: déficit total de unos G. 12,1 billones (~USD 1.900 millones), con cobertura total de depósitos privados y previsionales.",
+   "refs": [
+    "bot:event:0196"
+   ]
+  },
+  {
+   "en": "Public-sector deposits face a shortfall of about USD 268 million (Última Hora) or USD 254 million (El Nacional).",
+   "es": "Los depósitos públicos enfrentan un déficit de unos USD 268 millones (Última Hora) o USD 254 millones (El Nacional).",
+   "refs": [
+    "bot:event:0197",
+    "bot:event:0198"
+   ]
+  },
+  {
+   "en": "The first transfer tender drew USD 279 million in offers; depositors get up to G. 250 million more from 4 December.",
+   "es": "La primera licitación de traspaso recibió ofertas por USD 279 millones; los depositantes recibirán hasta G. 250 millones más desde el 4 de diciembre.",
+   "refs": [
+    "bot:event:0199"
+   ]
+  },
+  {
+   "en": "The President promulgated Law 7751, a G. 62,000 million advance for former workers of Grupo Vázquez-linked firms.",
+   "es": "El presidente promulgó la Ley 7751, un anticipo de G. 62.000 millones para extrabajadores de firmas vinculadas al Grupo Vázquez.",
+   "refs": [
+    "bot:event:0200"
+   ]
+  },
+  {
+   "en": "The former First Lady pays her own ankle-monitor fee; the searched Peña estate showed signs of having been emptied. Both are presumed innocent.",
+   "es": "La ex primera dama paga su tobillera; la estancia allanada de los Peña mostraba signos de vaciamiento. Ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0201",
+    "bot:event:0202"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "First transfer tender: offers of USD 279 million; award on 4 December adds up to G. 250 million per depositor (about G. 370 million with the guarantee-fund advance); second tender around 9 December targets G. 5,000 million.",
+   "es": "Primera licitación de traspaso: ofertas por USD 279 millones; la adjudicación del 4 de diciembre suma hasta G. 250 millones por depositante (unos G. 370 millones con el anticipo del fondo de garantía); la segunda licitación, hacia el 9 de diciembre, apunta a G. 5.000 millones.",
+   "refs": [
+    "bot:event:0199"
+   ]
+  },
+  {
+   "en": "Law 7751 promulgated: up to G. 15.22 million per former worker from a G. 62,000 million State fund.",
+   "es": "Ley 7751 promulgada: hasta G. 15,22 millones por extrabajador, con un fondo estatal de G. 62.000 millones.",
+   "refs": [
+    "bot:event:0200"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #19 was merged before this run; bot/inbox was recreated from origin/main.",
+  "E_PUBU/E_PUBN: conflicting USD conversions of the same ~G. 1.6 trillion public-funds shortfall (USD 268M vs 254M), kept as separate rows.",
+  "E_EXCL: the BCP's own communiqué (bcp.gov.py) is behind a Cloudflare check (HTTP 403), so the row cites 1000 Noticias, which reproduces the balance figures.",
+  "E_7751: worker count conflicts (~4,000 ABC vs 3,682 Última Hora); Registro Oficial publication not yet located.",
+  "Not delivered: forensic exam of 17 Ueno Casa de Bolsa computers (Ñandutí X post only); BCP employment status of prosecuted ex-officials (single individual X account)."
+ ]
+}
