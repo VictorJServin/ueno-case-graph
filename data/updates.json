@@ -1,5 +1,62 @@
 [
  {
+  "executed_at": "2026-12-03T19:09:18-08:00",
+  "run": "2026-12-03_1834",
+  "data_to": "2026-12-03",
+  "input": {
+   "en": "Monitoring dossier v4.4, generated 3 Dec 2026 18:45 PT",
+   "es": "Dossier de monitoreo v4.4, generado el 3 Dec 2026 18:45 PT"
+  },
+  "counts": {
+   "events": 7,
+   "figures": 0,
+   "sources": 7
+  },
+  "items": [
+   {
+    "en": "The Central Bank approved ueno's exclusion balance: total deficit about G. 12.1 trillion (~USD 1.9 billion), with private and pension deposits fully covered.",
+    "es": "El BCP aprobó el balance de exclusión de ueno: déficit total de unos G. 12,1 billones (~USD 1.900 millones), con cobertura total de depósitos privados y previsionales.",
+    "refs": [
+     "bot:event:0196"
+    ]
+   },
+   {
+    "en": "Public-sector deposits face a shortfall of about USD 268 million (Última Hora) or USD 254 million (El Nacional).",
+    "es": "Los depósitos públicos enfrentan un déficit de unos USD 268 millones (Última Hora) o USD 254 millones (El Nacional).",
+    "refs": [
+     "bot:event:0197",
+     "bot:event:0198"
+    ]
+   },
+   {
+    "en": "The first transfer tender drew USD 279 million in offers; depositors get up to G. 250 million more from 4 December.",
+    "es": "La primera licitación de traspaso recibió ofertas por USD 279 millones; los depositantes recibirán hasta G. 250 millones más desde el 4 de diciembre.",
+    "refs": [
+     "bot:event:0199"
+    ]
+   },
+   {
+    "en": "The President promulgated Law 7751, a G. 62,000 million advance for former workers of Grupo Vázquez-linked firms.",
+    "es": "El presidente promulgó la Ley 7751, un anticipo de G. 62.000 millones para extrabajadores de firmas vinculadas al Grupo Vázquez.",
+    "refs": [
+     "bot:event:0200"
+    ]
+   },
+   {
+    "en": "The former First Lady pays her own ankle-monitor fee; the searched Peña estate showed signs of having been emptied. Both are presumed innocent.",
+    "es": "La ex primera dama paga su tobillera; la estancia allanada de los Peña mostraba signos de vaciamiento. Ambos se presumen inocentes.",
+    "refs": [
+     "bot:event:0201",
+     "bot:event:0202"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-03T13:09:07-08:00",
   "run": "2026-12-03_1234",
   "data_to": "2026-12-03",

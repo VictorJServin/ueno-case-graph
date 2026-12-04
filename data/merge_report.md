@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 194 | 0 |
+| bot.events.jsonl | 201 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 200 | 0 |
+| bot.sources.jsonl | 207 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -297,6 +297,7 @@ None.
 - src:1000noticias-2026-12-02-juez-concede-medidas-alternativas-director-grupo-hendy: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-02-juzgado-concede-prision-domiciliaria-leticia-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-03-allanan-estancia-francisco-pena-paraguari: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-03-bcp-aprueba-balance-exclusion: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-03-exconsejero-us-30-millones-ips-acciones-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-03-exgerente-bcp-reporto-irregularidades-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-21-cpm: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -383,11 +384,14 @@ None.
 - src:abc-2026-12-02-pena-subdeclaro-casa-asuncion: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-perdida-ueno-supera-1500-millones-rivarola: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:abc-2026-12-02-senado-crea-comision-especial-megafraude-ueno: source date 2026-12-02 is after the 2026-11-20 cutoff
+- src:abc-2026-12-03-alliana-promulga-ley-adelanto-salarial: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:abc-2026-12-03-bcp-agujero-us-1900-millones-transferir-recursos: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:abc-2026-12-03-comisiones-senado-rechazan-emision-bonos: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:abc-2026-12-03-dnit-delimita-responsabilidad-fiscalia-informes: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:abc-2026-12-03-ips-acuerdo-banco-atlas-prestamos: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:abc-2026-12-03-itaipu-ordena-auditoria-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:abc-2026-12-03-juez-bloqueo-bienes-cuentas-leticia-ocampos: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:abc-2026-12-03-leticia-ocampos-paga-tobillera: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:abc-2026-12-03-un-mes-caida-ueno-cuanto-se-libero: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -414,6 +418,7 @@ None.
 - src:elnacional-2026-11-30-rivarola-intervenir-julio: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-02-fiscalia-pide-dnit-rastrear-facturas-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-03-pago-grandes-ahorristas-viernes: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:elnacional-2026-12-03-ueno-agujero-usd-1900-millones: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-21-csj: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -593,8 +598,10 @@ None.
 - src:ultimahora-2026-12-02-leticia-ocampos-llega-fiscalia-declaracion: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-02-patrocinio-ueno-snd-pago-itti: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-03-ejecutivo-propone-blindar-liquidador: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-03-estancia-hermano-pena-vaciada: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-03-ex-trabajadores-urgen-promulgacion: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-03-itaipu-65-depositos-dolares-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-03-ueno-agujero-casi-usd-2000-millones: source date 2026-12-03 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -787,6 +794,13 @@ None.
 - bot:event:0193: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0194: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0195: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0196: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0197: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0198: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0199: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0200: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0201: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0202: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
