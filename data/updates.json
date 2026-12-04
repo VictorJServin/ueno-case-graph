@@ -1,5 +1,67 @@
 [
  {
+  "executed_at": "2026-12-04T13:14:15-08:00",
+  "run": "2026-12-04_1234",
+  "data_to": "2026-12-04",
+  "input": {
+   "en": "Monitoring dossier v4.6, generated 4 Dec 2026 12:53 PT",
+   "es": "Dossier de monitoreo v4.6, generado el 4 Dec 2026 12:53 PT"
+  },
+  "counts": {
+   "events": 8,
+   "figures": 0,
+   "sources": 8
+  },
+  "items": [
+   {
+    "en": "The Central Bank began moving ueno depositors to other banks (up to G. 250 million more each) and launched a second tender to be awarded on 9 December.",
+    "es": "El Banco Central comenzó a trasladar a los ahorristas de ueno a otros bancos (hasta G. 250 millones más cada uno) y lanzó una segunda licitación que se adjudicará el 9 de diciembre.",
+    "refs": [
+     "bot:event:0208"
+    ]
+   },
+   {
+    "en": "Large depositors rallied at the Central Bank demanding full repayment.",
+    "es": "Grandes ahorristas se manifestaron frente al Banco Central y exigieron la devolución total.",
+    "refs": [
+     "bot:event:0209"
+    ]
+   },
+   {
+    "en": "A judge kept a security-firm director charged in a ueno-linked case in pre-trial detention; he is presumed innocent.",
+    "es": "Un juez mantuvo en prisión preventiva al directivo de una empresa de seguridad imputado en una causa vinculada a ueno; se presume inocente.",
+    "refs": [
+     "bot:event:0210"
+    ]
+   },
+   {
+    "en": "A deputy filed a criminal complaint against a former Itaipú director over USD 180 million deposited at ueno; no one has been charged.",
+    "es": "Un diputado denunció penalmente a un exdirector de Itaipú por USD 180 millones depositados en ueno; nadie fue imputado.",
+    "refs": [
+     "bot:event:0211"
+    ]
+   },
+   {
+    "en": "The Government aims to pay the first advances to former Grupo Vázquez workers on 24–25 December.",
+    "es": "El Gobierno apunta a pagar los primeros adelantos a extrabajadores del Grupo Vázquez el 24 y 25 de diciembre.",
+    "refs": [
+     "bot:event:0212"
+    ]
+   },
+   {
+    "en": "Former President Peña told prosecutors his assets were legitimate; he is presumed innocent.",
+    "es": "El expresidente Peña dijo a la Fiscalía que su patrimonio es legítimo; se presume inocente.",
+    "refs": [
+     "bot:event:0215"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-04T07:10:13-08:00",
   "run": "2026-12-04_0632",
   "data_to": "2026-12-04",

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -511,6 +511,28 @@
    },
    "refs": [
     "bot:event:0199"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "s": "done",
+   "t": {
+    "en": "Última Hora, citing the BCP: transfers of ueno clients to other entities start on Friday 4 Dec through the award of the tendered assets, for which offers of USD 279 million were received. Each depositor is to receive up to G. 250 million on top of the roughly G. 120 million already advanced by the guarantee fund (about G. 370 million in total); the acquiring entities will contact depositors in the following days. The interim Superintendent of Banks said a second tender for the remaining available assets of the exclusion balance, about USD 200 million, was launched the same day, to be awarded on Wednesday 9 Dec, aiming at cover of up to G. 5,000 million per depositor. The acquiring banks had not been named publicly when this was prepared",
+    "es": "Última Hora, citando al BCP: desde el viernes 4 dic se inician las transferencias de los clientes de ueno a otras entidades mediante la adjudicación de los activos licitados, por los que se recibieron ofertas por USD 279 millones. Cada ahorrista recibiría hasta G. 250 millones adicionales a los cerca de G. 120 millones ya adelantados por el Fondo de Garantía (unos G. 370 millones en total); las entidades adquirentes contactarán a los depositantes en los próximos días. El superintendente de Bancos interino indicó que ese mismo día se lanzó una segunda licitación por el resto de los activos disponibles del balance de exclusión, unos USD 200 millones, con adjudicación el miércoles 9 dic, con el objetivo de cubrir hasta G. 5.000 millones por depositante. Los bancos adquirentes no se habían divulgado al preparar esta actualización"
+   },
+   "refs": [
+    "bot:event:0208"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "s": "done",
+   "t": {
+    "en": "Última Hora: ueno depositors demonstrated in front of the BCP at midday on Friday 4 Dec, asking for concrete answers, the effective start of the transfers and the return of 100% of deposits; they argue that the existing guarantee law already allows cover to be extended to all deposits, or propose a special law. This is the group's position, not an official timetable",
+    "es": "Última Hora: ahorristas de ueno se manifestaron frente al BCP el viernes 4 dic al mediodía y pidieron respuestas concretas, el inicio efectivo de los traspasos y la devolución del 100% de los depósitos; sostienen que la ley de garantía vigente ya permite ampliar la cobertura a la totalidad de los depósitos, o proponen una ley especial. Es la posición del grupo, no un calendario oficial"
+   },
+   "refs": [
+    "bot:event:0209"
    ]
   },
   {
