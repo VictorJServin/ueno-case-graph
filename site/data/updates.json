@@ -1,5 +1,60 @@
 [
  {
+  "executed_at": "2026-12-04T07:10:13-08:00",
+  "run": "2026-12-04_0632",
+  "data_to": "2026-12-04",
+  "input": {
+   "en": "Monitoring dossier v4.5, generated 4 Dec 2026 06:44 PT",
+   "es": "Dossier de monitoreo v4.5, generado el 4 Dec 2026 06:44 PT"
+  },
+  "counts": {
+   "events": 5,
+   "figures": 0,
+   "sources": 5
+  },
+  "items": [
+   {
+    "en": "Former President Peña will expand his statement to prosecutors later, his lawyer says; he is presumed innocent.",
+    "es": "El expresidente Peña ampliará más adelante su declaración ante la Fiscalía, según su abogado; se presume inocente.",
+    "refs": [
+     "bot:event:0203"
+    ]
+   },
+   {
+    "en": "A judge authorised forensic analysis of 17 computers seized at Ueno Casa de Bolsa, with a 20-business-day deadline.",
+    "es": "Un juez autorizó el análisis forense de 17 computadoras incautadas en Ueno Casa de Bolsa, con plazo de 20 días hábiles.",
+    "refs": [
+     "bot:event:0204"
+    ]
+   },
+   {
+    "en": "IPS used 69% of its rent fund for pensions and the year-end bonus; its request cited G. 411,789 million inaccessible at ueno.",
+    "es": "El IPS usó el 69% de su fondo de rentas para jubilaciones y aguinaldo; su pedido citó G. 411.789 millones inaccesibles en ueno.",
+    "refs": [
+     "bot:event:0205"
+    ]
+   },
+   {
+    "en": "Grupo Vázquez and Itti bondholders asked the Senate to change the confiscated-assets bill.",
+    "es": "Bonistas de Grupo Vázquez e Itti pidieron al Senado cambios al proyecto sobre bienes decomisados.",
+    "refs": [
+     "bot:event:0206"
+    ]
+   },
+   {
+    "en": "The online platform for the Law 7751 advance to former workers is due to open on 5 December.",
+    "es": "La plataforma en línea del anticipo de la Ley 7751 para extrabajadores se habilitaría el 5 de diciembre.",
+    "refs": [
+     "bot:event:0207"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-03T19:09:18-08:00",
   "run": "2026-12-03_1834",
   "data_to": "2026-12-03",
