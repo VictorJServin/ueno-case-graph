@@ -1,0 +1,151 @@
+{
+ "generated_at": "2026-12-04T06:44:25-08:00",
+ "dossier_version": "v4.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-04_0632.json",
+ "previous_run": "2026-12-03_1834",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-04-pena-volvera-a-declarar",
+   "src:lanacion-2026-12-04-fiscalia-analizara-17-computadoras",
+   "src:ultimahora-2026-12-04-ips-uso-69-fondo-de-renta",
+   "src:abc-2026-12-04-bonistas-piden-cambios-ley-decomiso",
+   "src:lanacion-2026-12-04-plataforma-adelantar-liquidaciones"
+  ],
+  "events": [
+   "bot:event:0203",
+   "bot:event:0204",
+   "bot:event:0205",
+   "bot:event:0206",
+   "bot:event:0207"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-61": [
+   "bot:event:0203"
+  ],
+  "C-LEG-64": [
+   "bot:event:0204"
+  ],
+  "C-IPS-25": [
+   "bot:event:0205"
+  ],
+  "C-COL-57": [
+   "bot:event:0206"
+  ],
+  "C-OTH-71": [
+   "bot:event:0207"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PUB-52",
+   "reason": "outlet's own single-source analysis of sworn declarations; no other outlet; no wrongdoing alleged by any authority"
+  },
+  {
+   "claim": "C-DIR-37",
+   "reason": "single outlet describing a leaked, unpublished intervention report; names private relatives"
+  },
+  {
+   "claim": "C-OTH-74",
+   "reason": "political statement (opinion) by the Vice-President; no development"
+  },
+  {
+   "claim": "C-OTH-75",
+   "reason": "rests only on radio stations' X posts (social)"
+  },
+  {
+   "claim": "C-PEN-62",
+   "reason": "detention conditions; no development in the case"
+  },
+  {
+   "claim": "C-LEG-65",
+   "reason": "unverified accusations by a party's lawyer about unpublished evidence"
+  },
+  {
+   "claim": "C-COL-58",
+   "reason": "system-wide statistic; not a case development"
+  },
+  {
+   "claim": "C-MUN-33",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-COL-56",
+   "reason": "no new development: award of the first tender not yet reported at cut-off (only a conflicting USD 270M vs 279M figure from Hoy)"
+  },
+  {
+   "claim": "C-COL-54",
+   "reason": "rally already delivered as called (bot:event:0191); outcome not yet reported"
+  },
+  {
+   "claim": "C-COL-53",
+   "reason": "only a senator's timing estimate; plenary date already delivered"
+  },
+  {
+   "claim": "C-OTH-61",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-OTH-73",
+   "reason": "opinion (homilies)"
+  },
+  {
+   "claim": "C-COL-50",
+   "reason": "extra source only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Former President Peña will expand his statement to prosecutors later, his lawyer says; he is presumed innocent.",
+   "es": "El expresidente Peña ampliará más adelante su declaración ante la Fiscalía, según su abogado; se presume inocente.",
+   "refs": [
+    "bot:event:0203"
+   ]
+  },
+  {
+   "en": "A judge authorised forensic analysis of 17 computers seized at Ueno Casa de Bolsa, with a 20-business-day deadline.",
+   "es": "Un juez autorizó el análisis forense de 17 computadoras incautadas en Ueno Casa de Bolsa, con plazo de 20 días hábiles.",
+   "refs": [
+    "bot:event:0204"
+   ]
+  },
+  {
+   "en": "IPS used 69% of its rent fund for pensions and the year-end bonus; its request cited G. 411,789 million inaccessible at ueno.",
+   "es": "El IPS usó el 69% de su fondo de rentas para jubilaciones y aguinaldo; su pedido citó G. 411.789 millones inaccesibles en ueno.",
+   "refs": [
+    "bot:event:0205"
+   ]
+  },
+  {
+   "en": "Grupo Vázquez and Itti bondholders asked the Senate to change the confiscated-assets bill.",
+   "es": "Bonistas de Grupo Vázquez e Itti pidieron al Senado cambios al proyecto sobre bienes decomisados.",
+   "refs": [
+    "bot:event:0206"
+   ]
+  },
+  {
+   "en": "The online platform for the Law 7751 advance to former workers is due to open on 5 December.",
+   "es": "La plataforma en línea del anticipo de la Ley 7751 para extrabajadores se habilitaría el 5 de diciembre.",
+   "refs": [
+    "bot:event:0207"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Law 7751 advance: registration platform from 5 December; five business days to join; payment orders about a week later.",
+   "es": "Anticipo de la Ley 7751: plataforma de registro desde el 5 de diciembre; cinco días hábiles para adherirse; órdenes de pago alrededor de una semana después.",
+   "refs": [
+    "bot:event:0207"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #20 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "Not delivered (single outlet): Diario HOY's account of a leaked BCP intervention report on a USD 4.5 million certificate of deposit pre-cancelled on 2 November by a relative of the former chairman; ABC's analysis of a former Presidency adviser's ueno deposits.",
+  "First-tender award: BCP said USD 279 million of offers; Hoy (4 December) says USD 270 million; second-tender call reported as 4 December (Hoy) vs 9 December (ABC). Not delivered until the award is reported.",
+  "Law 7751 health cover conflict: Labour Minister (radio X post) says IPS cover extended to June 2027; Infobae citing the Chamber of Deputies says 31 December."
+ ]
+}
