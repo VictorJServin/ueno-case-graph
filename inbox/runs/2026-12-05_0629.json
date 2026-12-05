@@ -1,0 +1,148 @@
+{
+ "generated_at": "2026-12-05T06:40:12-08:00",
+ "dossier_version": "v4.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-05_0629.json",
+ "previous_run": "2026-12-04_1832",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-05-juez-mantiene-preso-exgerente-juridico-bcp",
+   "src:abc-2026-12-05-jueza-ordena-embargo-miguel-vazquez-grupo-vazquez",
+   "src:ultimahora-2026-12-05-contraloria-examen-ex-altos-funcionarios-era-pena",
+   "src:lanacion-2026-12-05-analizaran-datos-equipos-ueno-casa-de-bolsa",
+   "src:abc-2026-12-05-socio-argentino-denuncia-miguel-vazquez",
+   "src:hoy-2026-12-05-inversores-cobraron-rescates-fondos-mutuos"
+  ],
+  "events": [
+   "bot:event:0217",
+   "bot:event:0218",
+   "bot:event:0219",
+   "bot:event:0220",
+   "bot:event:0221",
+   "bot:event:0222"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-28": [
+   "bot:event:0217"
+  ],
+  "C-LEG-68": [
+   "bot:event:0218"
+  ],
+  "C-OTH-79": [
+   "bot:event:0219"
+  ],
+  "C-LEG-69": [
+   "bot:event:0220"
+  ],
+  "C-DIR-38": [
+   "bot:event:0221"
+  ],
+  "C-COL-50": [
+   "bot:event:0222"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-80",
+   "reason": "an outlet's own single-source analysis of sworn declarations (Low under delivery policy)"
+  },
+  {
+   "claim": "C-COL-62",
+   "reason": "senator's announcement of intent (request not yet filed); no development"
+  },
+  {
+   "claim": "C-IPS-27",
+   "reason": "single outlet; legislative status not verified on SILpy and the bill's purpose is the outlet's interpretation"
+  },
+  {
+   "claim": "C-OTH-81",
+   "reason": "political statement / opinion (Vice-President's assessment)"
+  },
+  {
+   "claim": "C-MUN-36",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-DIR-36",
+   "reason": "mutual accusations between co-defendants' lawyers involving private relatives; unverified"
+  },
+  {
+   "claim": "C-OTH-71",
+   "reason": "official's statement of intent on timing (decree still being drafted); no development"
+  },
+  {
+   "claim": "C-COL-61",
+   "reason": "new element rests only on a radio station's X posts (social)"
+  },
+  {
+   "claim": "C-COL-53",
+   "reason": "extra source only (same Senate timetable already recorded)"
+  },
+  {
+   "claim": "C-COL-60",
+   "reason": "extra source only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge kept the former central bank legal director in pre-trial detention; he is presumed innocent.",
+   "es": "Un juez mantuvo en prisión preventiva al exgerente jurídico del Banco Central; se presume inocente.",
+   "refs": [
+    "bot:event:0217"
+   ]
+  },
+  {
+   "en": "The first Ueno Cash mutual-fund redemptions were paid to 10,205 investors.",
+   "es": "Se pagaron los primeros rescates de los fondos mutuos Ueno Cash a 10.205 inversionistas.",
+   "refs": [
+    "bot:event:0222"
+   ]
+  },
+  {
+   "en": "A labour court ordered a preventive embargo of about G. 3,314 million against Grupo Vázquez and its president over workers' claims.",
+   "es": "Un juzgado laboral ordenó un embargo preventivo de unos G. 3.314 millones contra el Grupo Vázquez y su presidente por reclamos de trabajadores.",
+   "refs": [
+    "bot:event:0218"
+   ]
+  },
+  {
+   "en": "The Comptroller's office began priority asset-declaration checks of five former Peña officials and Petropar's head.",
+   "es": "La Contraloría inició exámenes prioritarios de declaraciones juradas de cinco exfuncionarios de Peña y del titular de Petropar.",
+   "refs": [
+    "bot:event:0219"
+   ]
+  },
+  {
+   "en": "A judge authorised forensic analysis of 17 computers seized at Ueno Casa de Bolsa.",
+   "es": "Un juez autorizó el análisis forense de 17 computadoras incautadas en Ueno Casa de Bolsa.",
+   "refs": [
+    "bot:event:0220"
+   ]
+  },
+  {
+   "en": "Nubicom's Argentine owner filed a criminal complaint against Miguel Vázquez and six others; all are presumed innocent.",
+   "es": "La dueña argentina de Nubicom presentó una denuncia penal contra Miguel Vázquez y otras seis personas; todos se presumen inocentes.",
+   "refs": [
+    "bot:event:0221"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Ueno Cash mutual funds: 10,205 of 30,183 holders paid on 4 December (G. 107,030 million and US$ 8.26 million); the rest pending bank details.",
+   "es": "Fondos mutuos Ueno Cash: 10.205 de 30.183 titulares cobraron el 4 de diciembre (G. 107.030 millones y USD 8,26 millones); el resto, pendiente de datos bancarios.",
+   "refs": [
+    "bot:event:0222"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #23 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "Not delivered (single-outlet analysis): Última Hora's reading of ex-adviser Roberto Moreno's sworn declarations (net worth G. 7,922M in 2013 to G. 48,744M in 2026).",
+  "Not delivered (verify on SILpy): ABC says the IPS 'emergency' bill received tacit sanction (sanción ficta) about a week ago; promulgation or veto not reported.",
+  "Workers' advance (Law 7751) timing conflict: 'before the holidays' (Presidency legal adviser, La Nación) vs 7–12 January 2027 (workers' spokesman, earlier).",
+  "First-tender award: acquiring banks and adjudicated amount still not published by the Central Bank."
+ ]
+}
