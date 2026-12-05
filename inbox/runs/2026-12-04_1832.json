@@ -1,0 +1,80 @@
+{
+ "generated_at": "2026-12-04T18:41:21-08:00",
+ "dossier_version": "v4.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-04_1832.json",
+ "previous_run": "2026-12-04_1234",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-04-senabico-retira-maquinarias-propiedad-hermano-pena"
+  ],
+  "events": [
+   "bot:event:0216"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-58": [
+   "bot:event:0216"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-67",
+   "reason": "rests only on a radio station's X post (social); court resolution not located"
+  },
+  {
+   "claim": "C-COL-61",
+   "reason": "march announcement rests only on TV stations' X posts (social); organisers not identified"
+  },
+  {
+   "claim": "C-PUB-55",
+   "reason": "outlet's analysis of Itaipú's financial statements; context, not a case development"
+  },
+  {
+   "claim": "C-OTH-78",
+   "reason": "opinion (senator's criticism of media and prosecutors)"
+  },
+  {
+   "claim": "C-MUN-35",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-OTH-61",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-OTH-71",
+   "reason": "new elements (registry Saturday, 3,860 workers) rest only on a radio station's X post (social)"
+  },
+  {
+   "claim": "C-PEN-61",
+   "reason": "defence lawyer's statement of intent (may expand declaration later); no development"
+  },
+  {
+   "claim": "C-LEG-66",
+   "reason": "already delivered (bot:event:0210); only an extra source with procedural detail"
+  },
+  {
+   "claim": "C-DIR-38",
+   "reason": "interested party's lawyer; new details rest only on a radio station's X posts (social)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The seized-assets agency took custody of the searched estate of Francisco Peña, brother of the former President; he is presumed innocent.",
+   "es": "La Senabico tomó la custodia de la estancia allanada de Francisco Peña, hermano del expresidente; se presume inocente.",
+   "refs": [
+    "bot:event:0216"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "PR #22 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "Not delivered (social only): Radio Ñandutí reports judge Osmar Legal rejected private 'querellas adhesivas' against Peña and Carvallo, holding the State is the main victim; no article or resolution located yet.",
+  "Not delivered (social only): a depositor march over the ueno crisis is announced for 10 December in Asunción (Telefuturo, latele X posts).",
+  "Law 7751 beneficiaries conflict: 3,860 workers (Labour Minister via 780 AM X post) vs 3,682 (El Nacional) vs about 4,000 (ABC).",
+  "First-tender award: acquiring banks and adjudicated amount still not published by the Central Bank."
+ ]
+}
