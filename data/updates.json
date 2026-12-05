@@ -1,5 +1,32 @@
 [
  {
+  "executed_at": "2026-12-04T19:09:05-08:00",
+  "run": "2026-12-04_1832",
+  "data_to": "2026-12-04",
+  "input": {
+   "en": "Monitoring dossier v4.7, generated 4 Dec 2026 18:41 PT",
+   "es": "Dossier de monitoreo v4.7, generado el 4 Dec 2026 18:41 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "The seized-assets agency took custody of the searched estate of Francisco Peña, brother of the former President; he is presumed innocent.",
+    "es": "La Senabico tomó la custodia de la estancia allanada de Francisco Peña, hermano del expresidente; se presume inocente.",
+    "refs": [
+     "bot:event:0216"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-04T13:14:15-08:00",
   "run": "2026-12-04_1234",
   "data_to": "2026-12-04",

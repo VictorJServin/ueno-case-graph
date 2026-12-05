@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 214 | 0 |
+| bot.events.jsonl | 215 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 220 | 0 |
+| bot.sources.jsonl | 221 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -396,6 +396,7 @@ None.
 - src:abc-2026-12-04-bonistas-piden-cambios-ley-decomiso: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:abc-2026-12-04-diputado-denuncia-justo-zacarias: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:abc-2026-12-04-pena-volvera-a-declarar: source date 2026-12-04 is after the 2026-11-20 cutoff
+- src:abc-2026-12-04-senabico-retira-maquinarias-propiedad-hermano-pena: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -826,6 +827,7 @@ None.
 - bot:event:0213: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0214: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0215: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0216: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
