@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 221 | 0 |
+| bot.events.jsonl | 225 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 227 | 0 |
+| bot.sources.jsonl | 231 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -300,6 +300,8 @@ None.
 - src:1000noticias-2026-12-03-bcp-aprueba-balance-exclusion: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-03-exconsejero-us-30-millones-ips-acciones-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-03-exgerente-bcp-reporto-irregularidades-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-04-juez-autoriza-desbloqueo-cuentas-technoma: source date 2026-12-04 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-05-bcp-contacto-depositantes-cuentas-embargadas: source date 2026-12-05 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-05-juez-mantiene-preso-exgerente-juridico-bcp: source date 2026-12-05 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-21-cpm: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-afpisa-plan: source date 2026-11-25 is after the 2026-11-20 cutoff
@@ -622,6 +624,8 @@ None.
 - src:ultimahora-2026-12-04-pagos-ex-trabajadores-24-25-diciembre: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-04-pena-defiende-su-patrimonio: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-05-contraloria-examen-ex-altos-funcionarios-era-pena: source date 2026-12-05 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-05-diputados-instan-bcp-ampliar-medidas: source date 2026-12-05 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-05-miguel-mora-pide-jubilacion: source date 2026-12-05 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -840,6 +844,10 @@ None.
 - bot:event:0220: date 2026-12-05 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0221: date 2026-12-05 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0222: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0223: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0224: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0225: date 2026-12-05 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0226: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

@@ -1,5 +1,53 @@
 [
  {
+  "executed_at": "2026-12-05T13:13:43-08:00",
+  "run": "2026-12-05_1241",
+  "data_to": "2026-12-05",
+  "input": {
+   "en": "Monitoring dossier v4.9, generated 5 Dec 2026 12:41 PT",
+   "es": "Dossier de monitoreo v4.9, generado el 5 Dec 2026 12:41 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "A judge lifted the freeze on Grupo Vázquez firm Technoma's accounts and placed it under judicial intervention.",
+    "es": "Un juez levantó el bloqueo de las cuentas de Technoma, empresa del Grupo Vázquez, y dispuso su intervención judicial.",
+    "refs": [
+     "bot:event:0223"
+    ]
+   },
+   {
+    "en": "The Central Bank began contacting depositors whose Ueno accounts were under court embargoes.",
+    "es": "El Banco Central comenzó a contactar a depositantes de Ueno con cuentas bajo embargos judiciales.",
+    "refs": [
+     "bot:event:0224"
+    ]
+   },
+   {
+    "en": "The Central Bank president said charged former directors can only be suspended; Mora has applied to retire. Both are presumed innocent.",
+    "es": "El presidente del Banco Central dijo que los exdirectores imputados solo pueden ser suspendidos; Mora pidió jubilarse. Ambos se presumen inocentes.",
+    "refs": [
+     "bot:event:0226"
+    ]
+   },
+   {
+    "en": "Five opposition deputies urged the Central Bank to adopt extraordinary relief measures.",
+    "es": "Cinco diputados opositores instaron al Banco Central a adoptar medidas extraordinarias de alivio.",
+    "refs": [
+     "bot:event:0225"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-05T07:15:09-08:00",
   "run": "2026-12-05_0629",
   "data_to": "2026-12-05",

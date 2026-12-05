@@ -548,6 +548,17 @@
    ]
   },
   {
+   "d": "2026-12-04",
+   "s": "done",
+   "t": {
+    "en": "1000 Noticias, citing a BCP notice: on Friday 4 Dec the central bank began contacting by e-mail the ueno depositors whose accounts were blocked by court embargoes and who have not yet received the refund provided for by law; the deposit guarantee fund handles the notices. The BCP asked depositors to follow only instructions from its official notification address and not to transfer money elsewhere. The number of depositors and the amounts were not given",
+    "es": "1000 Noticias, citando un comunicado del BCP: el viernes 4 dic el Banco Central comenzó a contactar por correo electrónico a los depositantes de ueno cuyas cuentas estaban bloqueadas por embargos judiciales y que aún no recibieron la devolución prevista por la ley; las notificaciones están a cargo del Fondo de Garantía de Depósitos. El BCP pidió atenerse solo a las indicaciones de su dirección oficial de notificaciones y no transferir dinero a otros destinos. No se informó la cantidad de depositantes ni los montos"
+   },
+   "refs": [
+    "bot:event:0224"
+   ]
+  },
+  {
    "d": "2026-12-02",
    "s": "next",
    "t": {
