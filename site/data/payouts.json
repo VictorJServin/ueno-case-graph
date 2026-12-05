@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -533,6 +533,18 @@
    },
    "refs": [
     "bot:event:0209"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "s": "done",
+   "t": {
+    "en": "Hoy: Investor Casa de Bolsa, as temporary paying agent for Ueno AFPISA, transferred on 4 Dec the mutual-fund redemptions for all requests with complete data: 10,205 of the 30,183 holders, of whom 8,593 in Ueno Cash Guaraníes (G. 107,030 million) and 1,612 in Ueno Cash Dólares (USD 8.26 million); holders who did not provide bank details are to be contacted by Ueno AFPISA and are expected to be paid the following week",
+    "es": "Hoy: Investor Casa de Bolsa, como agente de pago temporal de Ueno AFPISA, transfirió el 4 dic los rescates de los fondos mutuos de todas las solicitudes con datos completos: 10.205 de los 30.183 titulares, de los cuales 8.593 de Ueno Cash Guaraníes (G. 107.030 millones) y 1.612 de Ueno Cash Dólares (USD 8,26 millones); quienes no proveyeron sus datos bancarios serán contactados por Ueno AFPISA y se estima que cobrarán la semana siguiente"
+   },
+   "refs": [
+    "bot:event:0222",
+    "bot:event:0171"
    ]
   },
   {

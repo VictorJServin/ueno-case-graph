@@ -1,5 +1,67 @@
 [
  {
+  "executed_at": "2026-12-05T07:15:09-08:00",
+  "run": "2026-12-05_0629",
+  "data_to": "2026-12-05",
+  "input": {
+   "en": "Monitoring dossier v4.8, generated 5 Dec 2026 06:40 PT",
+   "es": "Dossier de monitoreo v4.8, generado el 5 Dec 2026 06:40 PT"
+  },
+  "counts": {
+   "events": 6,
+   "figures": 0,
+   "sources": 6
+  },
+  "items": [
+   {
+    "en": "A judge kept the former central bank legal director in pre-trial detention; he is presumed innocent.",
+    "es": "Un juez mantuvo en prisión preventiva al exgerente jurídico del Banco Central; se presume inocente.",
+    "refs": [
+     "bot:event:0217"
+    ]
+   },
+   {
+    "en": "The first Ueno Cash mutual-fund redemptions were paid to 10,205 investors.",
+    "es": "Se pagaron los primeros rescates de los fondos mutuos Ueno Cash a 10.205 inversionistas.",
+    "refs": [
+     "bot:event:0222"
+    ]
+   },
+   {
+    "en": "A labour court ordered a preventive embargo of about G. 3,314 million against Grupo Vázquez and its president over workers' claims.",
+    "es": "Un juzgado laboral ordenó un embargo preventivo de unos G. 3.314 millones contra el Grupo Vázquez y su presidente por reclamos de trabajadores.",
+    "refs": [
+     "bot:event:0218"
+    ]
+   },
+   {
+    "en": "The Comptroller's office began priority asset-declaration checks of five former Peña officials and Petropar's head.",
+    "es": "La Contraloría inició exámenes prioritarios de declaraciones juradas de cinco exfuncionarios de Peña y del titular de Petropar.",
+    "refs": [
+     "bot:event:0219"
+    ]
+   },
+   {
+    "en": "A judge authorised forensic analysis of 17 computers seized at Ueno Casa de Bolsa.",
+    "es": "Un juez autorizó el análisis forense de 17 computadoras incautadas en Ueno Casa de Bolsa.",
+    "refs": [
+     "bot:event:0220"
+    ]
+   },
+   {
+    "en": "Nubicom's Argentine owner filed a criminal complaint against Miguel Vázquez and six others; all are presumed innocent.",
+    "es": "La dueña argentina de Nubicom presentó una denuncia penal contra Miguel Vázquez y otras seis personas; todos se presumen inocentes.",
+    "refs": [
+     "bot:event:0221"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-04T19:09:05-08:00",
   "run": "2026-12-04_1832",
   "data_to": "2026-12-04",
