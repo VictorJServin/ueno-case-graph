@@ -1,0 +1,120 @@
+{
+ "generated_at": "2026-12-05T12:41:50-08:00",
+ "dossier_version": "v4.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-05_1241.json",
+ "previous_run": "2026-12-05_0629",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-04-juez-autoriza-desbloqueo-cuentas-technoma",
+   "src:1000noticias-2026-12-05-bcp-contacto-depositantes-cuentas-embargadas",
+   "src:ultimahora-2026-12-05-diputados-instan-bcp-ampliar-medidas",
+   "src:ultimahora-2026-12-05-miguel-mora-pide-jubilacion"
+  ],
+  "events": [
+   "bot:event:0223",
+   "bot:event:0224",
+   "bot:event:0225",
+   "bot:event:0226"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-70": [
+   "bot:event:0223"
+  ],
+  "C-COL-65": [
+   "bot:event:0224"
+  ],
+  "C-COL-66": [
+   "bot:event:0225"
+  ],
+  "C-CB-27": [
+   "bot:event:0226"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-63",
+   "reason": "rests only on the President's X post (social); forward-looking forecast without a Central Bank document"
+  },
+  {
+   "claim": "C-COL-64",
+   "reason": "an outlet's own single-source analysis of a confidential document (Low under delivery policy)"
+  },
+  {
+   "claim": "C-DIR-38",
+   "reason": "extra sources and minor detail on a complaint already delivered (bot:event:0221)"
+  },
+  {
+   "claim": "C-LEG-68",
+   "reason": "extra source only (embargo already delivered as bot:event:0218)"
+  },
+  {
+   "claim": "C-COL-50",
+   "reason": "extra sources and unit-value detail on redemptions already delivered (bot:event:0222)"
+  },
+  {
+   "claim": "C-OTH-79",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-OTH-81",
+   "reason": "political statement / opinion"
+  },
+  {
+   "claim": "C-COL-61",
+   "reason": "savers' spokesperson's opinion; no development"
+  },
+  {
+   "claim": "C-MUN-36",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge lifted the freeze on Grupo Vázquez firm Technoma's accounts and placed it under judicial intervention.",
+   "es": "Un juez levantó el bloqueo de las cuentas de Technoma, empresa del Grupo Vázquez, y dispuso su intervención judicial.",
+   "refs": [
+    "bot:event:0223"
+   ]
+  },
+  {
+   "en": "The Central Bank began contacting depositors whose Ueno accounts were under court embargoes.",
+   "es": "El Banco Central comenzó a contactar a depositantes de Ueno con cuentas bajo embargos judiciales.",
+   "refs": [
+    "bot:event:0224"
+   ]
+  },
+  {
+   "en": "The Central Bank president said charged former directors can only be suspended; Mora has applied to retire. Both are presumed innocent.",
+   "es": "El presidente del Banco Central dijo que los exdirectores imputados solo pueden ser suspendidos; Mora pidió jubilarse. Ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0226"
+   ]
+  },
+  {
+   "en": "Five opposition deputies urged the Central Bank to adopt extraordinary relief measures.",
+   "es": "Cinco diputados opositores instaron al Banco Central a adoptar medidas extraordinarias de alivio.",
+   "refs": [
+    "bot:event:0225"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Deposit guarantee: the Central Bank began on 4 December to contact depositors whose accounts were under court embargoes to complete their refunds.",
+   "es": "Garantía de depósitos: el Banco Central comenzó el 4 de diciembre a contactar a depositantes con cuentas embargadas para completar sus devoluciones.",
+   "refs": [
+    "bot:event:0224"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #24 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "Not delivered (social only): President Alliana's X post (5 Dec) says depositors with up to G. 5,000 million are expected to recover their deposits next week; no Central Bank document located yet.",
+  "Not delivered (single-outlet analysis): Última Hora says Ueno's deposit-guarantee contributions (G. 118,725 million + US$ 6.4 million, 2024–2026) covered under 4% of the first payout, citing a confidential FGD sheet.",
+  "Workers' advance (Law 7751) timing conflict still open: 'before the holidays' vs 7–12 January 2027.",
+  "First-tender award: acquiring banks and adjudicated amount still not published by the Central Bank."
+ ]
+}
