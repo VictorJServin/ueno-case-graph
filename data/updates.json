@@ -1,5 +1,32 @@
 [
  {
+  "executed_at": "2026-12-05T19:08:50-08:00",
+  "run": "2026-12-05_1830",
+  "data_to": "2026-12-05",
+  "input": {
+   "en": "Monitoring dossier v5.0, generated 5 Dec 2026 18:39 PT",
+   "es": "Dossier de monitoreo v5.0, generado el 5 Dec 2026 18:39 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "The Inter-American Commission on Human Rights urged Paraguay to complete Ueno repayments, protect pensions and about US$ 800 million of immobilised public funds, and guarantee independent investigations.",
+    "es": "La Comisión Interamericana de Derechos Humanos instó a Paraguay a completar las devoluciones de Ueno, proteger las pensiones y unos 800 millones de dólares de fondos públicos inmovilizados, y garantizar investigaciones independientes.",
+    "refs": [
+     "bot:event:0227"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 5 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 5 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-05T13:13:43-08:00",
   "run": "2026-12-05_1241",
   "data_to": "2026-12-05",
