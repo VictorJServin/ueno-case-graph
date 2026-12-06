@@ -1,0 +1,72 @@
+{
+ "generated_at": "2026-12-05T18:39:58-08:00",
+ "dossier_version": "v5.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-05_1830.json",
+ "previous_run": "2026-12-05_1241",
+ "rows_added": {
+  "sources": [
+   "src:oas-iachr-2026-12-04-press-release-272-ueno-bank"
+  ],
+  "events": [
+   "bot:event:0227"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-OTH-82": [
+   "bot:event:0227"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-60",
+   "reason": "contested: Popular says client migration to receiving banks began 4 Dec, ABC says large depositors were still waiting; no Central Bank confirmation"
+  },
+  {
+   "claim": "C-IPS-01",
+   "reason": "only adds the IACHR-cited IPS figure, which is carried in the E_IACHR detail"
+  },
+  {
+   "claim": "C-COL-63",
+   "reason": "still rests on the President's X post relayed by radio X accounts (social); no Central Bank document"
+  },
+  {
+   "claim": "C-DIR-38",
+   "reason": "extra detail from a radio X post on a complaint already delivered (bot:event:0221); private complainant's allegations"
+  },
+  {
+   "claim": "C-LEG-65",
+   "reason": "assertions by a complainant's lawyer about unpublished phone contents (unverified accusations)"
+  },
+  {
+   "claim": "C-LEG-66",
+   "reason": "re-report of a detention ruling already in the dossier; no new development"
+  },
+  {
+   "claim": "C-PEN-62",
+   "reason": "detention conditions; no legal development"
+  },
+  {
+   "claim": "C-MUN-36",
+   "reason": "no development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Inter-American Commission on Human Rights urged Paraguay to complete Ueno repayments, protect pensions and about US$ 800 million of immobilised public funds, and guarantee independent investigations.",
+   "es": "La Comisión Interamericana de Derechos Humanos instó a Paraguay a completar las devoluciones de Ueno, proteger las pensiones y unos 800 millones de dólares de fondos públicos inmovilizados, y garantizar investigaciones independientes.",
+   "refs": [
+    "bot:event:0227"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "PR #25 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "asserted_by vocabulary has no value for an international human-rights body (IACHR); 'regulator' used — reviewer may prefer a new value.",
+  "Client migration to receiving banks: Popular (5 Dec) says it began 4 Dec; ABC (5 Dec) says large depositors still waiting — unresolved; acquiring banks still unpublished.",
+  "Not delivered (social only): President Alliana's G. 5,000 million repayment forecast for next week; no Central Bank document yet.",
+  "IACHR not added as a party (no entity row exists and entity rows are subject to the known CI hold); the IACHR is identified as the voice in the source and detail."
+ ]
+}
