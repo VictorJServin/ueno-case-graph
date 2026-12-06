@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -556,6 +556,17 @@
    },
    "refs": [
     "bot:event:0224"
+   ]
+  },
+  {
+   "d": "2026-12-04",
+   "s": "done",
+   "t": {
+    "en": "ABC Color: lawyers for holders of bonds issued by Grupo Vázquez and Itti asked a civil court in Asunción on Friday 4 Dec, as a precautionary measure, to place both companies under judicial intervention, with an independent intervenor for each until shareholders appoint new boards. The filing cites depository records at 17 Nov: G. 679,346 million plus USD 63.4 million in bonds, held by more than 1,500 investors. This is a request by the bondholders; no ruling had been reported",
+    "es": "ABC Color: los abogados de tenedores de bonos emitidos por Grupo Vázquez e Itti pidieron el viernes 4 dic a un juzgado civil de Asunción, como medida cautelar, la intervención judicial de ambas sociedades, con un interventor independiente para cada una hasta que los accionistas designen nuevos directorios. El pedido cita registros de la Caja de Valores al 17 nov: G. 679.346 millones más USD 63,4 millones en bonos, en manos de más de 1.500 inversores. Es un pedido de los bonistas; no se informó ninguna resolución"
+   },
+   "refs": [
+    "bot:event:0229"
    ]
   },
   {
