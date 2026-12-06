@@ -1,0 +1,91 @@
+{
+ "generated_at": "2026-12-06T12:38:32.981038-08:00",
+ "dossier_version": "v5.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-06_1231.json",
+ "previous_run": "2026-12-06_0631",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-03-consejo-alcance-designacion-cantero",
+   "src:lanacion-2026-12-06-rescate-fondos-mutuos-desembolsos",
+   "src:abc-2026-12-06-mercosur-apoyan-paraguay"
+  ],
+  "events": [
+   "bot:event:0230",
+   "bot:event:0231",
+   "bot:event:0232"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-72": [
+   "bot:event:0230"
+  ],
+  "C-COL-50": [
+   "bot:event:0231"
+  ],
+  "C-OTH-76": [
+   "bot:event:0232"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-64",
+   "reason": "a newspaper's own legal analysis of the detention term; no court act"
+  },
+  {
+   "claim": "C-CB-30",
+   "reason": "regulator and custodian's self-assessment at a talk; no new act"
+  },
+  {
+   "claim": "C-OTH-83",
+   "reason": "senator's estimate; source of the figure not identified (opinion-like)"
+  },
+  {
+   "claim": "C-MUN-38",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-LEG-68",
+   "reason": "extra detail only (embargo already delivered as bot:event:0218)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Unpaid Ueno Cash holders must confirm bank details by 9 December to be paid on 11 December.",
+   "es": "Los cuotapartistas de Ueno Cash aún no pagados deben confirmar datos hasta el 9 de diciembre para cobrar el 11.",
+   "refs": [
+    "bot:event:0231"
+   ]
+  },
+  {
+   "en": "The judicial council asked the Senate whether the interim Attorney General's appointment implies a vacancy.",
+   "es": "El Consejo de la Magistratura consultó al Senado si la designación interina de la fiscal general implica una vacancia.",
+   "refs": [
+    "bot:event:0230"
+   ]
+  },
+  {
+   "en": "Mercosur presidents' joint communiqué backed Paraguay's institutions after Peña's removal.",
+   "es": "El comunicado conjunto de los presidentes del Mercosur respaldó a las instituciones paraguayas tras la destitución de Peña.",
+   "refs": [
+    "bot:event:0232"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Mutual funds: Ueno Cash holders not yet paid must confirm bank data by 9 December 23:59 for payment on 11 December.",
+   "es": "Fondos mutuos: los cuotapartistas de Ueno Cash aún no pagados deben confirmar sus datos hasta el 9 de diciembre a las 23:59 para cobrar el 11 de diciembre.",
+   "refs": [
+    "bot:event:0231"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #27 was no longer open at the start of this run; bot/inbox was recreated from origin/main.",
+  "Not delivered (newspaper analysis, no court act): ABC says the illicit-enrichment charge raises the maximum pre-trial detention of former President Peña to 7 November 2027.",
+  "Date conflict on the Consejo de la Magistratura decision (2 vs 3 December) — La Nación's 3 December used.",
+  "Second asset tender adjudication expected Wednesday 9 December; Ñandutí interview with the Attorney General on 6 December not yet reported in text."
+ ]
+}
