@@ -1,5 +1,46 @@
 [
  {
+  "executed_at": "2026-12-06T13:09:00-08:00",
+  "run": "2026-12-06_1231",
+  "data_to": "2026-12-06",
+  "input": {
+   "en": "Monitoring dossier v5.2, generated 6 Dec 2026 12:38 PT",
+   "es": "Dossier de monitoreo v5.2, generado el 6 Dec 2026 12:38 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "Unpaid Ueno Cash holders must confirm bank details by 9 December to be paid on 11 December.",
+    "es": "Los cuotapartistas de Ueno Cash aún no pagados deben confirmar datos hasta el 9 de diciembre para cobrar el 11.",
+    "refs": [
+     "bot:event:0231"
+    ]
+   },
+   {
+    "en": "The judicial council asked the Senate whether the interim Attorney General's appointment implies a vacancy.",
+    "es": "El Consejo de la Magistratura consultó al Senado si la designación interina de la fiscal general implica una vacancia.",
+    "refs": [
+     "bot:event:0230"
+    ]
+   },
+   {
+    "en": "Mercosur presidents' joint communiqué backed Paraguay's institutions after Peña's removal.",
+    "es": "El comunicado conjunto de los presidentes del Mercosur respaldó a las instituciones paraguayas tras la destitución de Peña.",
+    "refs": [
+     "bot:event:0232"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-06T07:14:13-08:00",
   "run": "2026-12-06_0631",
   "data_to": "2026-12-06",

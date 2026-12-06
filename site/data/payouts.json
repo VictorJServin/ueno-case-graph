@@ -570,6 +570,17 @@
    ]
   },
   {
+   "d": "2026-12-06",
+   "s": "done",
+   "t": {
+    "en": "La Nación: Ueno Casa de Bolsa said the Ueno Cash redemptions were paid to all requests with complete, confirmed bank data. Holders not yet paid will be contacted by e-mail and must confirm their bank data through the form by 23:59 on Wednesday 9 Dec to be paid on Friday 11 Dec; transfers of 4 Dec rejected by the receiving bank are to be reprocessed by Investor Casa de Bolsa on 9 Dec. The firm said it will not ask for passwords or PINs",
+    "es": "La Nación: Ueno Casa de Bolsa comunicó que los rescates de Ueno Cash se pagaron a todas las solicitudes con datos bancarios completos y confirmados. Quienes aún no cobraron serán contactados por correo y deben confirmar sus datos bancarios mediante el formulario hasta las 23:59 del miércoles 9 dic para cobrar el viernes 11 dic; las transferencias del 4 dic rechazadas por el banco receptor serán reprocesadas por Investor Casa de Bolsa el 9 dic. La firma aclaró que no solicitará contraseñas ni PIN"
+   },
+   "refs": [
+    "bot:event:0231"
+   ]
+  },
+  {
    "d": "2026-12-02",
    "s": "next",
    "t": {
