@@ -32,14 +32,16 @@ Add one entry at the top of `data/updates.json` (when it ran, what changed, whic
 
 | Path | Contents |
 |---|---|
+| `CLAUDE.md` | start here if you are an agent: how the project fits together, rules, commands |
 | `SPEC.md` | row schema and rules for every contributor |
 | `data/raw/` | the rows, one file per contributor tag and kind |
 | `data/build_graph.py` | rows -> graph, with its own consistency checks |
 | `data/ontology.ttl`, `data/fibo_mapping.md` | the vocabulary and its FIBO alignment |
 | `shapes/ueno-shapes.ttl` | SHACL: no assertion without source, asserter and confidence |
-| `tools/` | `validate_rows.py`, `validate_graph.py` |
+| `tools/` | `validate_rows.py`, `validate_graph.py`, `apply_run.py` (logs a bot run), `vocab.py`, `render_check.js` (loads the public copy in a headless browser) |
 | `store/` | Oxigraph loader, `queries/q1..q6.rq`, optional Fuseki compose file |
 | `docs/BOT_HANDOFF.md` | the full instructions handed to the monitoring bot: schedule, files, row format, editorial rules |
+| `docs/REFRESH_RUNBOOK.md` | the review, merge, rebuild and republish procedure run after each bot delivery |
 | `docs/BOT_CONTRACT.md` | short version of the rules the validator enforces |
 | `docs/VOCAB.md` | generated list of allowed values and existing party ids |
 | `inbox/` | what the bot delivers each run: dossier JSON and run manifest |
