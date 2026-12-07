@@ -1,0 +1,74 @@
+{
+ "generated_at": "2026-12-07T12:52:13.973529-08:00",
+ "dossier_version": "v5.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-07_1229.json",
+ "previous_run": "2026-12-07_0636",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-07-juez-rechaza-querellas-pena-carvallo",
+   "src:abc-2026-12-07-fiscal-general-cooperacion-internacional-ueno"
+  ],
+  "events": [
+   "bot:event:0237",
+   "bot:event:0238"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-67": [
+   "bot:event:0237"
+  ],
+  "C-LEG-75": [
+   "bot:event:0238"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-89",
+   "reason": "senator's allegation based on unnamed informants; no document, company or person identified; no investigative step"
+  },
+  {
+   "claim": "C-COL-67",
+   "reason": "only extra details/sources (radio X posts) on an already delivered item (bot:event:0233)"
+  },
+  {
+   "claim": "C-PUB-56",
+   "reason": "political positions on a nomination; no vote or decision"
+  },
+  {
+   "claim": "C-DIR-38",
+   "reason": "only an extra radio X post; no new procedural step"
+  },
+  {
+   "claim": "C-OTH-80",
+   "reason": "only an extra source repeating known figures"
+  },
+  {
+   "claim": "C-MUN-41",
+   "reason": "no development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge rejects private complainants in the case against ex-President Peña and ex-Central Bank head Carvallo; the State is the injured party.",
+   "es": "Juez rechaza a querellantes particulares en la causa contra el expresidente Peña y el extitular del Banco Central Carvallo; el perjudicado es el Estado.",
+   "refs": [
+    "bot:event:0237"
+   ]
+  },
+  {
+   "en": "Attorney General says foreign experts, including on crypto-assets, will help trace assets abroad.",
+   "es": "La fiscal general afirma que expertos extranjeros, incluso en criptoactivos, ayudarán a rastrear activos en el exterior.",
+   "refs": [
+    "bot:event:0238"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "PR #29 was merged; bot/inbox was recreated from origin/main.",
+  "Carlos Carvallo has no id in docs/VOCAB.md, so E_QUER lists only the judge and Santiago Peña as parties; Carvallo is named in the detail.",
+  "Depositors' payment conflict still open: lawyer says no payment beyond the guarantee advance (bot:event:0233); no Central Bank reply located as of 7 Dec 12:45 PT."
+ ]
+}
