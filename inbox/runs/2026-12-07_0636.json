@@ -1,0 +1,154 @@
+{
+ "generated_at": "2026-12-07T06:52:32.534571-08:00",
+ "dossier_version": "v5.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-07_0636.json",
+ "previous_run": "2026-12-06_1231",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-07-ahorristas-denuncian-incumplimientos-bcp",
+   "src:abc-2026-12-07-grupo-vazquez-impagos-bonos",
+   "src:lanacion-2026-12-07-dnit-176000-contribuyentes-prorroga",
+   "src:elnacional-2026-12-07-peritaje-17-computadoras-ueno-casa-bolsa"
+  ],
+  "events": [
+   "bot:event:0233",
+   "bot:event:0234",
+   "bot:event:0235",
+   "bot:event:0236"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-67": [
+   "bot:event:0233"
+  ],
+  "C-OWN-08": [
+   "bot:event:0234"
+  ],
+  "C-OTH-86": [
+   "bot:event:0235"
+  ],
+  "C-LEG-69": [
+   "bot:event:0236"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-73",
+   "reason": "rests only on a radio station's X posts (social); no article or MP communiqué located"
+  },
+  {
+   "claim": "C-DIR-39",
+   "reason": "defence counsel's statements known only via a radio station's X posts (social)"
+  },
+  {
+   "claim": "C-PEN-65",
+   "reason": "opinion poll reported by one outlet; no case development"
+  },
+  {
+   "claim": "C-OTH-84",
+   "reason": "religious leader's homily (opinion)"
+  },
+  {
+   "claim": "C-OTH-85",
+   "reason": "senator's opinions via a radio station's X posts (social)"
+  },
+  {
+   "claim": "C-MUN-39",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-MUN-40",
+   "reason": "no development on the frozen municipal funds or land transfers"
+  },
+  {
+   "claim": "C-OTH-11",
+   "reason": "senator's call to investigate named officials (opinion; not charged)"
+  },
+  {
+   "claim": "C-LEG-59",
+   "reason": "shareholders' lawyer statements via a radio station's X posts (social)"
+  },
+  {
+   "claim": "C-PUB-53",
+   "reason": "confirmation via a radio station's X post only (social)"
+  },
+  {
+   "claim": "C-PUB-56",
+   "reason": "no development (politicians' positions on a pending Senate confirmation; projected votes from anonymous sources)"
+  },
+  {
+   "claim": "C-OTH-87",
+   "reason": "senator's political demand (opinion); no act"
+  },
+  {
+   "claim": "C-LEG-74",
+   "reason": "newspaper summary of a complaint naming many uncharged people; no prosecutorial act (unverified accusations)"
+  },
+  {
+   "claim": "C-OTH-88",
+   "reason": "planned agenda and anonymous-source expectation of cabinet changes"
+  },
+  {
+   "claim": "C-COL-60",
+   "reason": "covered by the new depositor event (E_PAY)"
+  },
+  {
+   "claim": "C-LEG-71",
+   "reason": "extra sources only; new detail delivered as E_DEF"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Depositors' lawyer says nobody has been paid beyond the guarantee advance; protest called for 9 December.",
+   "es": "La abogada de ahorristas afirma que nadie cobró más allá del anticipo de la garantía; convocan protesta para el 9 de diciembre.",
+   "refs": [
+    "bot:event:0233"
+   ]
+  },
+  {
+   "en": "Bondholders' filing says Grupo Vázquez missed three bond interest payments in November.",
+   "es": "El escrito de los bonistas señala que Grupo Vázquez incumplió tres pagos de intereses de bonos en noviembre.",
+   "refs": [
+    "bot:event:0234"
+   ]
+  },
+  {
+   "en": "Tax agency: 176,262 VAT taxpayers used the extension granted after the ueno resolution.",
+   "es": "DNIT: 176.262 contribuyentes del IVA usaron la prórroga otorgada tras la resolución de ueno.",
+   "refs": [
+    "bot:event:0235"
+   ]
+  },
+  {
+   "en": "Oath hearing for the expert analysing Ueno Casa de Bolsa computers set for 11 December.",
+   "es": "La audiencia de juramento del perito que analizará las computadoras de Ueno Casa de Bolsa será el 11 de diciembre.",
+   "refs": [
+    "bot:event:0236"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Depositors: their lawyer says the announced G. 250 million top-up has not been credited; second-tender award expected 9 December.",
+   "es": "Ahorristas: su abogada afirma que los G. 250 millones adicionales anunciados no fueron acreditados; la adjudicación de la segunda licitación se espera el 9 de diciembre.",
+   "refs": [
+    "bot:event:0233"
+   ]
+  },
+  {
+   "en": "Bonds: Grupo Vázquez missed three interest payments in November, per the bondholders' filing.",
+   "es": "Bonos: Grupo Vázquez incumplió tres pagos de intereses en noviembre, según el escrito de los bonistas.",
+   "refs": [
+    "bot:event:0234"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #28 was merged; bot/inbox was recreated from origin/main. The v5.3 run (2026-12-06_1833) delivered nothing (all skipped); its claims are re-listed as skipped here.",
+  "E_DNIT has no party: the tax agency DNIT has no id in docs/VOCAB.md (strict validator rejects a new auth id without an entity row).",
+  "Payment-status conflict: depositors' lawyer (7 Dec) says the G. 250 million top-up was not paid vs Popular (5 Dec) saying migration began 4 Dec; no Central Bank statement located.",
+  "Not delivered: opposition to Hugo Zárate's Itaipú confirmation (Wiens; senators; anonymous vote projections) and Última Hora's list of 32 uncharged people named in the opposition complaint."
+ ]
+}
