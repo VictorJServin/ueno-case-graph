@@ -85,6 +85,7 @@
 
   /* ================= 1. how much is missing ================= */
   function size(root, d, s) {
+    if (d.current_report) root.appendChild(UC.currentFinance.historical(d.current_report));
     var hl = d.headline, cur = hl.currency || "USD", fx = d.fx || {};
     var hmax = niceMax(Math.max(num(hl.high) || 0, num(hl.central) || 0) * 1.05);
     var left = h("div", { class: "stack" },
@@ -407,11 +408,12 @@
       var d = UC.db.extra.missing;
       root.appendChild(h("div", { class: "view-head" }, h("h2", null, L("Missing money", "El dinero faltante")),
         h("p", null, L("Two questions, in order: how much is missing, and where did it go. Then what might be recovered and which records would settle it.", "Dos preguntas, en orden: cuánto falta y a dónde fue. Después, qué podría recuperarse y qué registros lo resolverían."))));
-      root.appendChild(h("p", { class: "small", style: "margin:0 0 10px" }, L("Reading headlines that the bank had enough assets? ", "¿Leyó titulares de que al banco le alcanzaban los activos? "), h("a", { href: "#payouts" }, L("See the explainer under Depositor payouts", "Vea la explicación en Pagos a ahorristas")), L(". This estimate predates the central bank\u2019s USD 1,500 million deficit figure of 18 Nov.", ". Esta estimación es anterior a la cifra de déficit de USD 1.500 millones que dio el BCP el 18 nov.")));
+      if (!d || !d.current_report) root.appendChild(h("p", { class: "small", style: "margin:0 0 10px" }, L("Reading headlines that the bank had enough assets? ", "¿Leyó titulares de que al banco le alcanzaban los activos? "), h("a", { href: "#payouts" }, L("See the explainer under Depositor payouts", "Vea la explicación en Pagos a ahorristas")), L(". This estimate predates the central bank\u2019s USD 1,500 million deficit figure of 18 Nov.", ". Esta estimación es anterior a la cifra de déficit de USD 1.500 millones que dio el BCP el 18 nov.")));
       if (!d) { root.appendChild(h("div", { class: "empty" }, L("The missing-money analysis (data/missing_money.json) is not available in this build, so this view has nothing to show.", "El análisis del dinero faltante (data/missing_money.json) no está disponible en esta versión; esta vista no tiene nada que mostrar."))); return; }
+      if (d.current_report) root.appendChild(UC.currentFinance.card(d.current_report,false));
       var tabs = [{ id: "size", label: L("1. How much is missing?", "1. ¿Cuánto falta?") }, { id: "uses", label: L("2. Where did it go?", "2. ¿A dónde fue?") }, { id: "recovery", label: L("3. What can be recovered?", "3. ¿Qué puede recuperarse?") }, { id: "tracing", label: L("4. How to find it", "4. Cómo encontrarlo") }];
       s.tab = sub && tabs.some(function (t) { return t.id === sub; }) ? sub : (sub ? s.tab || "size" : "size");
-      if (UC.px(d, "disclaimer")) root.appendChild(h("div", { class: "disclaimer" }, h("p", null, h("b", null, L("About this view. ", "Sobre esta vista. ")), UC.px(d, "disclaimer"))));
+      if (UC.px(d, "disclaimer")) root.appendChild(h("div", { class: "disclaimer" }, h("p", null, h("b", null, d.current_report ? L("About the historical analysis below. ", "Sobre el análisis histórico que sigue. ") : L("About this view. ", "Sobre esta vista. ")), UC.px(d, "disclaimer"))));
       root.appendChild(ui.tabs(tabs, s.tab, function (t) { s.tab = t; UC.go("missing", null, t); }, L("Questions", "Preguntas")));
       var body = h("div", { class: "stack", style: "gap:22px" });
       root.appendChild(body);

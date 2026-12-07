@@ -1,0 +1,28 @@
+{
+  "id":"financial:exclusion-balance-2026-12-03",
+  "as_of":"2026-12-03",
+  "verified_at":"2026-12-06",
+  "title_en":"BCP exclusion balance: reported deficit",
+  "title_es":"Balance de exclusión del BCP: déficit informado",
+  "central":1900000000,
+  "currency":"USD",
+  "approximate":true,
+  "reported_pyg_rounded":12000000000000,
+  "kind":"reported",
+  "asserted_by":"regulator",
+  "attribution_en":"BCP press conference, reported by EFE / ABC Color and La Nación",
+  "attribution_es":"Conferencia del BCP, según EFE / ABC Color y La Nación",
+  "plain_en":"On December 3, the BCP reported a deficit of approximately G. 12 trillion (US$1.9 billion), following its exclusion balance. The BCP's own announcement confirms approval of that balance and identifies over US$1.5 billion in assets for possible transfers. These are different measures: do not subtract or add them to infer theft or an individual depositor's loss.",
+  "plain_es":"El 3 de diciembre, el BCP informó un déficit de aproximadamente G. 12 billones (USD 1.900 millones), tras su balance de exclusión. El comunicado del BCP confirma la aprobación del balance e identifica más de USD 1.500 millones en activos para posibles transferencias. Son medidas distintas: no deben sumarse ni restarse para inferir un monto sustraído o la pérdida de un depositante.",
+  "comparison_en":"The November 20 AI model estimated US$955.6 million using the June balance sheet. It remains below as historical analysis; it has not been recalculated against the exclusion balance. The two estimates have different dates and methods, so their difference is not a measured increase in losses.",
+  "comparison_es":"El modelo de IA del 20 de noviembre estimaba USD 955,6 millones a partir del balance de junio. Se conserva abajo como análisis histórico; no fue recalculado con el balance de exclusión. Las fechas y metodologías difieren: la diferencia no es un aumento medido de pérdidas.",
+  "open_question_en":"The dossier's December 5–6 reporting records questions about treatment of FGD advances and asset valuation. Press USD conversions vary (about US$1.9–1.95 billion); this display uses the rounded figure reported by EFE and La Nación. The linked balance workbook has not been independently inspected here.",
+  "open_question_es":"El dossier del 5–6 de diciembre registra preguntas sobre el tratamiento de anticipos del FGD y la valuación de activos. Las conversiones de prensa varían (USD 1.900–1.950 millones); aquí se usa la cifra redondeada de EFE y La Nación. La planilla enlazada no fue inspeccionada de forma independiente aquí.",
+  "claim_ids":["C-COL-55","C-COL-62"],
+  "sources":[
+    {"title":"BCP · approval and transferable assets · 2026-12-03","url":"https://www.bcp.gov.py/web/institucional/w/bcp-aprueba-el-balance-de-exclusion-de-ueno-bank-y-avanza-hacia-la-transferencia-de-activos-y-pasivos","supports":"Balance approval and over USD 1.5bn identified assets; the HTML announcement does not state the deficit amount."},
+    {"title":"EFE / ABC Color · deficit reported at BCP press conference · 2026-12-03","url":"https://www.abc.com.py/internacionales/2026/12/03/banco-central-paraguayo-cifra-en-1900-millones-de-dolares-deficit-en-el-intervenido-ueno/","supports":"Rounded G. 12 trillion / USD 1.9 billion deficit attributed to Fernando Rivarola at BCP press conference."},
+    {"title":"La Nación · BCP deficit · 2026-12-03","url":"https://www.lanacion.com.py/negocios/2026/12/03/caso-ueno-bank-bcp-confirma-deficit-de-usd-1900-millones-y-aplica-transferencia-de-activos/","supports":"USD 1.9bn deficit and roughly USD 1.5bn transferable assets."},
+    {"title":"BCP · linked exclusion balance workbook","url":"https://www.bcp.gov.py/documents/d/institucional/comunicado_activos_y_pasivos-xlsx","supports":"Primary workbook linked by BCP; not independently inspected in this local review."}
+  ]
+}

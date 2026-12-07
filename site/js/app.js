@@ -5,10 +5,10 @@
   UC.views = UC.views || {};
   UC.state = UC.state || {};
 
-  var ORDER = ["overview", "payouts", "missing", "rey", "gustale", "compare", "network", "flows", "timeline", "people", "analysis", "data"];
+  var ORDER = ["overview", "payouts", "missing", "rey", "gustale", "compare", "network", "rawgraph", "flows", "timeline", "people", "analysis", "data"];
   var NAV = {
     overview: ["Overview", "Resumen"], payouts: ["Depositor payouts", "Pagos a ahorristas"], missing: ["Missing money", "El dinero faltante"], rey: ["Rey's version", "Versión de Rey"], gustale: ["Gustale's version", "Versión de Gustale"], compare: ["Comparison", "Comparación"], network: ["Network", "Red"], flows: ["Money flows", "Flujos de dinero"], timeline: ["Timelines", "Cronologías"],
-    people: ["People and companies", "Personas y empresas"], analysis: ["Analysis", "Análisis"], data: ["Data and ontology", "Datos y ontología"]
+    rawgraph: ["Pure graph", "Grafo puro"], people: ["People and companies", "Personas y empresas"], analysis: ["Analysis", "Análisis"], data: ["Data and ontology", "Datos y ontología"]
   };
   var loaded = false, cur = { view: null, sub: null };
 
@@ -90,7 +90,7 @@
     UC.state[r.view] = UC.state[r.view] || {};
     var root = h("div", { class: "view view-" + r.view });
     host.appendChild(root);
-    try { v.render(root, r.sub, UC.state[r.view]); }
+    try { v.render(root, r.sub, UC.state[r.view]); if (UC.media) UC.media.decorate(root, r.view); }
     catch (e) {
       root.appendChild(h("div", { class: "state err" }, h("h2", null, L("This view could not be drawn", "No se pudo dibujar esta vista")), h("pre", null, String(e && e.stack || e))));
       if (window.console) console.error(e);

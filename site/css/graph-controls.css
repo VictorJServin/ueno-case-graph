@@ -1,0 +1,42 @@
+/* Live graph controls: loaded after app.css. */
+.net-interactive .net-tools{flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 20px);z-index:2}
+.net-interactive .net-tools .btn{background:var(--card);box-shadow:0 1px 4px #00000012}
+.net-interactive .net-count{top:auto;bottom:12px;right:12px;left:12px;width:max-content;max-width:calc(100% - 24px);pointer-events:none}
+.net-interactive .net-stage canvas:focus-visible{outline:3px solid var(--focus);outline-offset:-4px}
+.net-physics{padding:12px}
+.net-physics summary{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:650;cursor:pointer;list-style:none}
+.net-physics summary::before{content:"▸";font-size:12px;color:var(--muted)}
+.net-physics[open] summary::before{content:"▾"}
+.net-physics summary::-webkit-details-marker{display:none}
+.net-motion-status{margin-left:auto;color:var(--muted);font-size:10px;font-weight:500;text-align:right}
+.net-physics-body{display:flex;flex-direction:column;gap:13px;margin-top:15px}
+.net-slider{display:block;font-size:12px}
+.net-slider>span{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.net-slider output{color:var(--muted);font-variant-numeric:tabular-nums}
+.net-slider input{display:block;width:100%;height:20px;margin:3px 0 0;padding:0;accent-color:var(--focus);cursor:pointer}
+.net-display-options{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--rule);padding-top:12px;font-size:12px}
+.net-display-options label{display:flex;align-items:center;gap:7px;cursor:pointer}
+.net-display-options input{accent-color:var(--focus)}
+.net-control-help{margin:0;line-height:1.5}
+.net-interactive:fullscreen,.net-interactive.net-expanded{width:100%;height:100%;box-sizing:border-box;background:var(--paper);padding:18px;overflow:auto;align-items:start;grid-template-columns:250px minmax(0,1fr) 320px}
+.net-interactive.net-expanded{position:fixed;inset:0;z-index:1000;width:100vw;height:100dvh}
+.net-interactive:fullscreen .net-stage,.net-interactive.net-expanded .net-stage{height:calc(100dvh - 130px);min-height:360px}
+.net-interactive:fullscreen .net-side,.net-interactive:fullscreen .net-panel,.net-interactive.net-expanded .net-side,.net-interactive.net-expanded .net-panel{top:0;max-height:calc(100dvh - 36px)}
+@media(max-width:1400px){
+  .net-interactive:fullscreen,.net-interactive.net-expanded{grid-template-columns:240px minmax(0,1fr)}
+  .net-interactive:fullscreen .net-panel,.net-interactive.net-expanded .net-panel{grid-column:1 / -1;position:static;max-height:none}
+}
+@media(max-width:980px){
+  .net-interactive .net-side{order:-1}
+  .net-interactive .net-panel{order:0}
+  .net-interactive .net-tools{gap:4px}
+  .net-interactive .net-tools .btn{padding:6px 8px;font-size:11px}
+  .net-interactive .net-count{font-size:11px;bottom:8px;left:8px;max-width:calc(100% - 16px)}
+  .net-interactive:fullscreen,.net-interactive.net-expanded{display:flex;flex-direction:column;padding:10px;gap:12px}
+  .net-interactive:fullscreen>.stack,.net-interactive.net-expanded>.stack{width:100%;order:-2}
+  .net-interactive:fullscreen .net-stage,.net-interactive.net-expanded .net-stage{height:60dvh;min-height:320px}
+  .net-interactive:fullscreen .net-side,.net-interactive.net-expanded .net-side{position:static;max-height:none;width:100%;order:-1}
+  .net-interactive:fullscreen .net-panel,.net-interactive.net-expanded .net-panel{width:100%;order:0}
+  .net-physics-body{gap:14px}
+  .net-slider input{height:26px}
+}

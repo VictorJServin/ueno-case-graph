@@ -46,6 +46,7 @@
     var head = h("div", { class: "card stack" });
     head.appendChild(h("div", { class: "eyebrow" }, UC.enumLabel(t) + (p["@type"].length > 1 ? " · " + p["@type"].slice(1).join(", ") : "") + (db.borrowers[id] ? " · " + L("borrower of Ueno Bank", "prestataria de Ueno Bank") : "")));
     head.appendChild(h("h2", null, UC.label(id)));
+    if (UC.media) { var photo = UC.media.card(id); if (photo) head.appendChild(photo); }
     if (p.altLabel && p.altLabel.length) head.appendChild(h("div", { class: "small muted" }, L("Also written: ", "También: ") + p.altLabel.join("; ")));
     if (p.isStub) head.appendChild(h("div", { class: "note small" }, L("Named by assertions but not yet described by any contributor.", "Nombrado en afirmaciones pero aún sin descripción.")));
     if (p.business) head.appendChild(h("p", { style: "margin:0" }, h("b", null, L("What it does: ", "A qué se dedica: ")), UC.tx(p.business)));
@@ -155,7 +156,7 @@
         list.forEach(function (p) {
           var b = h("button", { type: "button", "aria-current": String(p["@id"] === s.sel), onclick: function () { s.sel = p["@id"]; drawList(); drawDetail(true); } });
           b.innerHTML = shape(p["@type"][0]) + "<span class='nm'>" + UC.esc(UC.label(p["@id"])) + "</span><span class='ct'>" + cnt[p["@id"]] + "</span>";
-          listEl.appendChild(b);
+          if (UC.media) b.prepend(UC.media.avatar(p["@id"],UC.label(p["@id"]))); listEl.appendChild(b);
         });
         if (!list.length) listEl.appendChild(h("div", { class: "empty" }, L("No match.", "Sin coincidencias.")));
       }

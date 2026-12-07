@@ -6,6 +6,7 @@ site/data/ontology.ttl
 site/data/stats.json
 site/data/verified.json
 site/data/README.md
+site/data/raw_graph.json
 pub/
 store/db/
 __pycache__/
@@ -16,3 +17,7 @@ scratch/
 site_shots/
 *.pdf
 build.log
+# Personal localhost assistant: generated graph, index and environment
+.local-assistant/
+local_app/.venv/
+local_app/media/

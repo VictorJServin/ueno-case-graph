@@ -155,7 +155,8 @@
         figureTiles()));
 
       var mm = db.extra.missing;
-      if (mm) {
+      if (mm && mm.current_report) { root.appendChild(UC.currentFinance.card(mm.current_report,true)); }
+      else if (mm) {
         var hl = mm.headline, cur = hl.currency || "USD";
         root.appendChild(h("a", { class: "card mm-link v-analyst", href: "#missing" },
           h("span", { class: "eyebrow" }, L("AI analysts' estimate, not a finding", "Estimación de analistas de IA, no un hecho probado")),

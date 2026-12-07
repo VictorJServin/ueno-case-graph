@@ -55,6 +55,11 @@
     if (!s.depth) s.depth = 1;
     if (s.preset === undefined) s.preset = "borrowers";
     if (!s.pos) s.pos = {};
+    if (!s.pins) s.pins = {};
+    if (!s.physics) s.physics = { gravity: 0.055, repulsion: 1, distance: 65, collision: 12, damping: 0.45 };
+    if (s.motion === undefined) s.motion = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    if (s.labels === undefined) s.labels = true;
+    if (s.images === undefined) s.images = true;
     return s;
   }
   var PRESETS = {
@@ -95,32 +100,50 @@
     return { nodes: nodes, edges: out };
   }
 
-  function layout(vis, s, w, hgt) {
-    var nodes = vis.nodes.map(function (n, i) {
-      var p = s.pos[n.id];
-      // deterministic start: cached position, otherwise a sunflower spiral (no randomness)
-      var a = i * 2.39996, r = 14 * Math.sqrt(i + 0.5);
-      return { id: n.id, deg: n.deg, x: p ? p.x : Math.cos(a) * r, y: p ? p.y : Math.sin(a) * r };
-    });
-    var idx = {}; nodes.forEach(function (n) { idx[n.id] = n; });
+  /* One stoppable d3 timer owns movement. No extra animation-frame loop. */
+  function physics(nodes, edges, settings, w, hgt, onTick, onEnd) {
+    var disposed = false, paused = true;
     var pairs = {}, links = [];
-    vis.edges.forEach(function (e) { var k = e.source < e.target ? e.source + "|" + e.target : e.target + "|" + e.source; if (!pairs[k]) { pairs[k] = 1; links.push({ source: idx[e.source], target: idx[e.target] }); } });
-    var many = nodes.length > 120;
-    var sim = d3.forceSimulation(nodes)
-      .force("link", d3.forceLink(links).distance(function (l) { return (many ? 46 : 60) + 9 * Math.sqrt(Math.max(l.source.deg, l.target.deg)); }))
-      .force("charge", d3.forceManyBody().strength(function (n) { return -Math.min(2600, (many ? 150 : 260) + 55 * n.deg); }).distanceMax(700))
-      .force("collide", d3.forceCollide(function (n) { return radius(n.deg) + (many ? 10 : 16); }))
-      .force("x", d3.forceX(0).strength(many ? 0.045 : 0.06)).force("y", d3.forceY(0).strength((many ? 0.045 : 0.06) * Math.max(1, w / Math.max(1, hgt))))
-      .stop();
-    for (var i = 0; i < 300; i++) sim.tick();
-    nodes.forEach(function (n) { s.pos[n.id] = { x: n.x, y: n.y }; });
+    edges.forEach(function (e) { var k = e.source < e.target ? e.source + "|" + e.target : e.target + "|" + e.source; if (!pairs[k]) { pairs[k] = 1; links.push({ source: e.source, target: e.target }); } });
+    var sim = d3.forceSimulation(nodes).stop().alphaDecay(0.035)
+      .force("link", d3.forceLink(links).id(function (n) { return n.id; }))
+      .force("charge", d3.forceManyBody().distanceMax(900))
+      .force("collide", d3.forceCollide().iterations(2))
+      .force("x", d3.forceX(0)).force("y", d3.forceY(0))
+      .on("tick.network", function () { if (!disposed && onTick) onTick(); })
+      .on("end.network", function () { if (!disposed && onEnd) onEnd(); });
+    function configure() {
+      if (disposed) return;
+      sim.velocityDecay(settings.damping);
+      sim.force("link").distance(function (l) { return settings.distance + 9 * Math.sqrt(Math.max(l.source.deg, l.target.deg)); });
+      sim.force("charge").strength(function (n) { return -settings.repulsion * Math.min(2400, 180 + 45 * n.deg); });
+      sim.force("collide").radius(function (n) { return n.r + settings.collision; });
+      sim.force("x").strength(settings.gravity);
+      sim.force("y").strength(settings.gravity * Math.min(2, Math.max(1, w / Math.max(1, hgt))));
+    }
+    configure();
+    return {
+      configure: configure,
+      resize: function (width, height) { w = width; hgt = height; configure(); },
+      settle: function (ticks) { if (disposed) return; sim.stop().alpha(1); sim.tick(ticks); if (onTick) onTick(); },
+      play: function () { if (disposed) return; paused = false; sim.alpha(Math.max(0.65, sim.alpha())).alphaTarget(0).restart(); },
+      pause: function () { paused = true; sim.stop(); },
+      reheat: function () { if (!disposed && !paused) sim.alpha(Math.max(0.5, sim.alpha())).restart(); },
+      pin: function (node, x, y) { node.fx = node.x = x; node.fy = node.y = y; node.vx = node.vy = 0; },
+      unpin: function (node) { node.fx = node.fy = null; },
+      active: function () { return !disposed && !paused && sim.alpha() >= sim.alphaMin(); },
+      dispose: function () { disposed = true; paused = true; sim.stop().on("tick.network", null).on("end.network", null); }
+    };
   }
+  UC.networkPhysics = physics;
   function radius(deg) { return Math.min(17, 4.5 + Math.sqrt(deg) * 1.9); }
 
   UC.views.network = {
     render: function (root, sub, s) {
       defaults(s); build();
       var db = UC.db, vis, tr = d3.zoomIdentity, hover = null, W = 0, H = 0, dpr = Math.max(1, window.devicePixelRatio || 1), colors = {};
+      var engine = null, disposed = false, dragging = false, panning = false, expanded = false, resizeTimer = null;
+      var motionBtn, motionStatus, pinCount, fullBtn;
       root.appendChild(h("div", { class: "view-head" }, h("h2", null, L("Network of people, companies and authorities", "Red de personas, empresas y autoridades")),
         h("p", null, L("Each line bundles the assertions that connect two parties: who owns, who holds office, who lent, who paid. A line means that some source states the link, not that the link is proven or improper. Select a node or a line to read the assertions and their sources.", "Cada línea agrupa las afirmaciones que conectan a dos partes: quién es dueño, quién ocupa un cargo, quién prestó, quién pagó. Una línea significa que alguna fuente afirma el vínculo, no que esté probado ni que sea indebido. Seleccione un nodo o una línea para leer las afirmaciones y sus fuentes."))));
 
@@ -129,14 +152,18 @@
       var fitBtn = h("button", { type: "button", class: "btn sm", onclick: function () { fit(true); } }, L("Fit to view", "Ajustar a la vista"));
       var zin = h("button", { type: "button", class: "btn sm icon", "aria-label": L("Zoom in", "Acercar"), onclick: function () { d3.select(canvas).call(zoom.scaleBy, 1.4); } }, "+");
       var zout = h("button", { type: "button", class: "btn sm icon", "aria-label": L("Zoom out", "Alejar"), onclick: function () { d3.select(canvas).call(zoom.scaleBy, 1 / 1.4); } }, "−");
-      stage.appendChild(canvas); stage.appendChild(count); stage.appendChild(h("div", { class: "net-tools" }, zout, zin, fitBtn));
+      motionBtn = h("button", { type: "button", class: "btn sm net-motion", onclick: function () { setMotion(!s.motion); } });
+      fullBtn = h("button", { type: "button", class: "btn sm", onclick: toggleFullscreen }, L("Fullscreen", "Pantalla completa"));
+      stage.appendChild(canvas); stage.appendChild(count); stage.appendChild(h("div", { class: "net-tools" }, motionBtn, zout, zin, fitBtn, fullBtn));
       var mid = h("div", { class: "stack" }, stage, legend());
-      root.appendChild(h("div", { class: "net" }, side, mid, panel));
+      var shell = h("div", { class: "net net-interactive" }, side, mid, panel);
+      root.appendChild(shell);
 
       /* ----- controls ----- */
       function refresh(relayout) { compute(relayout); controls(); drawPanel(); }
       function controls() {
         side.innerHTML = "";
+        physicsControls();
         var ac = ui.autocomplete({ placeholder: L("Find a person or company", "Buscar persona o empresa"), items: function () { return ui.partyItems(); }, onPick: function (it) { s.sel = { type: "node", id: it.id }; s.focus = it.id; s.preset = null; KINDS.forEach(function (k) { s.kinds[k] = k !== "case"; }); refresh(true); } });
         side.appendChild(h("div", { class: "card stack" }, h("h3", null, L("Find and focus", "Buscar y enfocar")), ac,
           s.focus ? h("div", { class: "stack" }, h("div", { class: "small" }, L("Focused on ", "Enfocado en "), h("b", null, UC.short(s.focus))),
@@ -149,7 +176,7 @@
             s.preset = p === "all" ? null : p; s.focus = null; s.sel = null;
             var k = p === "all" ? { own: true, office: true, group: true, kin: true, loan: true, flow: true } : PRESETS[p].kinds;
             KINDS.forEach(function (x) { s.kinds[x] = !!k[x]; });
-            s.pos = {}; refresh(true);
+            refresh(true);
           } }, p === "all" ? L("Everything", "Todo") : presetLabel(p)));
         });
         side.appendChild(h("div", { class: "card stack" }, h("h3", null, L("Presets", "Vistas predefinidas")), pbox));
@@ -174,6 +201,83 @@
           h("fieldset", null, h("legend", null, L("Kind of link", "Tipo de vínculo")), kinds),
           h("fieldset", null, h("legend", null, L("Kind of party", "Tipo de parte")), types)));
       }
+      function physicsControls() {
+        motionStatus = h("span", { class: "net-motion-status", role: "status" });
+        pinCount = h("span", { class: "small muted" });
+        var box = h("details", { class: "card net-physics", open: "" },
+          h("summary", null, L("Layout controls", "Controles del grafo"), motionStatus));
+        var body = h("div", { class: "net-physics-body" });
+        [
+          ["gravity", L("Gravity", "Gravedad"), 0, 0.2, 0.005, function (v) { return Math.round(v * 1000); }],
+          ["repulsion", L("Repulsion", "Repulsión"), 0, 3, 0.05, function (v) { return v.toFixed(2) + "×"; }],
+          ["distance", L("Link distance", "Distancia de vínculos"), 20, 220, 5, Math.round],
+          ["collision", L("Node spacing", "Separación de nodos"), 0, 45, 1, Math.round],
+          ["damping", L("Damping", "Amortiguación"), 0.1, 0.85, 0.05, function (v) { return Math.round(v * 100) + "%"; }]
+        ].forEach(function (def) {
+          var output = h("output", null, def[5](s.physics[def[0]]));
+          var input = h("input", { type: "range", min: def[2], max: def[3], step: def[4], value: s.physics[def[0]], "aria-label": def[1] });
+          input.addEventListener("input", function () {
+            s.physics[def[0]] = Number(input.value); output.textContent = def[5](s.physics[def[0]]);
+            if (engine) { engine.configure(); engine.reheat(); } updateMotion();
+          });
+          body.appendChild(h("label", { class: "net-slider" }, h("span", null, def[1], output), input));
+        });
+        var switches = h("div", { class: "net-display-options" });
+        [["labels", L("Labels", "Etiquetas")], ["images", L("Portraits and logos", "Retratos y logos")]].forEach(function (item) {
+          var input = h("input", { type: "checkbox" }); input.checked = s[item[0]];
+          input.addEventListener("change", function () {
+            s[item[0]] = input.checked;
+            if (item[0] === "images") { vis.nodes.forEach(function (n) { n.r = nodeRadius(n); }); engine.configure(); engine.reheat(); }
+            draw();
+          });
+          switches.appendChild(h("label", null, input, item[1]));
+        });
+        body.appendChild(switches);
+        body.appendChild(h("div", { class: "row" },
+          h("button", { type: "button", class: "btn sm", onclick: function () {
+            if (engine) engine.dispose(); engine = null;
+            s.pos = {}; s.pins = {}; compute(true); drawPanel(); updateMotion();
+          } }, L("Reset layout", "Reiniciar posiciones")),
+          h("button", { type: "button", class: "btn sm", onclick: function () {
+            s.pins = {}; vis.nodes.forEach(function (n) { engine.unpin(n); }); engine.reheat(); drawPanel(); draw(); updateMotion();
+          } }, L("Unpin all", "Soltar todos"))));
+        body.appendChild(pinCount);
+        body.appendChild(h("p", { class: "small muted net-control-help" }, L("Drag a node to pin it. Double-click it to release it. Drag the background to pan. Paused layouts keep still while you adjust the controls; press Play to apply the forces.", "Arrastre un nodo para fijarlo. Haga doble clic para soltarlo. Arrastre el fondo para desplazar la vista. En pausa, el grafo permanece quieto al ajustar los controles; pulse Reproducir para aplicar las fuerzas.")));
+        box.appendChild(body); side.appendChild(box); updateMotion();
+      }
+      function updateMotion() {
+        motionBtn.textContent = s.motion ? L("Pause", "Pausa") : L("Play", "Reproducir");
+        motionBtn.setAttribute("aria-pressed", String(s.motion));
+        motionBtn.setAttribute("aria-label", s.motion ? L("Pause graph movement", "Pausar movimiento del grafo") : L("Start graph movement", "Iniciar movimiento del grafo"));
+        if (motionStatus) motionStatus.textContent = !s.motion ? L("Paused", "En pausa") : engine && engine.active() ? L("Moving", "En movimiento") : L("Settled", "Estable");
+        if (pinCount) pinCount.textContent = Object.keys(s.pins).length + L(" pinned nodes", " nodos fijados");
+      }
+      function setMotion(value) {
+        s.motion = value;
+        if (engine) { if (value && !document.hidden) engine.play(); else engine.pause(); }
+        updateMotion();
+      }
+      function nodeRadius(n) { return s.images && UC.media && UC.media.get(n.id) ? Math.max(22, radius(n.deg)) : radius(n.deg); }
+      function savePositions() { if (vis) vis.nodes.forEach(function (n) { s.pos[n.id] = { x: n.x, y: n.y }; }); }
+      function togglePin(id) {
+        var n = nodeById[id]; if (!n) return;
+        if (s.pins[id]) { delete s.pins[id]; engine.unpin(n); }
+        else { s.pins[id] = { x: n.x, y: n.y }; engine.pin(n, n.x, n.y); }
+        engine.reheat(); savePositions(); updateMotion(); drawPanel(); draw();
+      }
+      function fullscreenChanged() {
+        if (disposed) return;
+        var on = document.fullscreenElement === shell || expanded;
+        fullBtn.textContent = on ? L("Exit fullscreen", "Salir de pantalla completa") : L("Fullscreen", "Pantalla completa");
+        fullBtn.setAttribute("aria-pressed", String(on));
+        size(); fit(false);
+      }
+      function toggleFullscreen() {
+        if (document.fullscreenElement === shell) { document.exitFullscreen(); return; }
+        if (expanded) { expanded = false; shell.classList.remove("net-expanded"); fullscreenChanged(); return; }
+        function fallback() { if (!disposed) { expanded = true; shell.classList.add("net-expanded"); fullscreenChanged(); } }
+        if (shell.requestFullscreen) { shell.requestFullscreen().catch(fallback); } else fallback();
+      }
       function nodeSample(t) {
         var d = t === "Person" ? "<circle cx='8' cy='8' r='5.5'/>" : t === "Organisation" ? "<rect x='2.5' y='2.5' width='11' height='11' rx='2.5'/>" : "<path d='M8 1.5L14.5 8L8 14.5L1.5 8z'/>";
         return h("span", { html: "<svg width='16' height='16' viewBox='0 0 16 16' aria-hidden='true' fill='none' stroke='currentColor' stroke-width='1.6'>" + d + "</svg>", style: "display:inline-flex" });
@@ -188,16 +292,23 @@
         lg.appendChild(h("span", null, h("span", { html: "<svg width='16' height='16' viewBox='0 0 16 16' aria-hidden='true'><rect x='2.5' y='2.5' width='11' height='11' rx='2.5' fill='var(--soft)' stroke='var(--out)' stroke-width='2'/></svg>", style: "display:inline-flex" }), L("Borrower of Ueno Bank", "Prestataria de Ueno Bank")));
         KINDS.forEach(function (k) { lg.appendChild(h("span", null, edgeSample(k), kindLabel(k))); });
         lg.appendChild(h("span", null, h("span", { html: "<svg width='26' height='10' viewBox='0 0 26 10' aria-hidden='true'><line x1='1' y1='5' x2='25' y2='5' stroke='var(--back)' stroke-width='1.2' stroke-dasharray='3 3'/></svg>", style: "display:inline-flex" }), L("Flow with no stated amount", "Flujo sin monto indicado")));
-        return h("div", { class: "fig" }, lg, h("p", { class: "small muted", style: "margin:6px 0 0;max-width:none" }, L("Node size grows with the number of visible links. Drag to pan, scroll or pinch to zoom. The graph has no shared-address or shared-operator assertions; kinship appears only where the record states it.", "El tamaño del nodo crece con el número de vínculos visibles. Arrastre para mover; use la rueda o pellizque para acercar. El grafo no contiene afirmaciones de domicilio u operador compartido; el parentesco aparece solo donde el acta lo afirma.")));
+        return h("div", { class: "fig" }, lg, h("p", { class: "small muted", style: "margin:6px 0 0;max-width:none" }, L("Node size grows with the number of visible links. Drag a node to pin it; drag the background to pan. Scroll or pinch to zoom. A small square marks a pinned node. With the canvas focused: Space pauses movement, F fits the view, and arrow keys move the selected node. The graph has no shared-address or shared-operator assertions; kinship appears only where the record states it.", "El tamaño del nodo crece con el número de vínculos visibles. Arrastre un nodo para fijarlo y el fondo para desplazar la vista. Use la rueda o pellizque para acercar. Un cuadrado marca los nodos fijados. Con el lienzo enfocado: Espacio pausa el movimiento, F ajusta la vista y las flechas mueven el nodo seleccionado. El grafo no contiene afirmaciones de domicilio u operador compartido; el parentesco aparece solo donde el acta lo afirma.")));
       }
 
       /* ----- compute + draw ----- */
       var nodeById = {}, adj = {};
       function compute(relayout) {
+        if (disposed) return;
+        if (engine) { engine.dispose(); savePositions(); }
         vis = visible(s);
-        if (relayout || vis.nodes.some(function (n) { return !s.pos[n.id]; })) layout(vis, s, W || 900, H || 600);
+        var fresh = vis.nodes.some(function (n) { return !s.pos[n.id]; });
         nodeById = {}; adj = {};
-        vis.nodes.forEach(function (n) { n.x = s.pos[n.id].x; n.y = s.pos[n.id].y; n.r = radius(n.deg); nodeById[n.id] = n; });
+        vis.nodes.forEach(function (n, i) {
+          var p = s.pos[n.id], pin = s.pins[n.id], a = i * 2.39996, r = 20 * Math.sqrt(i + 0.5);
+          n.x = pin ? pin.x : p ? p.x : Math.cos(a) * r; n.y = pin ? pin.y : p ? p.y : Math.sin(a) * r;
+          if (pin) { n.fx = n.x; n.fy = n.y; }
+          n.r = nodeRadius(n); nodeById[n.id] = n;
+        });
         var pairCount = {};
         vis.edges.forEach(function (e) {
           e.s = nodeById[e.source]; e.t = nodeById[e.target];
@@ -211,12 +322,20 @@
         var asserts = 0; vis.edges.forEach(function (e) { asserts += e.shown.length; });
         count.textContent = vis.nodes.length + L(" parties · ", " partes · ") + vis.edges.length + L(" links · ", " vínculos · ") + asserts + L(" assertions", " afirmaciones");
         canvas.setAttribute("aria-label", L("Network graph: ", "Grafo de red: ") + count.textContent + L(". Use the search box and the side panel to explore it by keyboard.", ". Use el buscador y el panel lateral para explorarlo con teclado."));
+        engine = physics(vis.nodes, vis.edges, s.physics, W || 900, H || 600, function () { savePositions(); draw(); }, updateMotion);
+        // Settle new layouts before showing them, especially for reduced-motion users.
+        if (fresh) engine.settle(s.motion ? 100 : 220);
+        savePositions();
         if (relayout) fit(false); else draw();
+        if (s.motion && !document.hidden) engine.play();
+        updateMotion();
       }
       function size() {
+        if (disposed) return;
         var r = stage.getBoundingClientRect();
         W = Math.max(200, r.width); H = Math.max(200, r.height);
         canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+        if (engine) engine.resize(W, H);
       }
       function fit(animate) {
         if (!vis || !vis.nodes.length) { draw(); return; }
@@ -235,7 +354,7 @@
         return { x1: e.s.x + nx, y1: e.s.y + ny, x2: e.t.x + nx, y2: e.t.y + ny, ux: dx / len, uy: dy / len, len: len };
       }
       function draw() {
-        if (!vis) return;
+        if (disposed || !vis) return;
         var ctx = canvas.getContext("2d"), selNode = s.sel && s.sel.type === "node" ? s.sel.id : null, selEdge = s.sel && s.sel.type === "edge" ? s.sel.id : null;
         var hi = hover && hover.type === "node" ? hover.id : selNode;
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -267,11 +386,17 @@
           if (n.type === "Person") ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
           else if (n.type === "Authority") { var q = n.r * 1.25; ctx.moveTo(n.x, n.y - q); ctx.lineTo(n.x + q, n.y); ctx.lineTo(n.x, n.y + q); ctx.lineTo(n.x - q, n.y); ctx.closePath(); }
           else { var r = n.r, c = Math.min(4, r / 2); roundRect(ctx, n.x - r, n.y - r, 2 * r, 2 * r, c); }
-          ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
+          ctx.fill();
+          if (s.images && UC.media) UC.media.draw(ctx, n.id, n.x, n.y, n.r, draw);
+          ctx.stroke(); ctx.setLineDash([]);
+          if (s.pins[n.id]) {
+            ctx.fillStyle = colors["--focus"]; ctx.fillRect(n.x + n.r - 3 * ik, n.y - n.r - 3 * ik, 6 * ik, 6 * ik);
+          }
         });
         ctx.restore();
         /* labels in screen space with greedy collision avoidance */
         ctx.globalAlpha = 1;
+        if (!s.labels) return;
         var order = vis.nodes.slice().sort(function (a, b) { return pri(b) - pri(a); }), boxes = [], fs = 12;
         function pri(n) { return (n.id === selNode ? 1e6 : 0) + (hover && hover.id === n.id ? 5e5 : 0) + (hi && adj[hi] && adj[hi][n.id] ? 1e4 : 0) + n.deg; }
         ctx.font = "500 " + fs + "px " + (getComputedStyle(document.body).fontFamily || "sans-serif");
@@ -293,6 +418,7 @@
       function roundRect(ctx, x, y, w, hh, r) { ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r); ctx.lineTo(x + w, y + hh - r); ctx.quadraticCurveTo(x + w, y + hh, x + w - r, y + hh); ctx.lineTo(x + r, y + hh); ctx.quadraticCurveTo(x, y + hh, x, y + hh - r); ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath(); }
 
       function pick(ev) {
+        if (!vis) return null;
         var r = canvas.getBoundingClientRect(), x = (ev.clientX - r.left - tr.x) / tr.k, y = (ev.clientY - r.top - tr.y) / tr.k, best = null, bd = Infinity;
         vis.nodes.forEach(function (n) { var d = Math.hypot(n.x - x, n.y - y) - n.r; if (d < 6 / tr.k && d < bd) { bd = d; best = { type: "node", id: n.id }; } });
         if (best) return best;
@@ -304,9 +430,39 @@
         });
         return best;
       }
-      var zoom = d3.zoom().scaleExtent([0.15, 6]).on("zoom", function (ev) { tr = ev.transform; draw(); });
+      var zoom = d3.zoom().scaleExtent([0.15, 6]).filter(function (ev) {
+        if (ev.button || (ev.ctrlKey && ev.type !== "wheel")) return false;
+        if (ev.type === "wheel") return true;
+        if (ev.touches && ev.touches.length > 1) return !dragging;
+        var p = pick(ev.touches ? ev.touches[0] : ev);
+        return !p || p.type !== "node";
+      }).on("start.network", function (ev) { panning = !!(ev.sourceEvent && ev.sourceEvent.type === "mousedown"); })
+        .on("zoom", function (ev) { tr = ev.transform; draw(); })
+        .on("end.network", function () { panning = false; });
       d3.select(canvas).call(zoom).on("dblclick.zoom", null);
+      var drag = d3.drag().container(canvas).clickDistance(5).subject(function (ev) {
+        var source = ev.sourceEvent, point = source.changedTouches ? source.changedTouches[0] : source, p = pick(point);
+        if (!p || p.type !== "node") return null;
+        var n = nodeById[p.id];
+        return { x: n.x * tr.k + tr.x, y: n.y * tr.k + tr.y, node: n, startX: n.x, startY: n.y, pinned: !!s.pins[n.id], moved: false };
+      }).on("start.network", function (ev) {
+        dragging = true; UC.tip.hide(); canvas.style.cursor = "grabbing";
+        var n = ev.subject.node; engine.pin(n, n.x, n.y);
+        s.sel = { type: "node", id: n.id }; drawPanel(); draw();
+      }).on("drag.network", function (ev) {
+        var n = ev.subject.node, x = (ev.x - tr.x) / tr.k, y = (ev.y - tr.y) / tr.k;
+        ev.subject.moved = ev.subject.moved || Math.hypot(x - ev.subject.startX, y - ev.subject.startY) * tr.k > 3;
+        engine.pin(n, x, y); engine.reheat(); savePositions(); draw();
+      }).on("end.network", function (ev) {
+        dragging = false; canvas.style.cursor = "grab";
+        var n = ev.subject.node;
+        if (ev.subject.moved || ev.subject.pinned) s.pins[n.id] = { x: n.x, y: n.y };
+        else engine.unpin(n);
+        savePositions(); updateMotion(); drawPanel(); draw();
+      });
+      d3.select(canvas).call(drag);
       canvas.addEventListener("mousemove", function (ev) {
+        if (dragging || disposed) return;
         var p = pick(ev), changed = (p && p.id) !== (hover && hover.id);
         hover = p; canvas.style.cursor = p ? "pointer" : "grab";
         if (p) {
@@ -318,7 +474,20 @@
         if (changed) draw();
       });
       canvas.addEventListener("mouseleave", function () { hover = null; UC.tip.hide(); draw(); });
-      canvas.addEventListener("click", function (ev) { var p = pick(ev); s.sel = p; drawPanel(); draw(); });
+      canvas.addEventListener("click", function (ev) { if (ev.defaultPrevented || disposed) return; var p = pick(ev); s.sel = p; drawPanel(); draw(); });
+      canvas.addEventListener("dblclick", function (ev) { var p = pick(ev); if (p && p.type === "node") { ev.preventDefault(); togglePin(p.id); } });
+      canvas.addEventListener("keydown", function (ev) {
+        if (ev.key === " ") { ev.preventDefault(); setMotion(!s.motion); }
+        else if (ev.key.toLowerCase() === "f") { ev.preventDefault(); fit(false); }
+        else if (ev.key === "+" || ev.key === "=") { ev.preventDefault(); d3.select(canvas).call(zoom.scaleBy, 1.4); }
+        else if (ev.key === "-") { ev.preventDefault(); d3.select(canvas).call(zoom.scaleBy, 1 / 1.4); }
+        else if (/^Arrow/.test(ev.key) && s.sel && s.sel.type === "node" && nodeById[s.sel.id]) {
+          ev.preventDefault(); var n = nodeById[s.sel.id], step = (ev.shiftKey ? 30 : 10) / tr.k;
+          var x = n.x + (ev.key === "ArrowRight" ? step : ev.key === "ArrowLeft" ? -step : 0);
+          var y = n.y + (ev.key === "ArrowDown" ? step : ev.key === "ArrowUp" ? -step : 0);
+          engine.pin(n, x, y); s.pins[n.id] = { x: x, y: y }; engine.reheat(); savePositions(); updateMotion(); drawPanel(); draw();
+        }
+      });
 
       /* ----- side panel ----- */
       function drawPanel() {
@@ -345,11 +514,13 @@
         var id = s.sel.id, p = db.byId[id], claims = (db.byParty[id] || []).filter(function (n) { return n["@type"][0] !== "PartyDescription"; });
         panel.appendChild(h("div", { class: "eyebrow" }, UC.enumLabel(p["@type"][0]) + (db.borrowers[id] ? " · " + L("borrower of Ueno Bank", "prestataria de Ueno Bank") : "")));
         panel.appendChild(h("h3", { style: "font-size:18px;font-family:var(--display)" }, UC.label(id)));
+        var photo = UC.media && UC.media.card(id); if (photo) panel.appendChild(photo);
         if (p.business) panel.appendChild(h("p", { class: "small", style: "margin:4px 0" }, UC.tx(p.business)));
         if (p.description) panel.appendChild(h("p", { class: "small", style: "margin:4px 0" }, UC.tx(p.description)));
         var ds = db.descOf[id] || [];
         if (ds.length) { var sb = h("div", { class: "row small muted" }, L("Described by:", "Descrito por:")); ds.forEach(function (d) { sb.appendChild(prov.src(d)); }); panel.appendChild(sb); }
         panel.appendChild(h("div", { class: "row", style: "margin:8px 0" },
+          nodeById[id] ? h("button", { type: "button", class: "btn sm", "aria-pressed": String(!!s.pins[id]), onclick: function () { togglePin(id); } }, s.pins[id] ? L("Unpin node", "Soltar nodo") : L("Pin node", "Fijar nodo")) : null,
           h("button", { type: "button", class: "btn sm", "aria-pressed": String(s.focus === id), onclick: function () { s.focus = s.focus === id ? null : id; if (s.focus) { s.preset = null; KINDS.forEach(function (k) { s.kinds[k] = k !== "case"; }); } refresh(true); } }, L("Focus on its ties", "Enfocar sus vínculos")),
           h("button", { type: "button", class: "btn sm", onclick: function () { UC.go("people", { sel: id }); } }, L("Full profile", "Ficha completa"))));
         var nb = Object.keys(adj[id] || {});
@@ -364,9 +535,27 @@
       }
 
       readColors(); size(); controls(); compute(true); drawPanel();
-      var ro = null, onResize = UC.debounce(function () { size(); draw(); }, 80);
+      var ro = null, onResize = function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(function () { if (!disposed) { size(); draw(); } }, 80); };
+      function onVisibility() { if (engine) { if (document.hidden) engine.pause(); else if (s.motion) engine.play(); } updateMotion(); }
+      function onEscape(ev) { if (ev.key === "Escape" && expanded) { expanded = false; shell.classList.remove("net-expanded"); fullscreenChanged(); } }
       if (window.ResizeObserver) { ro = new ResizeObserver(onResize); ro.observe(stage); } else window.addEventListener("resize", onResize);
-      UC.onLeave = function () { if (ro) ro.disconnect(); else window.removeEventListener("resize", onResize); UC.tip.hide(); };
+      document.addEventListener("visibilitychange", onVisibility);
+      document.addEventListener("fullscreenchange", fullscreenChanged);
+      document.addEventListener("keydown", onEscape);
+      UC.onLeave = function () {
+        disposed = true; savePositions(); if (engine) engine.dispose(); clearTimeout(resizeTimer);
+        if (ro) ro.disconnect(); else window.removeEventListener("resize", onResize);
+        document.removeEventListener("visibilitychange", onVisibility);
+        document.removeEventListener("fullscreenchange", fullscreenChanged);
+        document.removeEventListener("keydown", onEscape);
+        d3.select(canvas).on(".zoom", null).on(".drag", null).interrupt();
+        // d3 installs window listeners during an active mouse gesture.
+        if (dragging) d3.select(window).on(".drag", null);
+        if (panning) d3.select(window).on(".zoom", null);
+        if (dragging || panning) d3.dragEnable(window, false);
+        if (document.fullscreenElement === shell) document.exitFullscreen().catch(function () {});
+        shell.classList.remove("net-expanded"); UC.tip.hide();
+      };
     }
   };
 })();

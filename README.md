@@ -45,6 +45,23 @@ Add one entry at the top of `data/updates.json` (when it ran, what changed, whic
 | `inbox/` | what the bot delivers each run: dossier JSON and run manifest |
 | `analysis/`, `reports/`, `research_notes/` | memos and reports built on the graph |
 | `site/` | the interactive case file (static; open `site/index.html` through any web server) |
+| `site/media/catalog.json`, `coverage.json` | verified image sources, display crops and unresolved research audit |
+| `tools/build_raw_graph.py` | exact RDF quad export, including named graphs, ontology and optional literals |
+| `local_app/` | personal, loopback-only question answering and graph/ontology workspace |
+
+## Graph exploration and publication
+
+`#network` offers live layout forces, gravity, repulsion, link distance, node spacing, damping,
+pause/play, draggable pinned nodes, fit, fullscreen, and image/label toggles. `#rawgraph` shows
+actual RDF resource vertices and directed predicate edges, including assertion and source vertices.
+It supports named-graph and predicate filters, literal values, neighbourhood traversal and a complete
+selection export. The displayed vertex limit is explicit; exports include the full selected result.
+
+All shared presentation assets live in `site/`. `make pub` applies the existing privacy filter and
+creates `pub/publication-manifest.json`, which lists every required file with size and SHA-256.
+The external three-times-daily publisher must synchronize that full inventory; see
+`docs/REFRESH_RUNBOOK.md`. A successful GitHub build does not itself publish the external artifact.
+The personal model-backed assistant stays on localhost and is not exposed by the public artifact.
 
 ## Not in this repository, on purpose
 

@@ -49,7 +49,15 @@ Any failure: fix it if the cause is in your own edits; otherwise stop and report
 
 ## 4. Commit, push, publish
 
-Commit and push to `main`. Then publish from `pub/` with `publish_files` (call `list_files` and `get_artifact` first). Always send `data/graph.json`, `data/graph.trig.txt`, `data/graph.ttl.txt`, `data/stats.json`, `data/README.md`, `data/updates.json`, `data/payouts.json`, plus any file under `js/`, `css/` or `index.html` that changed.
+Commit and push to `main`. Then publish from `pub/` with `publish_files` (call `list_files` and `get_artifact` first). Use **every file in `pub/publication-manifest.json`**, plus the manifest itself, as the desired publication inventory. Compare hashes with the existing artifact if supported; upload every missing or changed file, including binary images. Do not restrict publication to the older fixed data-file list: that omits portraits, logos, the RDF export and new graph controls.
+
+The source in `site/` now includes shared portraits/logos, individual face framing, the current financial report, interactive network physics and the `#rawgraph` RDF explorer. `make pub` exports actual subject/predicate/object/named-graph quads **after** the public privacy filter. These additions must persist through the existing 06:15, 12:15 and 18:15 America/Los_Angeles monitoring/refresh cycle. The schedule is external to GitHub; this repository's Actions workflow validates changes but does not itself publish the artifact.
+
+After publishing, verify the live artifact has `#network` movement controls, `#rawgraph`, the expected image coverage count and the latest data timestamp. A Git push, local build or queued delivery does **not** prove that the public artifact was updated. Report the actual artifact version and URL, or the exact publishing blocker. Never invent an artifact version.
+
+### Interface or media releases
+
+An owner-authorized interface/media release is independent of the bot-inbox review in steps 0–2. Apply its source changes to `site/`, run the same build/check/publication steps and publish the manifest. Do not wait for an unrelated bot delivery. The personal model-backed assistant remains a loopback-only local service; the public artifact must not expose its API, session token or local paths.
 
 ## 5. Report
 

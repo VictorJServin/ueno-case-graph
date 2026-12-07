@@ -1,0 +1,567 @@
+{
+  "person/julio-rey": [
+    50,
+    30,
+    36
+  ],
+  "person/juan-manuel-gustale": [
+    45,
+    31,
+    42
+  ],
+  "person/miguel-vazquez": [
+    50,
+    45,
+    85
+  ],
+  "person/diana-mongelos": [
+    48,
+    33,
+    56
+  ],
+  "person/diego-duarte": [
+    50,
+    34,
+    62
+  ],
+  "person/alejandro-gomez-abente": [
+    50,
+    31,
+    55
+  ],
+  "person/guillermo-vazquez": [
+    56,
+    32,
+    60
+  ],
+  "person/carlos-impagliatelli": [
+    50,
+    30,
+    48
+  ],
+  "person/waldo-emilio-roberto": [
+    56,
+    33,
+    56
+  ],
+  "person/cesar-astigarraga": [
+    71,
+    29,
+    50
+  ],
+  "person/santiago-pena": [
+    50,
+    38,
+    85
+  ],
+  "person/carlos-fernandez-valdovinos": [
+    48,
+    37,
+    72
+  ],
+  "person/alejandro-dominguez": [
+    50,
+    35,
+    95
+  ],
+  "person/soledad-nunez": [
+    55,
+    36,
+    85
+  ],
+  "person/raul-latorre": [
+    54,
+    38,
+    90
+  ],
+  "person/ruben-ramirez-lezcano": [
+    50,
+    35,
+    90
+  ],
+  "person/antonio-barrios": [
+    50,
+    38,
+    80
+  ],
+  "person/pedro-alliana": [
+    50,
+    36,
+    90
+  ],
+  "person/horacio-cartes": [
+    54,
+    38,
+    90
+  ],
+  "person/rafael-filizzola": [
+    50,
+    40,
+    85
+  ],
+  "person/rodrigo-estigarribia": [
+    46,
+    29,
+    60
+  ],
+  "person/liana-caballero": [
+    53,
+    45,
+    88
+  ],
+  "person/carlos-carvallo": [
+    49,
+    41,
+    80
+  ],
+  "person/jose-augusto-sala-cardozo": [
+    76,
+    40,
+    66
+  ],
+  "person/osmar-legal": [
+    42,
+    39,
+    64
+  ],
+  "person/mariana-torres": [
+    61,
+    43,
+    66
+  ],
+  "person/yolanda-paredes": [
+    50,
+    43,
+    90
+  ],
+  "person/rocio-vallejo": [
+    55,
+    36,
+    55
+  ],
+  "person/andrea-benitez-garcia": [
+    50,
+    36,
+    70
+  ],
+  "person/claudia-criscioni": [
+    50,
+    41,
+    60
+  ],
+  "person/holger-insfran": [
+    50,
+    42,
+    80
+  ],
+  "person/jorge-schreiner": [
+    18,
+    33,
+    57
+  ],
+  "person/silvio-corbeta": [
+    61,
+    29,
+    42
+  ],
+  "person/belinda-bobadilla": [
+    50,
+    35,
+    70
+  ],
+  "person/ricardo-preda": [
+    50,
+    34,
+    65
+  ],
+  "person/manuel-doldan": [
+    54,
+    38,
+    65
+  ],
+  "person/joshua-abreu": [
+    57,
+    42,
+    85
+  ],
+  "person/liz-cramer": [
+    59,
+    37,
+    40
+  ],
+  "person/alba-rocio-cantero": [
+    50,
+    40,
+    70
+  ],
+  "person/humberto-otazu": [
+    46,
+    38,
+    70
+  ],
+  "person/emiliano-rolon": [
+    49,
+    41,
+    78
+  ],
+  "person/guillermo-ferreiro": [
+    52,
+    43,
+    82
+  ],
+  "person/carmen-marin": [
+    65,
+    36,
+    70
+  ],
+  "person/nancy-salomon": [
+    55,
+    40,
+    62
+  ],
+  "person/laszlo-bencsik": [
+    50,
+    50,
+    100
+  ],
+  "person/adolfo-ferreiro": [
+    50,
+    47,
+    65
+  ],
+  "person/clara-ruiz-diaz": [
+    49,
+    33,
+    58
+  ],
+  "person/paublino-escobar": [
+    50,
+    30,
+    60
+  ],
+  "person/raul-vera-bogado": [
+    50,
+    33.5,
+    100
+  ],
+  "person/fernando-rivarola": [
+    49,
+    37,
+    50
+  ],
+  "person/luis-bello": [
+    64,
+    23,
+    45
+  ],
+  "person/noelia-diaz": [
+    50,
+    50,
+    100
+  ],
+  "person/marco-aurelio-gonzalez": [
+    50,
+    50,
+    100
+  ],
+  "person/francisco-cabrera": [
+    53,
+    25,
+    46
+  ],
+  "person/aldo-rodriguez": [
+    50,
+    46,
+    70
+  ],
+  "person/arnaldo-fleitas": [
+    50,
+    31,
+    44
+  ],
+  "person/federico-leguizamon": [
+    50,
+    36,
+    46
+  ],
+  "person/francisco-pena-palacios": [
+    28,
+    43,
+    31
+  ],
+  "person/luis-ernesto-angulo": [
+    48,
+    41,
+    76
+  ],
+  "person/luis-lionel-pinanez": [
+    79,
+    27,
+    52
+  ],
+  "person/luz-guerrero": [
+    46,
+    41,
+    48
+  ],
+  "person/cristobal-caceres": [
+    47,
+    40,
+    74
+  ],
+  "person/antonio-villa-berkemeyer": [
+    51,
+    42,
+    88
+  ],
+  "person/cesar-paredes": [
+    52,
+    21,
+    40
+  ],
+  "person/jose-miguel-fernandez-zacur": [
+    40,
+    39,
+    78
+  ],
+  "person/christian-benitez-caceres": [
+    48,
+    29,
+    35
+  ],
+  "person/jorge-arce": [
+    13,
+    32,
+    31
+  ],
+  "person/laura-giacummo": [
+    45,
+    35,
+    21
+  ],
+  "person/jack-fleischman": [
+    50,
+    37,
+    82
+  ],
+  "person/andre-gayol-pires": [
+    50,
+    31,
+    53
+  ],
+  "person/gilberto-ramos": [
+    13.5,
+    34,
+    19
+  ],
+  "person/elena-fiore": [
+    29,
+    46,
+    34
+  ],
+  "person/diosnel-alarcon": [
+    35,
+    40,
+    38
+  ],
+  "person/jorge-peralta-sosa": [
+    80,
+    61,
+    13.5
+  ],
+  "person/bruno-vaccotti-ramos": [
+    50,
+    31,
+    60
+  ],
+  "person/adriana-vazquez": [
+    50,
+    45,
+    88
+  ],
+  "person/bernardo-algorta": [
+    52,
+    45,
+    92
+  ],
+  "person/jose-maciel": [
+    59,
+    41,
+    47
+  ],
+  "person/alvaro-caceres": [
+    44,
+    39,
+    43
+  ],
+  "person/marcelo-saldivar": [
+    47,
+    52,
+    82
+  ],
+  "person/marlene-gonzalez": [
+    64.5,
+    38,
+    46
+  ],
+  "person/miguel-angel-mora": [
+    46,
+    29,
+    57
+  ],
+  "person/miguel-angel-garay": [
+    47.5,
+    30.5,
+    47
+  ],
+  "person/ruth-benitez": [
+    47,
+    37,
+    61
+  ],
+  "person/veronica-valdez": [
+    63,
+    23,
+    38
+  ],
+  "person/santiago-sosa-fracchia": [
+    88,
+    25,
+    32
+  ],
+  "person/victor-dante-gulino": [
+    72.5,
+    28,
+    41
+  ],
+  "person/walter-mendoza": [
+    51,
+    26,
+    25
+  ],
+  "person/rodrigo-nogues-bazan": [
+    78,
+    21,
+    41
+  ],
+  "person/nicolas-di-iorio": [
+    53,
+    49,
+    98
+  ],
+  "person/silvia-gonzalez-vester": [
+    85,
+    28,
+    46
+  ],
+  "person/yeimy-adle": [
+    17.5,
+    35,
+    59
+  ],
+  "person/miguel-angel-almada": [
+    49,
+    48,
+    96
+  ],
+  "person/oscar-urdapilleta": [
+    40,
+    38,
+    47
+  ],
+  "person/oscar-rodriguez": [
+    48,
+    24.7,
+    37
+  ],
+  "person/william-justiniano": [
+    11.6,
+    14,
+    25
+  ],
+  "person/rocio-caballero-bosch": [
+    77,
+    20,
+    34
+  ],
+  "person/silvana-luraghi": [
+    61,
+    49,
+    98
+  ],
+  "person/marco-galanti": [
+    71,
+    11,
+    19
+  ],
+  "person/marcio-battilana": [
+    50.5,
+    35.3,
+    62
+  ],
+  "person/sergio-pizurno": [
+    12,
+    37,
+    13
+  ],
+  "person/pedro-acosta": [
+    61.4,
+    50.6,
+    24
+  ],
+  "person/paola-meza": [
+    56.9,
+    72.8,
+    16
+  ],
+  "person/enrique-vera-moreira": [
+    47,
+    16,
+    28
+  ],
+  "person/gloria-villasanti": [
+    50,
+    47,
+    100
+  ],
+  "person/cecilia-dominguez": [
+    50,
+    50,
+    100
+  ],
+  "person/veronica-vazquez": [
+    53,
+    48,
+    96
+  ],
+  "person/rudolph-goetz": [
+    50,
+    48,
+    90
+  ],
+  "person/lucca-de-barba": [
+    50,
+    45,
+    85
+  ],
+  "person/luis-esteban-palau": [
+    47,
+    37,
+    72
+  ],
+  "person/martin-vargas": [
+    50,
+    50,
+    100
+  ],
+  "person/raul-sanchez": [
+    50,
+    43,
+    84
+  ],
+  "person/carlos-gauto-paredes": [
+    40,
+    33,
+    36
+  ]
+}

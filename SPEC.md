@@ -15,8 +15,12 @@ A provenance-first knowledge graph of the Ueno Bank S.A. case (Paraguay, Case 89
 3. Two primary voices in the prosecution record must never be merged: `prosecution` (pages 1-19, summarising the
    bank supervisor) and `rey` (pages 19-24, the suspect's own statement).
 4. People appear only in publicly reported or record-stated roles relevant to the case. Do NOT collect or record
-   home addresses, ID numbers, dates of birth, photos, personal social accounts, or family details beyond what
+   home addresses, ID numbers, dates of birth, private personal accounts, or family details beyond what
    the record or an outlet states as relevant to the case (for example a stated kinship used to argue related-party status).
+   Owner-authorized visual exception (6 December 2026): public professional portraits and company/institution
+   marks may illustrate existing graph entities. Keep the original source, identity evidence and individual
+   face framing in `site/media/catalog.json`. Do not identify an unlabeled face by resemblance or substitute
+   an unverified namesake. Parent/operator/product marks require an explicit relationship and source credit.
 5. Quotes: at most 12 words, in the original language, in `quote`. Paraphrase everything else.
 6. Dates ISO (`2026-06-15`). If only month or year is known, give `2026-06` or `2026` and set `date_precision`
    to `month` or `year`.

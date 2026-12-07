@@ -1,0 +1,4 @@
+# Preserve reviewed asset bytes and catalog hashes across Windows/Linux checkouts.
+site/media/** binary
+site/media/*.json text diff eol=lf
+site/media/*.js text diff eol=lf
