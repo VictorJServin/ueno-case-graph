@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 231 | 0 |
+| bot.events.jsonl | 235 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 237 | 0 |
+| bot.sources.jsonl | 241 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -405,6 +405,7 @@ None.
 - src:abc-2026-12-06-bonistas-piden-intervencion-grupo-vazquez-itti: source date 2026-12-06 is after the 2026-11-20 cutoff
 - src:abc-2026-12-06-mercosur-apoyan-paraguay: source date 2026-12-06 is after the 2026-11-20 cutoff
 - src:abc-2026-12-06-ocampos-pena-facilitaba-efectivo: source date 2026-12-06 is after the 2026-11-20 cutoff
+- src:abc-2026-12-07-grupo-vazquez-impagos-bonos: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -431,6 +432,7 @@ None.
 - src:elnacional-2026-12-02-fiscalia-pide-dnit-rastrear-facturas-ocampos: source date 2026-12-02 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-03-pago-grandes-ahorristas-viernes: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-03-ueno-agujero-usd-1900-millones: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:elnacional-2026-12-07-peritaje-17-computadoras-ueno-casa-bolsa: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-21-csj: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -534,6 +536,8 @@ None.
 - src:lanacion-2026-12-04-ratifican-prision-directivo-seguridad: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-05-analizaran-datos-equipos-ueno-casa-de-bolsa: source date 2026-12-05 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-06-rescate-fondos-mutuos-desembolsos: source date 2026-12-06 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-07-ahorristas-denuncian-incumplimientos-bcp: source date 2026-12-07 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-07-dnit-176000-contribuyentes-prorroga: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
 - src:mediosdelestado-2026-11-27-ips-cobertura-trabajadores-grupo-vazquez: source date 2026-11-27 is after the 2026-11-20 cutoff
@@ -860,6 +864,9 @@ None.
 - bot:event:0230: date 2026-12-03 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0231: date 2026-12-06 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0232: date 2026-12-04 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0233: date 2026-12-07 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0235: date 2026-11-30 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0236: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

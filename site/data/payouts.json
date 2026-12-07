@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -578,6 +578,29 @@
    },
    "refs": [
     "bot:event:0231"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "s": "done",
+   "t": {
+    "en": "La Nación: a lawyer representing a group of ueno depositors said on Monday 7 Dec that no depositor has received more than the deposit-guarantee advance of 40 minimum wages and that the additional G. 250 million per depositor announced by the BCP the previous week had not been credited; she said the deadlines had expired and the BCP had issued no new notice explaining the delay. The group called a demonstration in front of Congress for Wednesday 9 Dec to demand the return of 100% of deposits. This is the depositors' account; no BCP reply was reported, and it conflicts with earlier reports that the transfers began on 4 Dec",
+    "es": "La Nación: una abogada que representa a un grupo de ahorristas de ueno afirmó el lunes 7 dic que ningún depositante cobró más que el anticipo de la garantía de depósitos de 40 salarios mínimos y que los G. 250 millones adicionales por depositante anunciados por el BCP la semana anterior no fueron acreditados; señaló que los plazos vencieron y que el BCP no emitió un nuevo comunicado que explique la demora. El grupo convocó una manifestación frente al Congreso para el miércoles 9 dic para exigir la devolución del 100% de los depósitos. Es la versión de los ahorristas; no se informó respuesta del BCP, y contradice informes anteriores de que los traspasos comenzaron el 4 dic"
+   },
+   "refs": [
+    "bot:event:0233",
+    "bot:event:0208"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "s": "done",
+   "t": {
+    "en": "ABC Color: according to the bondholders' court filing seeking judicial intervention of Grupo Vázquez and Itti, the securities depository reported three missed bond interest payments by Grupo Vázquez in November (9, 10 and 23 Nov), totalling G. 149,589,040 plus USD 12,315.27, which the filing calls events of default under the prospectuses; Itti had not defaulted. The bondholders ask that payments to related parties require court authorisation. These are allegations in a party's filing; no ruling was reported",
+    "es": "ABC Color: según el escrito judicial de los bonistas que piden la intervención de Grupo Vázquez e Itti, la Caja de Valores comunicó tres incumplimientos de pago de intereses de bonos de Grupo Vázquez en noviembre (9, 10 y 23 nov), por un total de G. 149.589.040 más USD 12.315,27, que el escrito califica como hechos de incumplimiento según los prospectos; Itti no registra impagos. Los bonistas piden que los pagos a vinculados requieran autorización judicial. Son alegaciones de una parte; no se informó ninguna resolución"
+   },
+   "refs": [
+    "bot:event:0234"
    ]
   },
   {

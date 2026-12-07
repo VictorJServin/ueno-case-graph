@@ -1,5 +1,53 @@
 [
  {
+  "executed_at": "2026-12-07T07:09:52-08:00",
+  "run": "2026-12-07_0636",
+  "data_to": "2026-12-07",
+  "input": {
+   "en": "Monitoring dossier v5.4, generated 7 Dec 2026 06:52 PT",
+   "es": "Dossier de monitoreo v5.4, generado el 7 Dec 2026 06:52 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "Depositors' lawyer says nobody has been paid beyond the guarantee advance; protest called for 9 December.",
+    "es": "La abogada de ahorristas afirma que nadie cobró más allá del anticipo de la garantía; convocan protesta para el 9 de diciembre.",
+    "refs": [
+     "bot:event:0233"
+    ]
+   },
+   {
+    "en": "Bondholders' filing says Grupo Vázquez missed three bond interest payments in November.",
+    "es": "El escrito de los bonistas señala que Grupo Vázquez incumplió tres pagos de intereses de bonos en noviembre.",
+    "refs": [
+     "bot:event:0234"
+    ]
+   },
+   {
+    "en": "Tax agency: 176,262 VAT taxpayers used the extension granted after the ueno resolution.",
+    "es": "DNIT: 176.262 contribuyentes del IVA usaron la prórroga otorgada tras la resolución de ueno.",
+    "refs": [
+     "bot:event:0235"
+    ]
+   },
+   {
+    "en": "Oath hearing for the expert analysing Ueno Casa de Bolsa computers set for 11 December.",
+    "es": "La audiencia de juramento del perito que analizará las computadoras de Ueno Casa de Bolsa será el 11 de diciembre.",
+    "refs": [
+     "bot:event:0236"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-06T13:09:00-08:00",
   "run": "2026-12-06_1231",
   "data_to": "2026-12-06",
