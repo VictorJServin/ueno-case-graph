@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-07T13:08:03-08:00",
+  "run": "2026-12-07_1229",
+  "data_to": "2026-12-07",
+  "input": {
+   "en": "Monitoring dossier v5.5, generated 7 Dec 2026 12:52 PT",
+   "es": "Dossier de monitoreo v5.5, generado el 7 Dec 2026 12:52 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Judge rejects private complainants in the case against ex-President Peña and ex-Central Bank head Carvallo; the State is the injured party.",
+    "es": "Juez rechaza a querellantes particulares en la causa contra el expresidente Peña y el extitular del Banco Central Carvallo; el perjudicado es el Estado.",
+    "refs": [
+     "bot:event:0237"
+    ]
+   },
+   {
+    "en": "Attorney General says foreign experts, including on crypto-assets, will help trace assets abroad.",
+    "es": "La fiscal general afirma que expertos extranjeros, incluso en criptoactivos, ayudarán a rastrear activos en el exterior.",
+    "refs": [
+     "bot:event:0238"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-07T07:09:52-08:00",
   "run": "2026-12-07_0636",
   "data_to": "2026-12-07",
