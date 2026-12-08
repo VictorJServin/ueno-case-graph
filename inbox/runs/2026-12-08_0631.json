@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-08T06:41:41.398765-08:00",
+ "dossier_version": "v5.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-08_0631.json",
+ "previous_run": "2026-12-07_1836",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-08-decreto-reglamentario-extrabajadores-grupo-vazquez",
+   "src:abc-2026-12-08-reaccion-alliana-escrache-caacupe"
+  ],
+  "events": [
+   "bot:event:0240",
+   "bot:event:0241"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-OTH-93": [
+   "bot:event:0240"
+  ],
+  "C-OTH-92": [
+   "bot:event:0241"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-91",
+   "reason": "opinion of church leaders (homily and pastoral letter); no development in the case"
+  },
+  {
+   "claim": "C-IPS-28",
+   "reason": "advocate's view and recap of earlier facts; no new IPS decision (Medium)"
+  },
+  {
+   "claim": "C-MUN-43",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "extra sources; HOY detail that no assets had moved yet is consistent with the already-delivered schedule (bot:event:0239)"
+  },
+  {
+   "claim": "C-COL-67",
+   "reason": "extra sources (radio X posts) repeating the already-delivered protest call"
+  },
+  {
+   "claim": "C-CB-28",
+   "reason": "appears to report the same detention ruling already recorded on 5 Dec; no resolution number or date to confirm a new ruling"
+  },
+  {
+   "claim": "C-DIR-39",
+   "reason": "defence lawyer's opinion"
+  },
+  {
+   "claim": "C-OTH-88",
+   "reason": "extra source; no cabinet decision announced"
+  },
+  {
+   "claim": "C-OTH-71",
+   "reason": "cross-reference only; development delivered via E_DEC"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "President Alliana says he will sign the Law 7751 regulatory decree on 8 December; former Grupo Vázquez workers to be paid before Christmas.",
+   "es": "El presidente Alliana afirma que firmará el 8 de diciembre el decreto reglamentario de la Ley 7751; los extrabajadores del Grupo Vázquez cobrarían antes de Navidad.",
+   "refs": [
+    "bot:event:0240"
+   ]
+  },
+  {
+   "en": "Heckled at the Caacupé Mass, Alliana asks for forgiveness for having been part of the previous government and denies involvement.",
+   "es": "Increpado en la misa de Caacupé, Alliana pide perdón por haber integrado el gobierno anterior y niega injerencia.",
+   "refs": [
+    "bot:event:0241"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Law 7751 advance for former workers of Grupo Vázquez companies: the President said the regulatory decree would be signed on 8 December and payments (up to five minimum wages each) could start on 9–10 December; deadlines in the law run into January.",
+   "es": "Anticipo de la Ley 7751 para extrabajadores de empresas del Grupo Vázquez: el presidente dijo que el decreto reglamentario se firmaría el 8 de diciembre y que los pagos (hasta cinco salarios mínimos por persona) podrían comenzar el 9 o 10 de diciembre; los plazos de la ley llegan a enero.",
+   "refs": [
+    "bot:event:0240"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #31 is no longer open; bot/inbox was recreated from origin/main.",
+  "Whether the Law 7751 regulatory decree was actually signed on 8 December was not confirmed at writing time (~06:45 PT); check the Gaceta Oficial / Presidency next run."
+ ]
+}
