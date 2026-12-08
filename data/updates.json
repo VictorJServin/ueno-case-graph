@@ -1,5 +1,32 @@
 [
  {
+  "executed_at": "2026-12-07T19:13:32-08:00",
+  "run": "2026-12-07_1836",
+  "data_to": "2026-12-07",
+  "input": {
+   "en": "Monitoring dossier v5.6, generated 7 Dec 2026 18:43 PT",
+   "es": "Dossier de monitoreo v5.6, generado el 7 Dec 2026 18:43 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "Central Bank awards the first lot of ueno assets and liabilities (G. 1.34 trillion) to 10 banks and finance companies; second tender opens 10 December.",
+    "es": "El Banco Central adjudica el primer lote de activos y pasivos de ueno (G. 1,34 billones) a 10 bancos y financieras; el segundo concurso abre el 10 de diciembre.",
+    "refs": [
+     "bot:event:0239"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-07T13:08:03-08:00",
   "run": "2026-12-07_1229",
   "data_to": "2026-12-07",
