@@ -1,0 +1,70 @@
+{
+ "generated_at": "2026-12-07T18:43:16.734307-08:00",
+ "dossier_version": "v5.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-07_1836.json",
+ "previous_run": "2026-12-07_1229",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-07-bcp-primera-adjudicacion-10-entidades"
+  ],
+  "events": [
+   "bot:event:0239"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-68": [
+   "bot:event:0239"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-90",
+   "reason": "opinion of a church leader; no development in the case"
+  },
+  {
+   "claim": "C-CB-31",
+   "reason": "rests only on a radio station's X post; no article or BCP reply"
+  },
+  {
+   "claim": "C-COL-60",
+   "reason": "update covered by the new event E_ADJ (BCP notice); no separate development"
+  },
+  {
+   "claim": "C-COL-67",
+   "reason": "status/score change only, explained by E_ADJ; already delivered as bot:event:0233"
+  },
+  {
+   "claim": "C-PUB-56",
+   "reason": "extra source repeating known facts; no Senate vote or decision"
+  },
+  {
+   "claim": "C-MUN-42",
+   "reason": "no development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Central Bank awards the first lot of ueno assets and liabilities (G. 1.34 trillion) to 10 banks and finance companies; second tender opens 10 December.",
+   "es": "El Banco Central adjudica el primer lote de activos y pasivos de ueno (G. 1,34 billones) a 10 bancos y financieras; el segundo concurso abre el 10 de diciembre.",
+   "refs": [
+    "bot:event:0239"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "First lot of ueno assets and liabilities awarded on 7 December to 10 banks and finance companies; contracts signed 7–8 December, then receiving entities have three days to contact depositors. Second tender: offers opened 10 December, contracts by 15 December. Amount per depositor not stated.",
+   "es": "Primer lote de activos y pasivos de ueno adjudicado el 7 de diciembre a 10 bancos y financieras; contratos firmados el 7 y 8 de diciembre, luego las entidades receptoras tienen tres días para contactar a los depositantes. Segundo concurso: apertura de ofertas el 10 de diciembre, contratos hasta el 15 de diciembre. No se informó el monto por depositante.",
+   "refs": [
+    "bot:event:0239"
+   ]
+  }
+ ],
+ "needs_human": [
+  "PR #30 is no longer open; bot/inbox was recreated from origin/main.",
+  "The BCP's own notice (bcp.gov.py) returns 403 to automated fetches, so the row cites ABC Color; the reviewer may prefer to swap in the BCP page as source.",
+  "Names of the 10 awarded entities were not published in the material located as of 7 Dec 18:45 PT."
+ ]
+}
