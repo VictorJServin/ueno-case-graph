@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 238 | 0 |
+| bot.events.jsonl | 242 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 244 | 0 |
+| bot.sources.jsonl | 248 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -409,6 +409,7 @@ None.
 - src:abc-2026-12-07-fiscal-general-cooperacion-internacional-ueno: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:abc-2026-12-07-grupo-vazquez-impagos-bonos: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:abc-2026-12-07-juez-rechaza-querellas-pena-carvallo: source date 2026-12-07 is after the 2026-11-20 cutoff
+- src:abc-2026-12-08-reaccion-alliana-escrache-caacupe: source date 2026-12-08 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -541,6 +542,7 @@ None.
 - src:lanacion-2026-12-06-rescate-fondos-mutuos-desembolsos: source date 2026-12-06 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-07-ahorristas-denuncian-incumplimientos-bcp: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-07-dnit-176000-contribuyentes-prorroga: source date 2026-12-07 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-08-decreto-reglamentario-extrabajadores-grupo-vazquez: source date 2026-12-08 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
 - src:mediosdelestado-2026-11-27-ips-cobertura-trabajadores-grupo-vazquez: source date 2026-11-27 is after the 2026-11-20 cutoff
@@ -639,6 +641,8 @@ None.
 - src:ultimahora-2026-12-05-contraloria-examen-ex-altos-funcionarios-era-pena: source date 2026-12-05 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-05-diputados-instan-bcp-ampliar-medidas: source date 2026-12-05 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-05-miguel-mora-pide-jubilacion: source date 2026-12-05 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-08-cuotas-noviembre-diciembre-final-deuda: source date 2026-12-08 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-08-mtess-verifica-cese-empresas-ueno: source date 2026-12-08 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -873,6 +877,10 @@ None.
 - bot:event:0237: date 2026-12-07 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0238: date 2026-12-07 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0239: date 2026-12-07 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0240: date 2026-12-08 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0241: date 2026-12-08 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0242: date 2026-12-08 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0243: date 2026-12-08 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

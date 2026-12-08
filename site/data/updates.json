@@ -1,5 +1,73 @@
 [
  {
+  "executed_at": "2026-12-08T13:08:22-08:00",
+  "run": "2026-12-08_1233",
+  "data_to": "2026-12-08",
+  "input": {
+   "en": "Monitoring dossier v5.8, generated 8 Dec 2026 12:49 PT",
+   "es": "Dossier de monitoreo v5.8, generado el 8 Dec 2026 12:49 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Central Bank moves ueno borrowers' November–December instalments to the end of their repayment plans, without extra charges.",
+    "es": "El Banco Central traslada al final del plan las cuotas de noviembre y diciembre de los deudores de ueno, sin cargos adicionales.",
+    "refs": [
+     "bot:event:0242"
+    ]
+   },
+   {
+    "en": "Labour Ministry has inspected more than 50 sites of ueno-linked companies to verify closure for the Law 7751 advance.",
+    "es": "El Ministerio de Trabajo inspeccionó más de 50 establecimientos de empresas vinculadas a ueno para verificar su cierre de cara al anticipo de la Ley 7751.",
+    "refs": [
+     "bot:event:0243"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-08T13:08:22-08:00",
+  "run": "2026-12-08_0631",
+  "data_to": "2026-12-08",
+  "input": {
+   "en": "Monitoring dossier v5.7, generated 8 Dec 2026 06:41 PT",
+   "es": "Dossier de monitoreo v5.7, generado el 8 Dec 2026 06:41 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "President Alliana says he will sign the Law 7751 regulatory decree on 8 December; former Grupo Vázquez workers to be paid before Christmas.",
+    "es": "El presidente Alliana afirma que firmará el 8 de diciembre el decreto reglamentario de la Ley 7751; los extrabajadores del Grupo Vázquez cobrarían antes de Navidad.",
+    "refs": [
+     "bot:event:0240"
+    ]
+   },
+   {
+    "en": "Heckled at the Caacupé Mass, Alliana asks for forgiveness for having been part of the previous government and denies involvement.",
+    "es": "Increpado en la misa de Caacupé, Alliana pide perdón por haber integrado el gobierno anterior y niega injerencia.",
+    "refs": [
+     "bot:event:0241"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-07T19:13:32-08:00",
   "run": "2026-12-07_1836",
   "data_to": "2026-12-07",
