@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-12-08T12:49:30.619622-08:00",
+ "dossier_version": "v5.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-08_1233.json",
+ "previous_run": "2026-12-08_0631",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-08-cuotas-noviembre-diciembre-final-deuda",
+   "src:ultimahora-2026-12-08-mtess-verifica-cese-empresas-ueno"
+  ],
+  "events": [
+   "bot:event:0242",
+   "bot:event:0243"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-69": [
+   "bot:event:0242"
+  ],
+  "C-OTH-94": [
+   "bot:event:0243"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-DIR-40",
+   "reason": "single outlet's own documentary investigation (La Nación) with no other outlet or official confirmation; Medium/inference — flagged in needs_human"
+  },
+  {
+   "claim": "C-OTH-95",
+   "reason": "opinion/political reactions; no development"
+  },
+  {
+   "claim": "C-MUN-44",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "extra sources; second-tender schedule already delivered (bot:event:0239); awardees still unnamed"
+  },
+  {
+   "claim": "C-OTH-93",
+   "reason": "extra sources; decree signature still unconfirmed (no development)"
+  },
+  {
+   "claim": "C-OTH-92",
+   "reason": "extra social-media sources quoting the President's own account; no development"
+  },
+  {
+   "claim": "C-COL-67",
+   "reason": "extra sources repeating the already-delivered protest call; pilgrimage is a minor demonstration"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Central Bank moves ueno borrowers' November–December instalments to the end of their repayment plans, without extra charges.",
+   "es": "El Banco Central traslada al final del plan las cuotas de noviembre y diciembre de los deudores de ueno, sin cargos adicionales.",
+   "refs": [
+    "bot:event:0242"
+   ]
+  },
+  {
+   "en": "Labour Ministry has inspected more than 50 sites of ueno-linked companies to verify closure for the Law 7751 advance.",
+   "es": "El Ministerio de Trabajo inspeccionó más de 50 establecimientos de empresas vinculadas a ueno para verificar su cierre de cara al anticipo de la Ley 7751.",
+   "refs": [
+    "bot:event:0243"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "La Nación (8 Dec) reports that imputed ueno directors Mariana Torres Rubiani and Diego Duarte Schussmuller previously held roles at PwC (ueno's external auditor) and Solventa (its rating agency); single-outlet investigation, not delivered — reviewer may decide whether to add it.",
+  "Whether the Law 7751 regulatory decree was actually signed on 8 December was still not confirmed at ~12:45 PT; check the Gaceta Oficial / Presidency next run."
+ ]
+}
