@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-12-09T12:37:56.974682-08:00",
+ "dossier_version": "v6.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-09_1227.json",
+ "previous_run": "2026-12-09_0630",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-09-senado-quita-blindaje-liquidador",
+   "src:ultimahora-2026-12-09-senado-aprueba-letras-del-tesoro",
+   "src:ultimahora-2026-12-09-senado-pide-informes-bcp-deficit",
+   "src:lanacion-2026-12-09-ejecutivo-reglamenta-ley-anticipo-grupo-vazquez",
+   "src:ultimahora-2026-12-09-mtess-lista-empresas-anticipo",
+   "src:abc-2026-12-09-habilitan-adhesion-anticipos-grupo-vazquez"
+  ],
+  "events": [
+   "bot:event:0246",
+   "bot:event:0247",
+   "bot:event:0248",
+   "bot:event:0249",
+   "bot:event:0250",
+   "bot:event:0251"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-71": [
+   "bot:event:0246"
+  ],
+  "C-PUB-59": [
+   "bot:event:0247"
+  ],
+  "C-CB-32": [
+   "bot:event:0248"
+  ],
+  "C-OTH-99": [
+   "bot:event:0249",
+   "bot:event:0250",
+   "bot:event:0251"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-MUN-47",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-COL-70",
+   "reason": "outcome delivered as the Message 453 and Treasury-bills rows of this run (C-COL-71, C-PUB-59)"
+  },
+  {
+   "claim": "C-OTH-93",
+   "reason": "resolved by the Decree 7319 row of this run (C-OTH-99)"
+  },
+  {
+   "claim": "C-COL-53",
+   "reason": "bond-article question carried in the Message 453 row and needs_human; no new fact"
+  },
+  {
+   "claim": "C-PUB-57",
+   "reason": "extra sources only (already delivered as bot:event:0244)"
+  },
+  {
+   "claim": "C-PUB-56",
+   "reason": "Itaipú extraordinary session convened; vote pending — no development yet"
+  },
+  {
+   "claim": "C-OTH-42",
+   "reason": "Última Hora single-outlet documentary investigation into a former minister's company (Low by delivery policy)"
+  },
+  {
+   "claim": "C-OTH-98",
+   "reason": "storm context; no case development"
+  },
+  {
+   "claim": "C-COL-67",
+   "reason": "protest status still unknown; no development"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "no news on the second-tender opening; no development"
+  },
+  {
+   "claim": "C-COL-69",
+   "reason": "extra source only (already delivered as bot:event:0242)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Senate passes the ueno resolution bill with amendments, stripping the liquidator's immunity; Deputies must now vote.",
+   "es": "El Senado aprueba con cambios el proyecto de resolución de ueno y quita la inmunidad al liquidador; ahora vota Diputados.",
+   "refs": [
+    "bot:event:0246"
+   ]
+  },
+  {
+   "en": "Decree 7319 signed: former workers of Grupo Vázquez firms can apply for an advance of up to five minimum wages.",
+   "es": "Firmado el Decreto 7319: extrabajadores de empresas del Grupo Vázquez pueden pedir un anticipo de hasta cinco salarios mínimos.",
+   "refs": [
+    "bot:event:0249",
+    "bot:event:0250",
+    "bot:event:0251"
+   ]
+  },
+  {
+   "en": "Senate approves up to G. 3.1 trillion in Treasury bills to close 2026.",
+   "es": "El Senado aprueba Letras del Tesoro por hasta G. 3,1 billones para cerrar 2026.",
+   "refs": [
+    "bot:event:0247"
+   ]
+  },
+  {
+   "en": "Senate asks the Central Bank to explain ueno's estimated USD 1.9 billion deficit.",
+   "es": "El Senado pide al Banco Central que explique el déficit estimado de USD 1.900 millones de ueno.",
+   "refs": [
+    "bot:event:0248"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Message 453 passed the Senate with amendments on 9 Dec; neither Última Hora nor ABC states clearly whether article 20 (G. 300,000 million Treasury bonds for the guarantee fund) survived — check the Senate text before Deputies votes.",
+  "Senate request to the Central Bank (Varela): Última Hora says only a written request for reports was approved (16 days to reply); ABC headlines that the Senate will summon the Central Bank president. Only the Última Hora version was delivered.",
+  "Law 7751 advance: firm counts differ (25 per Última Hora / 1000 Noticias citing MTESS Res. 1420/26; 27 per ABC; 29 in earlier Última Hora reporting) and worker counts (3,682 vs more than 4,000); one Labour Ministry post gives 16 Dec instead of 15 Dec as the last day for applications.",
+  "Second ueno tender: still no Central Bank or press confirmation of the envelope opening (9 vs 10 Dec) as of ~12:35 PT 9 Dec."
+ ]
+}
