@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-12-09T06:43:39.961622-08:00",
+ "dossier_version": "v6.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-09_0630.json",
+ "previous_run": "2026-12-08_1233",
+ "rows_added": {
+  "sources": [
+   "src:pj-2026-12-09-csj-recupera-tasas-ingresos-judiciales",
+   "src:ultimahora-2026-12-09-disidente-fondos-che-roga-pora-ueno"
+  ],
+  "events": [
+   "bot:event:0244",
+   "bot:event:0245"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-57": [
+   "bot:event:0244"
+  ],
+  "C-PUB-58": [
+   "bot:event:0245"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-70",
+   "reason": "Senate floor treatment of Message 453 and the Treasury-bills bill was already delivered as scheduled for 9 Dec (bot:event:0183); vote result not yet available — deliver next run"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "5Días (paywalled, single outlet) says the second tender opens 9 Dec vs the Central Bank's 10 Dec; estimates attributed to the Central Bank not confirmed by a Central Bank document — flagged in needs_human"
+  },
+  {
+   "claim": "C-PUB-56",
+   "reason": "Zárate agreement added to an extraordinary Senate session; procedural, vote pending — no development yet"
+  },
+  {
+   "claim": "C-LEG-76",
+   "reason": "nationwide one-day suspension of court deadlines because of the storm; not a ueno case development"
+  },
+  {
+   "claim": "C-OTH-98",
+   "reason": "storm context; no case development"
+  },
+  {
+   "claim": "C-MUN-46",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-MUN-45",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-OTH-93",
+   "reason": "decree signature still unconfirmed (no development)"
+  },
+  {
+   "claim": "C-COL-67",
+   "reason": "protest status unknown; extra sources only"
+  },
+  {
+   "claim": "C-COL-69",
+   "reason": "extra sources only (already delivered as bot:event:0242)"
+  },
+  {
+   "claim": "C-PEN-66",
+   "reason": "pastoral statement of intent; no case development; social-only primary sources"
+  },
+  {
+   "claim": "C-OTH-96",
+   "reason": "Low (unverified second-hand TV testimony)"
+  },
+  {
+   "claim": "C-OTH-97",
+   "reason": "cooperative-sector meeting; no ueno case development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Supreme Court recovers all G. 250.4 million of court fees that ueno collected but never transferred.",
+   "es": "La Corte Suprema recupera la totalidad de los G. 250,4 millones de tasas judiciales que ueno cobró y no transfirió.",
+   "refs": [
+    "bot:event:0244"
+   ]
+  },
+  {
+   "en": "A deputy asks the Housing Ministry whether Che Róga Porã housing funds were channelled through ueno.",
+   "es": "Un diputado pregunta al Ministerio de Vivienda si fondos de Che Róga Porã se canalizaron a través de ueno.",
+   "refs": [
+    "bot:event:0245"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Senate vote on Message 453 (ueno resolution bill) and the G. 3.1 trillion Treasury-bills bill was pending at ~06:40 PT on 9 Dec; Última Hora's 9 Dec summary still describes a G. 300,000 million Treasury-bond authority for the guarantee fund, whereas bot:event:0183 (ABC) reported the committees rejected the bonds — check the approved text next run.",
+  "5Días (9 Dec, paywalled) says the second ueno tender opens 9 Dec, could move about USD 400 million and lift per-person coverage from G. 370 million to G. 5,000 million (attributed to the Central Bank); the Central Bank earlier gave 10 Dec. Not delivered pending confirmation.",
+  "Decree regulating Law 7751 (ex-worker advance) still not confirmed as signed at ~06:40 PT 9 Dec."
+ ]
+}
