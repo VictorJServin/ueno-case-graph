@@ -1,0 +1,79 @@
+{
+ "generated_at": "2026-12-10T06:45:15.417693-08:00",
+ "dossier_version": "v6.3",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-10_0636.json",
+ "previous_run": "2026-12-09_1835",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-10-liana-caballero-pide-arresto-domiciliario",
+   "src:1000noticias-2026-12-10-juez-ordena-itti-continuidad-finera"
+  ],
+  "events": [
+   "bot:event:0257",
+   "bot:event:0258"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-78": [
+   "bot:event:0257"
+  ],
+  "C-LEG-79": [
+   "bot:event:0258"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-72",
+   "reason": "analyst projection (one economist's loss scenarios reported by ABC), not an event or official figure"
+  },
+  {
+   "claim": "C-PUB-60",
+   "reason": "rests only on a radio station's social-media post; no article located"
+  },
+  {
+   "claim": "C-MUN-49",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-PUB-56",
+   "reason": "only extra confirming sources and a politician's criticism (opinion); confirmation already delivered as bot:event:0256"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "no development (second-tender opening still unreported)"
+  },
+  {
+   "claim": "C-OTH-99",
+   "reason": "only extra sources"
+  },
+  {
+   "claim": "C-OTH-100",
+   "reason": "no new figure; first-batch rows already delivered (bot:event:0254/0255)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Former Central Bank director Liana Caballero's review hearing held; defence seeks house arrest; ruling pending.",
+   "es": "Se realizó la audiencia de revisión de la exdirectora del Banco Central Liana Caballero; la defensa pide arresto domiciliario; resolución pendiente.",
+   "refs": [
+    "bot:event:0257"
+   ]
+  },
+  {
+   "en": "Judge orders ITTI to keep a client's FINERA software running; source-code deposit refused.",
+   "es": "Un juez ordena a ITTI mantener en funcionamiento el software FINERA de un cliente; rechaza el depósito del código fuente.",
+   "refs": [
+    "bot:event:0258"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Branch history: PR #33 was squash-merged, so origin/bot/inbox (4781be62) was not an ancestor of main. To avoid a force-push, this run merged origin/main into the old bot/inbox head (merge commit 43f931d; resulting tree identical to main) and added the v6.2 and v6.3 run commits on top. The PR diff against main contains only the new rows and inbox files.",
+  "Run 2026-12-09_1835 (v6.2) rows (bot:event:0252–0256) were built and validated in that run but not pushed; they are delivered in this PR as a separate commit.",
+  "Analyst estimate not delivered: ABC (10 Dec) reports economist Wildo González's scenarios — ueno deficit G. 12 trillion (~US$1.9 bn); central case final losses G. 10.2 trillion; guarantee fund ~US$1,020M left after the payout. Reviewer may want it as an analyst fact.",
+  "Second ueno tender: still no Central Bank or press confirmation of the envelope opening scheduled for 10 Dec as of ~06:50 PT."
+ ]
+}
