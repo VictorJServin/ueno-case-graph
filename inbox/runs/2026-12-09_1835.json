@@ -1,0 +1,111 @@
+{
+ "generated_at": "2026-12-09T18:49:16.436739-08:00",
+ "dossier_version": "v6.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-09_1835.json",
+ "previous_run": "2026-12-09_1227",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-09-posponen-pericia-informatica-pena",
+   "src:ultimahora-2026-12-09-liana-caballero-arresto-en-casa-revision",
+   "src:lanacion-2026-12-09-mtess-preve-pagos-extrabajadores-grupo-vazquez",
+   "src:ultimahora-2026-12-09-tanda-ex-trabajadores-cobrar-proxima-semana",
+   "src:abc-2026-12-09-senado-luz-verde-zarate-itaipu"
+  ],
+  "events": [
+   "bot:event:0252",
+   "bot:event:0253",
+   "bot:event:0254",
+   "bot:event:0255",
+   "bot:event:0256"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-77": [
+   "bot:event:0252"
+  ],
+  "C-LEG-78": [
+   "bot:event:0253"
+  ],
+  "C-OTH-100": [
+   "bot:event:0254",
+   "bot:event:0255"
+  ],
+  "C-PUB-56": [
+   "bot:event:0256"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-MUN-48",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-LEG-50",
+   "reason": "covered by the phone-extraction postponement row of this run (C-LEG-77)"
+  },
+  {
+   "claim": "C-COL-71",
+   "reason": "La Nación quotes the rapporteur on removing a '300 millones' compensation article, but does not say whether it is the bond article — ambiguous; see needs_human"
+  },
+  {
+   "claim": "C-COL-53",
+   "reason": "bond-article question still open; no confirmed new fact"
+  },
+  {
+   "claim": "C-OTH-42",
+   "reason": "Última Hora single-outlet documentary investigation into a former minister (Low by delivery policy)"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "no news on the second-tender opening; no development"
+  },
+  {
+   "claim": "C-COL-69",
+   "reason": "extra source only (already delivered)"
+  },
+  {
+   "claim": "C-OTH-99",
+   "reason": "extra sources only (already delivered)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Former workers of Grupo Vázquez firms: first advance payments expected late next week, first batch about 1,220–1,250 people.",
+   "es": "Extrabajadores del Grupo Vázquez: los primeros anticipos se esperan a fines de la próxima semana, primera tanda de unas 1.220–1.250 personas.",
+   "refs": [
+    "bot:event:0254",
+    "bot:event:0255"
+   ]
+  },
+  {
+   "en": "Senate confirms Hugo Zárate as Itaipú director-general (28–4–2).",
+   "es": "El Senado confirma a Hugo Zárate como director general de Itaipú (28–4–2).",
+   "refs": [
+    "bot:event:0256"
+   ]
+  },
+  {
+   "en": "Forensic extraction of Peña's phones postponed to 14 December.",
+   "es": "La extracción forense de los teléfonos de Peña se posterga al 14 de diciembre.",
+   "refs": [
+    "bot:event:0252"
+   ]
+  },
+  {
+   "en": "Former Central Bank director Liana Caballero seeks house arrest; hearing on 10 December.",
+   "es": "La exdirectora del Banco Central Liana Caballero pide arresto domiciliario; audiencia el 10 de diciembre.",
+   "refs": [
+    "bot:event:0253"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Message 453: La Nación (9 Dec) quotes rapporteur Chase saying the Finance committee recommended removing 'the compensation article of 300 millones' and adding quarterly reports to Congress; it does not say whether this is article 20 (G. 300,000 million guarantee-fund bonds). The Senate-approved text has still not been located.",
+  "Law 7751 advance: first-batch size differs (about 1,220 per La Nación vs about 1,250 per Última Hora) and totals differ by measure (3,682 affected per Última Hora vs 3,521 eligible in the system per La Nación). Both first-batch figures delivered as separate rows.",
+  "Second ueno tender: still no Central Bank or press confirmation of the envelope opening (9 vs 10 Dec) as of ~18:40 PT 9 Dec.",
+  "Ministerio Público website (ministeriopublico.gov.py) and mediosdelestado.gov.py failed TLS handshakes during this run's link check (curl rc 35; whole sites, not 404s) — 17 dossier sources flagged 'error', re-check next run."
+ ]
+}
