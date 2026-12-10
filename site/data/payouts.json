@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-10",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -613,6 +613,18 @@
    "refs": [
     "bot:event:0239",
     "bot:event:0199"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "s": "done",
+   "t": {
+    "en": "La Nación, citing the BCP's Superintendency of Banks: the deadline for banks and finance companies to submit offers in the second tender for the transfer of ueno's assets and liabilities was extended to Friday 11 Dec 2026, because of the 9 Dec storm and the resulting outages of electricity, internet and IT systems. This updates the opening of offers on Thursday 10 Dec reported earlier. Repayment of the remaining deposits depends on these transfers",
+    "es": "La Nación, citando a la Superintendencia de Bancos del BCP: el plazo para que bancos y financieras presenten ofertas en el segundo concurso para la transferencia de activos y pasivos de ueno se prorrogó hasta el viernes 11 dic de 2026, a causa del temporal del 9 dic y de las interrupciones de energía eléctrica, internet y sistemas informáticos. Esto actualiza la apertura de ofertas del jueves 10 dic informada antes. De estas transferencias depende la devolución de los depósitos restantes"
+   },
+   "refs": [
+    "bot:event:0260",
+    "bot:event:0239"
    ]
   },
   {
