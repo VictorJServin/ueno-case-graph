@@ -1,5 +1,88 @@
 [
  {
+  "executed_at": "2026-12-10T07:08:53-08:00",
+  "run": "2026-12-10_0636",
+  "data_to": "2026-12-10",
+  "input": {
+   "en": "Monitoring dossier v6.3, generated 10 Dec 2026 06:45 PT",
+   "es": "Dossier de monitoreo v6.3, generado el 10 Dec 2026 06:45 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Former Central Bank director Liana Caballero's review hearing held; defence seeks house arrest; ruling pending.",
+    "es": "Se realizó la audiencia de revisión de la exdirectora del Banco Central Liana Caballero; la defensa pide arresto domiciliario; resolución pendiente.",
+    "refs": [
+     "bot:event:0257"
+    ]
+   },
+   {
+    "en": "Judge orders ITTI to keep a client's FINERA software running; source-code deposit refused.",
+    "es": "Un juez ordena a ITTI mantener en funcionamiento el software FINERA de un cliente; rechaza el depósito del código fuente.",
+    "refs": [
+     "bot:event:0258"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-10T07:08:53-08:00",
+  "run": "2026-12-09_1835",
+  "data_to": "2026-12-09",
+  "input": {
+   "en": "Monitoring dossier v6.2, generated 9 Dec 2026 18:49 PT",
+   "es": "Dossier de monitoreo v6.2, generado el 9 Dec 2026 18:49 PT"
+  },
+  "counts": {
+   "events": 5,
+   "figures": 0,
+   "sources": 5
+  },
+  "items": [
+   {
+    "en": "Former workers of Grupo Vázquez firms: first advance payments expected late next week, first batch about 1,220–1,250 people.",
+    "es": "Extrabajadores del Grupo Vázquez: los primeros anticipos se esperan a fines de la próxima semana, primera tanda de unas 1.220–1.250 personas.",
+    "refs": [
+     "bot:event:0254",
+     "bot:event:0255"
+    ]
+   },
+   {
+    "en": "Senate confirms Hugo Zárate as Itaipú director-general (28–4–2).",
+    "es": "El Senado confirma a Hugo Zárate como director general de Itaipú (28–4–2).",
+    "refs": [
+     "bot:event:0256"
+    ]
+   },
+   {
+    "en": "Forensic extraction of Peña's phones postponed to 14 December.",
+    "es": "La extracción forense de los teléfonos de Peña se posterga al 14 de diciembre.",
+    "refs": [
+     "bot:event:0252"
+    ]
+   },
+   {
+    "en": "Former Central Bank director Liana Caballero seeks house arrest; hearing on 10 December.",
+    "es": "La exdirectora del Banco Central Liana Caballero pide arresto domiciliario; audiencia el 10 de diciembre.",
+    "refs": [
+     "bot:event:0253"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-09T13:08:07-08:00",
   "run": "2026-12-09_1227",
   "data_to": "2026-12-09",
