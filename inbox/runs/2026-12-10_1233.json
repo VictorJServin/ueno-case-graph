@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-10T12:43:16.213219-08:00",
+ "dossier_version": "v6.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-10_1233.json",
+ "previous_run": "2026-12-10_0636",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-10-juez-rechaza-arresto-domiciliario-exdirectora-bcp",
+   "src:lanacion-2026-12-10-bcp-extiende-plazo-ofertas-ueno",
+   "src:hoy-2026-12-10-senado-llama-titular-bcp",
+   "src:ultimahora-2026-12-10-mtess-fechas-firma-declaracion-jurada"
+  ],
+  "events": [
+   "bot:event:0259",
+   "bot:event:0260",
+   "bot:event:0261",
+   "bot:event:0262"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-78": [
+   "bot:event:0259"
+  ],
+  "C-CB-33": [
+   "bot:event:0260"
+  ],
+  "C-CB-32": [
+   "bot:event:0261"
+  ],
+  "C-OTH-101": [
+   "bot:event:0262"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-MUN-50",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-COL-68",
+   "reason": "only extra sources; the tender-date update is delivered with C-CB-33"
+  },
+  {
+   "claim": "C-OTH-100",
+   "reason": "only an extra source; schedule delivered with C-OTH-101"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge keeps former Central Bank director Liana Caballero in pre-trial detention, rejecting house arrest.",
+   "es": "El juez mantiene en prisión preventiva a la exdirectora del Banco Central Liana Caballero y rechaza el arresto domiciliario.",
+   "refs": [
+    "bot:event:0259"
+   ]
+  },
+  {
+   "en": "Central Bank extends the second ueno asset-transfer tender's offer deadline to 11 December because of the storm.",
+   "es": "El Banco Central extiende hasta el 11 de diciembre el plazo de ofertas del segundo concurso de traspaso de ueno por el temporal.",
+   "refs": [
+    "bot:event:0260"
+   ]
+  },
+  {
+   "en": "HOY says the Senate approved summoning the Central Bank president; date and format undecided.",
+   "es": "HOY dice que el Senado aprobó convocar al presidente del Banco Central; fecha y formato sin definir.",
+   "refs": [
+    "bot:event:0261"
+   ]
+  },
+  {
+   "en": "Former Grupo Vázquez workers sign sworn declarations for the advance from 11 to 16 December.",
+   "es": "Los extrabajadores del Grupo Vázquez firman las declaraciones juradas para el anticipo del 11 al 16 de diciembre.",
+   "refs": [
+    "bot:event:0262"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Second ueno asset-and-liability transfer tender: offer deadline moved to Friday 11 December (storm); adjudication and contract dates not yet announced.",
+   "es": "Segundo concurso de traspaso de activos y pasivos de ueno: el plazo de ofertas pasa al viernes 11 de diciembre (temporal); aún no se anunciaron fechas de adjudicación y firma.",
+   "refs": [
+    "bot:event:0260"
+   ]
+  }
+ ],
+ "needs_human": [
+  "E_SENB: the Senate–BCP wording conflict (request for reports per Última Hora vs convocation/summons per ABC and HOY) is still unresolved; delivered as a separate row per the conflicting-reports rule.",
+  "C-LEG-78: the ruling text (A.I. N.º 446) was not located; the row rests on 1000 Noticias, with four other outlets agreeing. Health and family details from the defence's filing were deliberately left out."
+ ]
+}
