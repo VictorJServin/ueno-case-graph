@@ -1,5 +1,89 @@
 [
  {
+  "executed_at": "2026-12-09T13:08:07-08:00",
+  "run": "2026-12-09_1227",
+  "data_to": "2026-12-09",
+  "input": {
+   "en": "Monitoring dossier v6.1, generated 9 Dec 2026 12:37 PT",
+   "es": "Dossier de monitoreo v6.1, generado el 9 Dec 2026 12:37 PT"
+  },
+  "counts": {
+   "events": 6,
+   "figures": 0,
+   "sources": 6
+  },
+  "items": [
+   {
+    "en": "Senate passes the ueno resolution bill with amendments, stripping the liquidator's immunity; Deputies must now vote.",
+    "es": "El Senado aprueba con cambios el proyecto de resolución de ueno y quita la inmunidad al liquidador; ahora vota Diputados.",
+    "refs": [
+     "bot:event:0246"
+    ]
+   },
+   {
+    "en": "Decree 7319 signed: former workers of Grupo Vázquez firms can apply for an advance of up to five minimum wages.",
+    "es": "Firmado el Decreto 7319: extrabajadores de empresas del Grupo Vázquez pueden pedir un anticipo de hasta cinco salarios mínimos.",
+    "refs": [
+     "bot:event:0249",
+     "bot:event:0250",
+     "bot:event:0251"
+    ]
+   },
+   {
+    "en": "Senate approves up to G. 3.1 trillion in Treasury bills to close 2026.",
+    "es": "El Senado aprueba Letras del Tesoro por hasta G. 3,1 billones para cerrar 2026.",
+    "refs": [
+     "bot:event:0247"
+    ]
+   },
+   {
+    "en": "Senate asks the Central Bank to explain ueno's estimated USD 1.9 billion deficit.",
+    "es": "El Senado pide al Banco Central que explique el déficit estimado de USD 1.900 millones de ueno.",
+    "refs": [
+     "bot:event:0248"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-09T13:08:07-08:00",
+  "run": "2026-12-09_0630",
+  "data_to": "2026-12-09",
+  "input": {
+   "en": "Monitoring dossier v6.0, generated 9 Dec 2026 06:43 PT",
+   "es": "Dossier de monitoreo v6.0, generado el 9 Dec 2026 06:43 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Supreme Court recovers all G. 250.4 million of court fees that ueno collected but never transferred.",
+    "es": "La Corte Suprema recupera la totalidad de los G. 250,4 millones de tasas judiciales que ueno cobró y no transfirió.",
+    "refs": [
+     "bot:event:0244"
+    ]
+   },
+   {
+    "en": "A deputy asks the Housing Ministry whether Che Róga Porã housing funds were channelled through ueno.",
+    "es": "Un diputado pregunta al Ministerio de Vivienda si fondos de Che Róga Porã se canalizaron a través de ueno.",
+    "refs": [
+     "bot:event:0245"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-08T13:08:22-08:00",
   "run": "2026-12-08_1233",
   "data_to": "2026-12-08",
