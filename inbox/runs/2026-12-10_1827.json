@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-10T18:35:43.812053-08:00",
+ "dossier_version": "v6.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-10_1827.json",
+ "previous_run": "2026-12-10_1233",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-10-bcp-extiende-plazo-segunda-licitacion-ueno",
+   "src:5dias-2026-12-10-bancos-reconfiguran-cuota-mercado-ueno"
+  ],
+  "events": [
+   "bot:event:0263",
+   "bot:event:0264"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-68": [
+   "bot:event:0263"
+  ],
+  "C-COL-73": [
+   "bot:event:0264"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-78",
+   "reason": "new details (defence weighing appeal/new review, new indagatoria, dispute over video participation) rest only on Ñandutí social posts; other new sources only repeat the ruling already delivered in bot:event:0259"
+  },
+  {
+   "claim": "C-CB-33",
+   "reason": "only extra sources (ABC, 5Días) for the deadline extension already delivered in bot:event:0260"
+  },
+  {
+   "claim": "C-OTH-101",
+   "reason": "interior signing dates rest on an MTESS social post; El Nacional's BNF-account and no-waiver details are procedural and largely covered by bot:event:0249–0251/0262"
+  },
+  {
+   "claim": "C-MUN-51",
+   "reason": "no development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "ABC: first-round transfers of ueno loans and deposits to clients are still pending because of the storm outages.",
+   "es": "ABC: los traspasos de créditos y depósitos de ueno de la primera ronda a los clientes siguen pendientes por los cortes del temporal.",
+   "refs": [
+    "bot:event:0263"
+   ]
+  },
+  {
+   "en": "5Días: bank lending fell 1.71% year on year to October as ueno, 5.87% of the market a year earlier, left the register.",
+   "es": "5Días: la cartera bancaria cayó 1,71% interanual a octubre con la salida de ueno, que tenía el 5,87% del mercado un año antes.",
+   "refs": [
+    "bot:event:0264"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "First ueno transfer tender: onward transfer of loans and deposits to clients of the ten awardee entities not yet completed (storm outages, per ABC); up to G. 250 million per depositor on top of the G. 122 million guarantee-fund advance.",
+   "es": "Primera licitación de ueno: el traspaso de créditos y depósitos a los clientes en las diez entidades adjudicadas aún no se concretó (cortes por el temporal, según ABC); hasta G. 250 millones por depositante además del anticipo de G. 122 millones del fondo de garantía.",
+   "refs": [
+    "bot:event:0263"
+   ]
+  }
+ ],
+ "needs_human": [
+  "E_TRF: ABC dates the original second-tender opening to 9 December, Última Hora to 10 December (bot:event:0260); the conflict is noted in prov.note, not resolved.",
+  "C-LEG-78: Liana Caballero's defence said on Ñandutí (X posts only, no article located) that it is weighing an appeal or a new review and preparing a new indagatoria, and disputed that she joined the 10 December hearing by video link; not delivered (social-only). Health and family details deliberately left out."
+ ]
+}
