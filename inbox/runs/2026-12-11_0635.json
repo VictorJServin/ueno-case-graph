@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-12-11T06:45:38.113162-08:00",
+ "dossier_version": "v6.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-11_0635.json",
+ "previous_run": "2026-12-10_1827",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-11-piden-investigar-depositos-plata-publica-ueno",
+   "src:elnacional-2026-12-11-defensa-exdirector-juridico-bcp-pruebas",
+   "src:hoy-2026-12-11-ahorristas-ueno-esperan-dinero-bcp-ofertas"
+  ],
+  "events": [
+   "bot:event:0265",
+   "bot:event:0266",
+   "bot:event:0267"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-61": [
+   "bot:event:0265"
+  ],
+  "C-LEG-80": [
+   "bot:event:0266"
+  ],
+  "C-COL-74": [
+   "bot:event:0267"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-CB-33",
+   "reason": "only extra sources (HOY, ADN) and a press timing projection; the projection is carried in the detail of the protest row"
+  },
+  {
+   "claim": "C-MUN-52",
+   "reason": "no development (Junta session with the mayor was about the storm, not ueno)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "ABC: the Comptroller's office referred to prosecutors a complaint that public money deposited in ueno before its resolution was withdrawn by owner-linked persons; the Central Bank gave only partial data, citing banking secrecy.",
+   "es": "ABC: la Contraloría remitió a la Fiscalía una denuncia de que fondos públicos depositados en ueno antes de su resolución fueron retirados por personas vinculadas a los dueños; el Banco Central entregó datos parciales invocando el secreto bancario.",
+   "refs": [
+    "bot:event:0265"
+   ]
+  },
+  {
+   "en": "The defence of former central bank legal director Aldo Rodríguez asked the judge to make prosecutors disclose the evidence behind his charges.",
+   "es": "La defensa del exdirector jurídico del Banco Central Aldo Rodríguez pidió al juez que la Fiscalía exhiba las pruebas de su imputación.",
+   "refs": [
+    "bot:event:0266"
+   ]
+  },
+  {
+   "en": "ueno savers protested in the rain in front of the Central Bank as the second transfer tender closed; news for this round is expected late next week (HOY).",
+   "es": "Ahorristas de ueno protestaron bajo la lluvia frente al Banco Central mientras cerraba la segunda licitación; las novedades de esta tanda se esperan a fines de la próxima semana (HOY).",
+   "refs": [
+    "bot:event:0267"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Second ueno transfer tender: offers closed 11 December; analysis, adjudication, contract signing and three days of client notification follow, so news for depositors is expected towards the end of the following week (HOY). First-round beneficiaries still awaiting payment.",
+   "es": "Segunda licitación de ueno: las ofertas cerraron el 11 de diciembre; siguen el análisis, la adjudicación, la firma de contratos y tres días de notificación, por lo que las novedades para los depositantes se esperan hacia fines de la semana siguiente (HOY). Los beneficiarios de la primera ronda siguen esperando los pagos.",
+   "refs": [
+    "bot:event:0267"
+   ]
+  }
+ ],
+ "needs_human": [
+  "E_CGR: the complaint forwarded by the Comptroller is an unverified allegation against unnamed persons linked to the owners; CGR director Gladys Fernández's on-air statements (three final reports next week, ~40 reports overall) are only on ABC Cardinal social posts and are not delivered.",
+  "Conflict carried: original second-tender deadline 9 December (ABC, HOY, ADN) vs 10 December (Última Hora, bot:event:0260)."
+ ]
+}
