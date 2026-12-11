@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 261 | 0 |
+| bot.events.jsonl | 263 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 267 | 0 |
+| bot.sources.jsonl | 269 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -310,6 +310,7 @@ None.
 - src:5dias-2026-11-25-afpisa-plan: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-liquidacion-fondos: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:5dias-2026-12-01-grupo-vazquez-retuvo-aportes-ips: source date 2026-12-01 is after the 2026-11-20 cutoff
+- src:5dias-2026-12-10-bancos-reconfiguran-cuota-mercado-ueno: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:abc-2026-11-21-cramer: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:abc-2026-11-21-ejercito-itti: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:abc-2026-11-21-gsr-family: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -415,6 +416,7 @@ None.
 - src:abc-2026-12-08-reaccion-alliana-escrache-caacupe: source date 2026-12-08 is after the 2026-11-20 cutoff
 - src:abc-2026-12-09-habilitan-adhesion-anticipos-grupo-vazquez: source date 2026-12-09 is after the 2026-11-20 cutoff
 - src:abc-2026-12-09-senado-luz-verde-zarate-itaipu: source date 2026-12-09 is after the 2026-11-20 cutoff
+- src:abc-2026-12-10-bcp-extiende-plazo-segunda-licitacion-ueno: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:abc-2026-12-10-liana-caballero-pide-arresto-domiciliario: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -919,6 +921,8 @@ None.
 - bot:event:0260: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0261: date 2026-12-09 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0262: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0263: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0264: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
