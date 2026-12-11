@@ -1,0 +1,98 @@
+{
+ "generated_at": "2026-12-11T12:44:57.358985-08:00",
+ "dossier_version": "v6.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-11_1236.json",
+ "previous_run": "2026-12-11_0635",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-11-tribunal-rechaza-tobillera-exdirector-juridico-bcp",
+   "src:observador-2026-12-11-nuevas-calificaciones-exdirectivos-ueno-grupo-vazquez",
+   "src:abc-2026-12-11-bcp-niega-documentacion-contraloria",
+   "src:ultimahora-2026-12-11-itaipu-deriva-consulta-fondos-ueno",
+   "src:ultimahora-2026-12-11-postergan-firma-declaracion-jurada"
+  ],
+  "events": [
+   "bot:event:0268",
+   "bot:event:0269",
+   "bot:event:0270",
+   "bot:event:0271",
+   "bot:event:0272"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-81": [
+   "bot:event:0268"
+  ],
+  "C-LEG-82": [
+   "bot:event:0269"
+  ],
+  "C-PUB-61": [
+   "bot:event:0270"
+  ],
+  "C-PUB-62": [
+   "bot:event:0271"
+  ],
+  "C-OTH-101": [
+   "bot:event:0272"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-102",
+   "reason": "minister's personal recollections/opinion about the ex-minister and the Grupo Vázquez CEO; includes an unverified anecdote about a named person"
+  },
+  {
+   "claim": "C-MUN-53",
+   "reason": "no development (no ueno-related municipal act; Junta session was about the storm)"
+  },
+  {
+   "claim": "C-COL-74",
+   "reason": "only extra sources on continuing savers' complaints; no new development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "An appeals court confirmed the pre-trial detention of former central bank legal director Aldo Rodríguez, rejecting an ankle monitor and guarantees.",
+   "es": "Un tribunal de apelación confirmó la prisión preventiva del exdirector jurídico del Banco Central Aldo Rodríguez y rechazó la tobillera y las garantías.",
+   "refs": [
+    "bot:event:0268"
+   ]
+  },
+  {
+   "en": "El Observador: the appeals court added money-laundering and criminal-association charges for two Grupo Vázquez-linked executives.",
+   "es": "El Observador: el tribunal de apelación agregó lavado de activos y asociación criminal a dos directivos vinculados al Grupo Vázquez.",
+   "refs": [
+    "bot:event:0269"
+   ]
+  },
+  {
+   "en": "The Comptroller's office says the Central Bank withheld banking records and liquidity reports on ueno, citing banking secrecy.",
+   "es": "La Contraloría afirma que el Banco Central no entregó registros bancarios ni partes de liquidez sobre ueno, invocando el secreto bancario.",
+   "refs": [
+    "bot:event:0270"
+   ]
+  },
+  {
+   "en": "Itaipú referred a public-information request on its ueno deposits to internal bodies without releasing documents (Última Hora).",
+   "es": "Itaipú derivó a instancias internas un pedido de información sobre sus fondos en ueno sin entregar documentos (Última Hora).",
+   "refs": [
+    "bot:event:0271"
+   ]
+  },
+  {
+   "en": "Sworn-declaration signing for the Grupo Vázquez workers' advance moved to 12–16 December.",
+   "es": "La firma de declaraciones juradas para el anticipo de extrabajadores del Grupo Vázquez pasó al 12–16 de diciembre.",
+   "refs": [
+    "bot:event:0272"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "E_OBS rests on a single outlet (El Observador) reporting appeals-court resolutions not seen; ruling date and custodial status not stated — reviewer may prefer to wait for a second source.",
+  "Conflict carried: Ley 7751 first batch 1,250 (Última Hora, E_MTESS) vs 1,220 (bot:event:0254/0255).",
+  "Second transfer tender: offers closed 11 December; no adjudication reported at this run's cutoff."
+ ]
+}
