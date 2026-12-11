@@ -1,5 +1,46 @@
 [
  {
+  "executed_at": "2026-12-11T07:08:44-08:00",
+  "run": "2026-12-11_0635",
+  "data_to": "2026-12-11",
+  "input": {
+   "en": "Monitoring dossier v6.6, generated 11 Dec 2026 06:45 PT",
+   "es": "Dossier de monitoreo v6.6, generado el 11 Dec 2026 06:45 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "ABC: the Comptroller's office referred to prosecutors a complaint that public money deposited in ueno before its resolution was withdrawn by owner-linked persons; the Central Bank gave only partial data, citing banking secrecy.",
+    "es": "ABC: la Contraloría remitió a la Fiscalía una denuncia de que fondos públicos depositados en ueno antes de su resolución fueron retirados por personas vinculadas a los dueños; el Banco Central entregó datos parciales invocando el secreto bancario.",
+    "refs": [
+     "bot:event:0265"
+    ]
+   },
+   {
+    "en": "The defence of former central bank legal director Aldo Rodríguez asked the judge to make prosecutors disclose the evidence behind his charges.",
+    "es": "La defensa del exdirector jurídico del Banco Central Aldo Rodríguez pidió al juez que la Fiscalía exhiba las pruebas de su imputación.",
+    "refs": [
+     "bot:event:0266"
+    ]
+   },
+   {
+    "en": "ueno savers protested in the rain in front of the Central Bank as the second transfer tender closed; news for this round is expected late next week (HOY).",
+    "es": "Ahorristas de ueno protestaron bajo la lluvia frente al Banco Central mientras cerraba la segunda licitación; las novedades de esta tanda se esperan a fines de la próxima semana (HOY).",
+    "refs": [
+     "bot:event:0267"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-10T19:08:38-08:00",
   "run": "2026-12-10_1827",
   "data_to": "2026-12-10",
