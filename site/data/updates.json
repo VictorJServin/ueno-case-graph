@@ -1,5 +1,60 @@
 [
  {
+  "executed_at": "2026-12-11T13:14:20-08:00",
+  "run": "2026-12-11_1236",
+  "data_to": "2026-12-11",
+  "input": {
+   "en": "Monitoring dossier v6.7, generated 11 Dec 2026 12:44 PT",
+   "es": "Dossier de monitoreo v6.7, generado el 11 Dec 2026 12:44 PT"
+  },
+  "counts": {
+   "events": 5,
+   "figures": 0,
+   "sources": 5
+  },
+  "items": [
+   {
+    "en": "An appeals court confirmed the pre-trial detention of former central bank legal director Aldo Rodríguez, rejecting an ankle monitor and guarantees.",
+    "es": "Un tribunal de apelación confirmó la prisión preventiva del exdirector jurídico del Banco Central Aldo Rodríguez y rechazó la tobillera y las garantías.",
+    "refs": [
+     "bot:event:0268"
+    ]
+   },
+   {
+    "en": "El Observador: the appeals court added money-laundering and criminal-association charges for two Grupo Vázquez-linked executives.",
+    "es": "El Observador: el tribunal de apelación agregó lavado de activos y asociación criminal a dos directivos vinculados al Grupo Vázquez.",
+    "refs": [
+     "bot:event:0269"
+    ]
+   },
+   {
+    "en": "The Comptroller's office says the Central Bank withheld banking records and liquidity reports on ueno, citing banking secrecy.",
+    "es": "La Contraloría afirma que el Banco Central no entregó registros bancarios ni partes de liquidez sobre ueno, invocando el secreto bancario.",
+    "refs": [
+     "bot:event:0270"
+    ]
+   },
+   {
+    "en": "Itaipú referred a public-information request on its ueno deposits to internal bodies without releasing documents (Última Hora).",
+    "es": "Itaipú derivó a instancias internas un pedido de información sobre sus fondos en ueno sin entregar documentos (Última Hora).",
+    "refs": [
+     "bot:event:0271"
+    ]
+   },
+   {
+    "en": "Sworn-declaration signing for the Grupo Vázquez workers' advance moved to 12–16 December.",
+    "es": "La firma de declaraciones juradas para el anticipo de extrabajadores del Grupo Vázquez pasó al 12–16 de diciembre.",
+    "refs": [
+     "bot:event:0272"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-11T07:08:44-08:00",
   "run": "2026-12-11_0635",
   "data_to": "2026-12-11",
