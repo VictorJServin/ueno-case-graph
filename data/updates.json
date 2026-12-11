@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-10T19:08:38-08:00",
+  "run": "2026-12-10_1827",
+  "data_to": "2026-12-10",
+  "input": {
+   "en": "Monitoring dossier v6.5, generated 10 Dec 2026 18:35 PT",
+   "es": "Dossier de monitoreo v6.5, generado el 10 Dec 2026 18:35 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "ABC: first-round transfers of ueno loans and deposits to clients are still pending because of the storm outages.",
+    "es": "ABC: los traspasos de créditos y depósitos de ueno de la primera ronda a los clientes siguen pendientes por los cortes del temporal.",
+    "refs": [
+     "bot:event:0263"
+    ]
+   },
+   {
+    "en": "5Días: bank lending fell 1.71% year on year to October as ueno, 5.87% of the market a year earlier, left the register.",
+    "es": "5Días: la cartera bancaria cayó 1,71% interanual a octubre con la salida de ueno, que tenía el 5,87% del mercado un año antes.",
+    "refs": [
+     "bot:event:0264"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-10T13:13:41-08:00",
   "run": "2026-12-10_1233",
   "data_to": "2026-12-10",
