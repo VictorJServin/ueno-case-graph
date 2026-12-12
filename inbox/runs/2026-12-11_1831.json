@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-12-11T18:40:57.050696-08:00",
+ "dossier_version": "v6.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-11_1831.json",
+ "previous_run": "2026-12-11_1236",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-11-transferencias-ueno-proxima-semana",
+   "src:mtess-2026-12-11-portal-transparencia-anticipo"
+  ],
+  "events": [
+   "bot:event:0273",
+   "bot:event:0274"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-34": [
+   "bot:event:0273"
+  ],
+  "C-OTH-103": [
+   "bot:event:0274"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-104",
+   "reason": "rests only on the ministry's social-media posts (first payment resolutions signed); no article or published resolution located"
+  },
+  {
+   "claim": "C-OTH-105",
+   "reason": "single outlet relaying private workers' complaints (unpaid wages at security firms); figures unverified, no response from firms"
+  },
+  {
+   "claim": "C-MUN-54",
+   "reason": "no development (no ueno-related municipal act; flood-response items only)"
+  },
+  {
+   "claim": "C-LEG-77",
+   "reason": "extra detail on the already-delivered 14 Dec phone extraction; no new procedural development"
+  },
+  {
+   "claim": "C-COL-74",
+   "reason": "only extra sources on continuing savers' protests; no new development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Central Bank received seven offers in the second ueno transfer tender; adjudication expected early next week, third tender on 16 December.",
+   "es": "El Banco Central recibió siete ofertas en el segundo concurso de traspaso de ueno; la adjudicación se espera a inicios de la próxima semana y el tercer concurso será el 16 de diciembre.",
+   "refs": [
+    "bot:event:0273"
+   ]
+  },
+  {
+   "en": "First-round transfers of ueno assets and deposits to awardee institutions slipped to early next week because of storm outages.",
+   "es": "Los traspasos de la primera ronda de activos y depósitos de ueno a las entidades adjudicadas se postergaron a inicios de la próxima semana por los cortes del temporal.",
+   "refs": [
+    "bot:event:0273"
+   ]
+  },
+  {
+   "en": "About 89% of eligible Grupo Vázquez ex-workers (3,121 of 3,521) have joined the severance advance, per a new Labour Ministry portal.",
+   "es": "Cerca del 89% de los extrabajadores habilitados del Grupo Vázquez (3.121 de 3.521) se adhirió al anticipo, según un nuevo portal del Ministerio de Trabajo.",
+   "refs": [
+    "bot:event:0274"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Not delivered: Labour Minister's signing of the first Law 7751 payment resolutions (C-OTH-104) is only on the ministry's X account so far.",
+  "Not delivered: La Nación reports ~1,600 guards at Grupo Vázquez-linked security firms complaining of unpaid wages (C-OTH-105) — single outlet, workers' claims; reviewer may wish to follow up.",
+  "Conflict carried: Ley 7751 first batch 1,250 (Última Hora) vs 1,220 (bot:event:0254/0255)."
+ ]
+}
