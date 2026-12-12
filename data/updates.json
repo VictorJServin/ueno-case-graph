@@ -1,5 +1,46 @@
 [
  {
+  "executed_at": "2026-12-11T19:08:29-08:00",
+  "run": "2026-12-11_1831",
+  "data_to": "2026-12-11",
+  "input": {
+   "en": "Monitoring dossier v6.8, generated 11 Dec 2026 18:40 PT",
+   "es": "Dossier de monitoreo v6.8, generado el 11 Dec 2026 18:40 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "The Central Bank received seven offers in the second ueno transfer tender; adjudication expected early next week, third tender on 16 December.",
+    "es": "El Banco Central recibió siete ofertas en el segundo concurso de traspaso de ueno; la adjudicación se espera a inicios de la próxima semana y el tercer concurso será el 16 de diciembre.",
+    "refs": [
+     "bot:event:0273"
+    ]
+   },
+   {
+    "en": "First-round transfers of ueno assets and deposits to awardee institutions slipped to early next week because of storm outages.",
+    "es": "Los traspasos de la primera ronda de activos y depósitos de ueno a las entidades adjudicadas se postergaron a inicios de la próxima semana por los cortes del temporal.",
+    "refs": [
+     "bot:event:0273"
+    ]
+   },
+   {
+    "en": "About 89% of eligible Grupo Vázquez ex-workers (3,121 of 3,521) have joined the severance advance, per a new Labour Ministry portal.",
+    "es": "Cerca del 89% de los extrabajadores habilitados del Grupo Vázquez (3.121 de 3.521) se adhirió al anticipo, según un nuevo portal del Ministerio de Trabajo.",
+    "refs": [
+     "bot:event:0274"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-11T13:14:20-08:00",
   "run": "2026-12-11_1236",
   "data_to": "2026-12-11",
