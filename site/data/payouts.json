@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -649,6 +649,17 @@
    "refs": [
     "bot:event:0267",
     "bot:event:0260"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "s": "done",
+   "t": {
+    "en": "El Nacional: three committees of the Chamber of Deputies will meet jointly on Monday 14 Dec to give their opinions on the Senate-approved bill that amends the deposit-guarantee and bank-resolution law (Law 2334/2003) with extraordinary measures for the ueno resolution; the Economy Minister and the Central Bank president were summoned to explain it. It is a bill, not yet law, and whether the plenary votes on it that day was not confirmed",
+    "es": "El Nacional: tres comisiones de la Cámara de Diputados se reunirán en forma conjunta el lunes 14 dic para dictaminar sobre el proyecto, ya aprobado por el Senado, que modifica la ley de garantía de depósitos y resolución bancaria (Ley 2334/2003) con medidas extraordinarias para la resolución de ueno; fueron convocados el ministro de Economía y el presidente del Banco Central para explicarlo. Es un proyecto, aún no es ley, y no se confirmó si el pleno lo votará ese día"
+   },
+   "refs": [
+    "bot:event:0275"
    ]
   },
   {

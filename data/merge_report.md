@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 273 | 0 |
+| bot.events.jsonl | 276 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 279 | 0 |
+| bot.sources.jsonl | 282 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -83,7 +83,7 @@ Every correction could be applied.
 - `org:wepa` -> `org:redisa` (applied): Press and Solventa give Wepa as the brand of Red Digital S.A. (REDISA); Rey says WEPA ran the former Visión Banco branches. Caveat: ABC (12 Oct) pairs the brands the other way round ("Redipro (Wepa)"); medium confidence.
 - `org:bankitti` -> `org:itti` (applied): "Bankitti" is ITTI's banking-software product/brand (press:fact:0218 files Bankitti metrics under org:itti); the record says L. F. Ríos is an "employee" at Bankitti. Medium confidence; if kept separate, add a brand_of link.
 
-- alias in force: `auth:diputados` -> `auth:camara-de-diputados` (6 references rewritten)
+- alias in force: `auth:diputados` -> `auth:camara-de-diputados` (8 references rewritten)
 - alias in force: `org:bankitti` -> `org:itti` (3 references rewritten)
 - alias in force: `org:credicentro` -> `org:ueno-holding` (3 references rewritten)
 - alias in force: `org:muv` -> `org:click-sa-muv` (2 references rewritten)
@@ -421,6 +421,7 @@ None.
 - src:abc-2026-12-10-liana-caballero-pide-arresto-domiciliario: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:abc-2026-12-11-bcp-niega-documentacion-contraloria: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:abc-2026-12-11-piden-investigar-depositos-plata-publica-ueno: source date 2026-12-11 is after the 2026-11-20 cutoff
+- src:abc-2026-12-12-consejo-pide-senado-aclarar-vacancia: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -449,6 +450,7 @@ None.
 - src:elnacional-2026-12-03-ueno-agujero-usd-1900-millones: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-07-peritaje-17-computadoras-ueno-casa-bolsa: source date 2026-12-07 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-11-defensa-exdirector-juridico-bcp-pruebas: source date 2026-12-11 is after the 2026-11-20 cutoff
+- src:elnacional-2026-12-12-diputados-convoca-ministros-bcp: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-21-csj: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -560,6 +562,7 @@ None.
 - src:lanacion-2026-12-09-ejecutivo-reglamenta-ley-anticipo-grupo-vazquez: source date 2026-12-09 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-09-mtess-preve-pagos-extrabajadores-grupo-vazquez: source date 2026-12-09 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-10-bcp-extiende-plazo-ofertas-ueno: source date 2026-12-10 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-10-diputados-sesion-extraordinaria: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-11-transferencias-ueno-proxima-semana: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lt-2026-11-24-interior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -943,6 +946,9 @@ None.
 - bot:event:0272: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0273: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0274: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0275: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0276: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0277: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
