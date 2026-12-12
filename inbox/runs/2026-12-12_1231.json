@@ -1,0 +1,80 @@
+{
+ "generated_at": "2026-12-12T12:41:26.477907-08:00",
+ "dossier_version": "v7.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-12_1231.json",
+ "previous_run": "2026-12-12_0632",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-12-capataz-francisco-pena-entrega-tractor",
+   "src:ultimahora-2026-12-12-inicia-firma-declaracion-jurada"
+  ],
+  "events": [
+   "bot:event:0278",
+   "bot:event:0279"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-67": [
+   "bot:event:0278"
+  ],
+  "C-OTH-106": [
+   "bot:event:0279"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-77",
+   "reason": "single outlet (ABC) relaying a private investors' group's complaints about a fund administrator; administrator's answer not published — flagged in needs_human"
+  },
+  {
+   "claim": "C-COL-78",
+   "reason": "savers' protest call and BCP meeting rest only on a radio station's social posts"
+  },
+  {
+   "claim": "C-OTH-107",
+   "reason": "interest-group request for deadline relief; no official act"
+  },
+  {
+   "claim": "C-MUN-56",
+   "reason": "no development (negative finding)"
+  },
+  {
+   "claim": "C-COL-75",
+   "reason": "extra source confirming the agenda already in bot:event:0275/0276; bond-amount description is outlet's summary, no new act"
+  },
+  {
+   "claim": "C-CB-34",
+   "reason": "extra sources only"
+  },
+  {
+   "claim": "C-COL-76",
+   "reason": "extra source only"
+  },
+  {
+   "claim": "C-OTH-97",
+   "reason": "cooperative-sector meeting; no ueno case development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Former foreman of Francisco Peña's searched estate surrendered over an alleged theft and handed over a tractor; he was released but remains under investigation.",
+   "es": "El excapataz de la estancia allanada de Francisco Peña se entregó por un supuesto hurto y devolvió un tractor; quedó en libertad, pero sigue investigado.",
+   "refs": [
+    "bot:event:0278"
+   ]
+  },
+  {
+   "en": "In-person signing of sworn declarations for the Grupo Vázquez workers' severance advance began on 12 December.",
+   "es": "El 12 de diciembre comenzó la firma presencial de declaraciones juradas para el anticipo de liquidaciones de extrabajadores del Grupo Vázquez.",
+   "refs": [
+    "bot:event:0279"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-COL-77 (not delivered): ABC (12 Dec) reports that 670 investors in Cadiem mutual funds exposed to ueno say the administrator missed response deadlines and that they took the case to the Superintendencia de Valores (file 2026-013647). Single outlet relaying a private group's account; the administrator's reply was not published. Decide whether to add once a second outlet or the regulator confirms. https://www.abc.com.py/economia/2026/12/12/caso-ueno-inversionistas-de-cadiem-denuncian-incumplimientos-y-piden-intervencion-al-bcp/"
+ ]
+}
