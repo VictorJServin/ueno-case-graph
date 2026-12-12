@@ -1,5 +1,46 @@
 [
  {
+  "executed_at": "2026-12-12T07:08:33-08:00",
+  "run": "2026-12-12_0632",
+  "data_to": "2026-12-12",
+  "input": {
+   "en": "Monitoring dossier v6.9, generated 12 Dec 2026 06:45 PT",
+   "es": "Dossier de monitoreo v6.9, generado el 12 Dec 2026 06:45 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "Chamber of Deputies committees take up the Senate-approved ueno resolution bill on Monday 14 December with the Economy Minister and Central Bank president.",
+    "es": "Comisiones de Diputados tratan el lunes 14 de diciembre el proyecto de resolución de ueno aprobado por el Senado, con el ministro de Economía y el presidente del Banco Central.",
+    "refs": [
+     "bot:event:0275"
+    ]
+   },
+   {
+    "en": "The Chamber's board called an extraordinary plenary session for 14 December to treat Executive bills, including the ueno resolution bill.",
+    "es": "La Mesa Directiva de Diputados convocó a sesión extraordinaria el 14 de diciembre para tratar proyectos del Ejecutivo, entre ellos el de resolución de ueno.",
+    "refs": [
+     "bot:event:0276"
+    ]
+   },
+   {
+    "en": "The judicial council formally asked the Senate whether the interim Attorney General's oath created a vacancy.",
+    "es": "El Consejo de la Magistratura pidió formalmente al Senado aclarar si el juramento de la fiscal general interina implica una vacancia.",
+    "refs": [
+     "bot:event:0277"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-11T19:08:29-08:00",
   "run": "2026-12-11_1831",
   "data_to": "2026-12-11",
