@@ -1,0 +1,85 @@
+{
+ "generated_at": "2026-12-12T06:45:28.512007-08:00",
+ "dossier_version": "v6.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-12_0632.json",
+ "previous_run": "2026-12-11_1831",
+ "rows_added": {
+  "sources": [
+   "src:elnacional-2026-12-12-diputados-convoca-ministros-bcp",
+   "src:lanacion-2026-12-10-diputados-sesion-extraordinaria",
+   "src:abc-2026-12-12-consejo-pide-senado-aclarar-vacancia"
+  ],
+  "events": [
+   "bot:event:0275",
+   "bot:event:0276",
+   "bot:event:0277"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-75": [
+   "bot:event:0275",
+   "bot:event:0276"
+  ],
+  "C-LEG-72": [
+   "bot:event:0277"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-106",
+   "reason": "the start of in-person affidavit signing rests only on the Labour Ministry's X posts; the article located (ADN Digital) only repeats the schedule already delivered in bot:event:0274"
+  },
+  {
+   "claim": "C-COL-76",
+   "reason": "no development: bankers' association restates storm-related delays without new dates"
+  },
+  {
+   "claim": "C-MUN-55",
+   "reason": "no development (no ueno-related municipal act; flood-response items only)"
+  },
+  {
+   "claim": "C-CB-34",
+   "reason": "only extra sources repeating the 11 December Central Bank communiqué"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Chamber of Deputies committees take up the Senate-approved ueno resolution bill on Monday 14 December with the Economy Minister and Central Bank president.",
+   "es": "Comisiones de Diputados tratan el lunes 14 de diciembre el proyecto de resolución de ueno aprobado por el Senado, con el ministro de Economía y el presidente del Banco Central.",
+   "refs": [
+    "bot:event:0275"
+   ]
+  },
+  {
+   "en": "The Chamber's board called an extraordinary plenary session for 14 December to treat Executive bills, including the ueno resolution bill.",
+   "es": "La Mesa Directiva de Diputados convocó a sesión extraordinaria el 14 de diciembre para tratar proyectos del Ejecutivo, entre ellos el de resolución de ueno.",
+   "refs": [
+    "bot:event:0276"
+   ]
+  },
+  {
+   "en": "The judicial council formally asked the Senate whether the interim Attorney General's oath created a vacancy.",
+   "es": "El Consejo de la Magistratura pidió formalmente al Senado aclarar si el juramento de la fiscal general interina implica una vacancia.",
+   "refs": [
+    "bot:event:0277"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "The bill amending the deposit-guarantee and resolution law for ueno goes to Deputies' committees on 14 December.",
+   "es": "El proyecto que modifica la ley de garantía de depósitos y resolución para ueno pasa a comisiones de Diputados el 14 de diciembre.",
+   "refs": [
+    "bot:event:0275"
+   ]
+  }
+ ],
+ "needs_human": [
+  "Not delivered: start of in-person affidavit signing for the Law 7751 advance (12 December) is only on the Labour Ministry's X account; schedule already in bot:event:0274.",
+  "Not delivered: Asoban statement attributing ueno-related delays to the storm (ABC, 12 December) — no new dates, treated as no development.",
+  "Whether the Deputies' plenary on 14 December will actually vote the ueno bill is unconfirmed; check next run.",
+  "Conflict carried: Law 7751 beneficiaries 3,521 eligible (Labour Ministry) vs 3,682 potential (Última Hora; repeated by EPI on 12 December)."
+ ]
+}
