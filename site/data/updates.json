@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-12T13:08:38-08:00",
+  "run": "2026-12-12_1231",
+  "data_to": "2026-12-12",
+  "input": {
+   "en": "Monitoring dossier v7.0, generated 12 Dec 2026 12:41 PT",
+   "es": "Dossier de monitoreo v7.0, generado el 12 Dec 2026 12:41 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Former foreman of Francisco Peña's searched estate surrendered over an alleged theft and handed over a tractor; he was released but remains under investigation.",
+    "es": "El excapataz de la estancia allanada de Francisco Peña se entregó por un supuesto hurto y devolvió un tractor; quedó en libertad, pero sigue investigado.",
+    "refs": [
+     "bot:event:0278"
+    ]
+   },
+   {
+    "en": "In-person signing of sworn declarations for the Grupo Vázquez workers' severance advance began on 12 December.",
+    "es": "El 12 de diciembre comenzó la firma presencial de declaraciones juradas para el anticipo de liquidaciones de extrabajadores del Grupo Vázquez.",
+    "refs": [
+     "bot:event:0279"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 1 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 1 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-12T07:08:33-08:00",
   "run": "2026-12-12_0632",
   "data_to": "2026-12-12",

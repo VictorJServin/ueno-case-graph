@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 3 | 0 |
-| bot.events.jsonl | 276 | 0 |
+| bot.events.jsonl | 278 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 282 | 0 |
+| bot.sources.jsonl | 284 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -421,6 +421,7 @@ None.
 - src:abc-2026-12-10-liana-caballero-pide-arresto-domiciliario: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:abc-2026-12-11-bcp-niega-documentacion-contraloria: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:abc-2026-12-11-piden-investigar-depositos-plata-publica-ueno: source date 2026-12-11 is after the 2026-11-20 cutoff
+- src:abc-2026-12-12-capataz-francisco-pena-entrega-tractor: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:abc-2026-12-12-consejo-pide-senado-aclarar-vacancia: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -677,6 +678,7 @@ None.
 - src:ultimahora-2026-12-10-mtess-fechas-firma-declaracion-jurada: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-11-itaipu-deriva-consulta-fondos-ueno: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-11-postergan-firma-declaracion-jurada: source date 2026-12-11 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-12-inicia-firma-declaracion-jurada: source date 2026-12-12 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -949,6 +951,8 @@ None.
 - bot:event:0275: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0276: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0277: date 2026-12-10 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0278: date 2026-12-11 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0279: date 2026-12-12 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
