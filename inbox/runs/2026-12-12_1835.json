@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-12-12T18:43:26.180283-08:00",
+ "dossier_version": "v7.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-12_1835.json",
+ "previous_run": "2026-12-12_1231",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-12-excelsis-aclara-relacion-ueno",
+   "src:elnacional-2026-12-12-ahorristas-cacerolazo-mburuvicha-roga"
+  ],
+  "events": [
+   "bot:event:0280",
+   "bot:event:0281"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-OTH-108": [
+   "bot:event:0280"
+  ],
+  "C-COL-78": [
+   "bot:event:0281"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-106",
+   "reason": "only extra schedule detail (Sunday 08:00-12:00 hours for order numbers 701-1,400) on the affidavit signing already delivered in bot:event:0279"
+  },
+  {
+   "claim": "C-OTH-42",
+   "reason": "Última Hora single-outlet investigation (Low by delivery policy); the company's reply is delivered separately under C-OTH-108"
+  },
+  {
+   "claim": "C-MUN-57",
+   "reason": "no development (no ueno-related municipal act; storm/flood items only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Technology supplier Excelsis says its ties to Grupo Vázquez were only client/supplier and that its 2023 Financiera Ueno loan was sold to another bank and repaid.",
+   "es": "La proveedora tecnológica Excelsis afirma que su vínculo con el Grupo Vázquez fue solo de cliente/proveedor y que su préstamo de 2023 con Financiera Ueno fue vendido a otro banco y cancelado.",
+   "refs": [
+    "bot:event:0280"
+   ]
+  },
+  {
+   "en": "ueno savers call a pot-banging protest outside the presidential residence for Sunday 13 December at 19:00.",
+   "es": "Ahorristas de ueno convocan a un cacerolazo frente a Mburuvichá Róga para el domingo 13 de diciembre a las 19:00.",
+   "refs": [
+    "bot:event:0281"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Not delivered: Última Hora (12 Dec) relays loan figures for Excelsis (US$ 2,846,817; 1,080 days; 8.24%) from the site 'Ueno Papers' — third-party leak, not located or verified.",
+  "Carried from v7.0: C-COL-77 (Cadiem mutual-fund investors' complaint, single outlet) still not delivered.",
+  "Conflict carried: Ley 7751 first batch 1,250 (Última Hora) vs 1,220 (bot:event:0254/0255)."
+ ]
+}
