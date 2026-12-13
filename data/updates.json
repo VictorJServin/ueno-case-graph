@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-12T19:13:54-08:00",
+  "run": "2026-12-12_1835",
+  "data_to": "2026-12-12",
+  "input": {
+   "en": "Monitoring dossier v7.1, generated 12 Dec 2026 18:43 PT",
+   "es": "Dossier de monitoreo v7.1, generado el 12 Dec 2026 18:43 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Technology supplier Excelsis says its ties to Grupo Vázquez were only client/supplier and that its 2023 Financiera Ueno loan was sold to another bank and repaid.",
+    "es": "La proveedora tecnológica Excelsis afirma que su vínculo con el Grupo Vázquez fue solo de cliente/proveedor y que su préstamo de 2023 con Financiera Ueno fue vendido a otro banco y cancelado.",
+    "refs": [
+     "bot:event:0280"
+    ]
+   },
+   {
+    "en": "ueno savers call a pot-banging protest outside the presidential residence for Sunday 13 December at 19:00.",
+    "es": "Ahorristas de ueno convocan a un cacerolazo frente a Mburuvichá Róga para el domingo 13 de diciembre a las 19:00.",
+    "refs": [
+     "bot:event:0281"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-12T13:08:38-08:00",
   "run": "2026-12-12_1231",
   "data_to": "2026-12-12",
