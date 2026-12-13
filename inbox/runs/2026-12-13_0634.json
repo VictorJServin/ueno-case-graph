@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-12-13T06:44:24.591784-08:00",
+ "dossier_version": "v7.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-13_0634.json",
+ "previous_run": "2026-12-12_1835",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-13-tarjetas-credito-octubre-2026"
+  ],
+  "events": [
+   "bot:event:0282"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-79": [
+   "bot:event:0282"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-IPS-29",
+   "reason": "accusation against a named, uncharged person resting on a co-defendant's filing that he himself asked prosecutors to verify, reported by one media group (ABC; RDN relays) — unverified, editorial rule 3; flagged in needs_human"
+  },
+  {
+   "claim": "C-IPS-11",
+   "reason": "update only cross-references C-IPS-29 (not delivered)"
+  },
+  {
+   "claim": "C-DIR-28",
+   "reason": "update only cross-references C-IPS-29 (not delivered)"
+  },
+  {
+   "claim": "C-LEG-83",
+   "reason": "interview statements of intent by the acting Fiscal General; no new procedural act (no development)"
+  },
+  {
+   "claim": "C-OTH-106",
+   "reason": "only confirms the second signing day already scheduled in bot:event:0279"
+  },
+  {
+   "claim": "C-MUN-58",
+   "reason": "no development (no ueno-related municipal act; storm/flood items only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Central Bank's October statistics no longer include ueno; according to a La Nación column, credit cards in circulation fell about 40%.",
+   "es": "Las estadísticas de octubre del Banco Central ya no incluyen a ueno; según una columna de La Nación, las tarjetas de crédito en circulación cayeron cerca de 40 %.",
+   "refs": [
+    "bot:event:0282"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Not delivered: ABC (13 Dec; relayed by RDN) reports a receipt photo filed by Julio Rey on 2 Dec in causa 89/2026 allegedly showing ex-IPS president Jorge Brítez signing for 13 ueno CDAs (G. 1,250M) on 11 Sep 2024, absent from his asset declaration. Brítez is not charged; Rey asked prosecutors to verify. Reviewer to decide whether it meets the bar. https://www.abc.com.py/politica/2026/12/13/britez-recibio-cda-del-grupo-vazquez-tras-colocar-g-250000-millones-en-ueno/",
+  "Carried from v7.0: C-COL-77 (Cadiem mutual-fund investors' complaint, single outlet) still not delivered.",
+  "Conflict carried: Ley 7751 first batch 1,250 (Última Hora) vs 1,220 (bot:event:0254/0255)."
+ ]
+}
