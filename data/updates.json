@@ -1,5 +1,32 @@
 [
  {
+  "executed_at": "2026-12-13T19:08:45-08:00",
+  "run": "2026-12-13_1834",
+  "data_to": "2026-12-13",
+  "input": {
+   "en": "Monitoring dossier v7.4, generated 13 Dec 2026 18:41 PT",
+   "es": "Dossier de monitoreo v7.4, generado el 13 Dec 2026 18:41 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "ueno savers held a pot-banging protest outside the presidential residence; a spokesperson said no one has been paid beyond the 40-minimum-wage advance.",
+    "es": "Ahorristas de ueno realizaron un cacerolazo frente a Mburuvichá Róga; una vocera afirmó que nadie cobró más allá del anticipo de 40 salarios mínimos.",
+    "refs": [
+     "bot:event:0283"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-13T07:13:51-08:00",
   "run": "2026-12-13_0634",
   "data_to": "2026-12-13",
