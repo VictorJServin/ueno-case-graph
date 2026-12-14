@@ -1,5 +1,32 @@
 [
  {
+  "executed_at": "2026-12-13T07:13:51-08:00",
+  "run": "2026-12-13_0634",
+  "data_to": "2026-12-13",
+  "input": {
+   "en": "Monitoring dossier v7.2, generated 13 Dec 2026 06:44 PT",
+   "es": "Dossier de monitoreo v7.2, generado el 13 Dec 2026 06:44 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "The Central Bank's October statistics no longer include ueno; according to a La Nación column, credit cards in circulation fell about 40%.",
+    "es": "Las estadísticas de octubre del Banco Central ya no incluyen a ueno; según una columna de La Nación, las tarjetas de crédito en circulación cayeron cerca de 40 %.",
+    "refs": [
+     "bot:event:0282"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-12T19:13:54-08:00",
   "run": "2026-12-12_1835",
   "data_to": "2026-12-12",
