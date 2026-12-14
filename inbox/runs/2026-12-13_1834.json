@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-12-13T18:41:40.281537-08:00",
+ "dossier_version": "v7.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-13_1834.json",
+ "previous_run": "2026-12-13_0634",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-13-cacerolazo-mburuvicha-roga-ahorristas-ueno"
+  ],
+  "events": [
+   "bot:event:0283"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-78": [
+   "bot:event:0283"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-75",
+   "reason": "extra description (Última Hora) of the agenda of the 14 Dec extraordinary session already delivered as bot:event:0275/0276; no vote yet"
+  },
+  {
+   "claim": "C-MUN-60",
+   "reason": "no development (municipal site and X flood-only)"
+  },
+  {
+   "claim": "C-MUN-59",
+   "reason": "no development"
+  },
+  {
+   "claim": "C-LEG-84",
+   "reason": "not a ueno development; attributed characterisations of an uncharged person (skipped in run 2026-12-13_1227)"
+  },
+  {
+   "claim": "C-MED-02",
+   "reason": "international context only, paywalled"
+  },
+  {
+   "claim": "C-LEG-77",
+   "reason": "extra detail on the already-delivered phone extraction; extraction outcome pending"
+  },
+  {
+   "claim": "C-CB-34",
+   "reason": "extra sources only (Asoban statement repeat)"
+  },
+  {
+   "claim": "C-OTH-105",
+   "reason": "extra sources only (print reprint)"
+  },
+  {
+   "claim": "C-OTH-106",
+   "reason": "minor progress figures on the affidavit signing; no payment yet"
+  },
+  {
+   "claim": "C-LEG-83",
+   "reason": "extra sources only (X relay of an interview)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "ueno savers held a pot-banging protest outside the presidential residence; a spokesperson said no one has been paid beyond the 40-minimum-wage advance.",
+   "es": "Ahorristas de ueno realizaron un cacerolazo frente a Mburuvichá Róga; una vocera afirmó que nadie cobró más allá del anticipo de 40 salarios mínimos.",
+   "refs": [
+    "bot:event:0283"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "Conflict carried: Ley 7751 first batch 1,250 (Última Hora) vs 1,220 (bot:event:0254/0255).",
+  "Carried: ABC's 13 Dec Brítez CDA report (C-IPS-29) and C-COL-77 (Cadiem complaint) still not delivered."
+ ]
+}
