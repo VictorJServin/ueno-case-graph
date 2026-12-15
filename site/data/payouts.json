@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-14",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -660,6 +660,17 @@
    },
    "refs": [
     "bot:event:0275"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "s": "done",
+   "t": {
+    "en": "ABC Color, citing the BCP: on Monday 14 Dec the BCP began the first transfer of ueno's assets and liabilities to 10 banks and finance companies, for about G. 1.3 trillion (around USD 213 million). From 15 Dec a BCP platform lets depositors check which entity received their deposits; demand deposits are available immediately and holders of savings certificates receive new certificates on the original terms. Loan and credit-card instalments due in November and December move to the end of the payment plan without extra interest. A second transfer stage and a third call for offers are planned for the same week; the BCP attributed the delays to the storm's power and internet outages",
+    "es": "ABC Color, citando al BCP: el lunes 14 dic el BCP inició la primera transferencia de activos y pasivos de ueno a 10 bancos y financieras, por unos G. 1,3 billones (alrededor de USD 213 millones). Desde el 15 dic una plataforma del BCP permite a los ahorristas consultar qué entidad recibió sus depósitos; los depósitos a la vista quedan disponibles de inmediato y los tenedores de certificados de ahorro reciben nuevos certificados con las condiciones originales. Las cuotas de préstamos y tarjetas con vencimiento en noviembre y diciembre pasan al final del plan de pagos sin intereses adicionales. Para la misma semana se prevén una segunda etapa de transferencia y un tercer llamado a ofertas; el BCP atribuyó las demoras a los cortes de energía e internet por el temporal"
+   },
+   "refs": [
+    "bot:event:0295"
    ]
   },
   {

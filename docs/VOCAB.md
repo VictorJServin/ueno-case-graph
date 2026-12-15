@@ -16,7 +16,7 @@
 
 `prosecution`, `rey`, `defence`, `regulator`, `rating_agency`, `company`, `press`, `analyst`
 
-## Party ids already in the graph (248)
+## Party ids already in the graph (249)
 
 Reuse one of these before minting a new id.
 
@@ -48,6 +48,7 @@ Reuse one of these before minting a new id.
 | `org:balanz` | Balanz Capital |
 | `org:bankitti` | Bankitti |
 | `org:bau-sa` | BAU S.A. |
+| `org:bnf` | Banco Nacional de Fomento (BNF) |
 | `org:business-financial-group` | Business & Financial Group S.A. |
 | `org:bva` | Bolsa de Valores y Productos de Asunción (BVA) |
 | `org:click-sa-muv` | Click S.A. (MUV) |
