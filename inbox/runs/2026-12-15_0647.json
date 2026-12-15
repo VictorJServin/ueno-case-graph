@@ -1,0 +1,123 @@
+{
+ "generated_at": "2026-12-15T06:47:13.942189-08:00",
+ "dossier_version": "v7.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-15_0647.json",
+ "previous_run": "2026-12-14_1845",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-15-juez-bloquear-avion-ueno",
+   "src:abc-2026-12-15-juez-dicta-arresto-libertad-tres-imputados",
+   "src:1000noticias-2026-12-15-mtess-ocho-empresas-anticipo",
+   "src:abc-2026-12-15-alliana-revisar-ascensos-zacarias-convoca",
+   "src:ultimahora-2026-12-15-fiscalia-ampliar-involucrados-sobres"
+  ],
+  "events": [
+   "bot:event:0298",
+   "bot:event:0299",
+   "bot:event:0300",
+   "bot:event:0301",
+   "bot:event:0302"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-87": [
+   "bot:event:0298"
+  ],
+  "C-LEG-88": [
+   "bot:event:0299"
+  ],
+  "C-OTH-109": [
+   "bot:event:0300"
+  ],
+  "C-LEG-90": [
+   "bot:event:0301"
+  ],
+  "C-LEG-91": [
+   "bot:event:0302"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-69",
+   "reason": "single-outlet investigation (ABC, from a Contraloría document not published; RDN only relays ABC) — Low under delivery policy; flagged in needs_human"
+  },
+  {
+   "claim": "C-PEN-70",
+   "reason": "a witness's on-record accusations against named people who are not charged (polygraph episode) — unverified accusation; the official follow-ups are delivered via C-LEG-90/C-LEG-91"
+  },
+  {
+   "claim": "C-COL-83",
+   "reason": "lookup platform already in bot:event:0295; protests by savers/investors with no new decision (spokespeople are private persons)"
+  },
+  {
+   "claim": "C-COL-82",
+   "reason": "only extra sources this run"
+  },
+  {
+   "claim": "C-OWN-09",
+   "reason": "only extra sources; the file number (Expte. 377/2026) rests on a social post"
+  },
+  {
+   "claim": "C-LEG-85",
+   "reason": "new detail (15 Dec hearings for two more co-defendants) rests only on a social post; outcome not yet known"
+  },
+  {
+   "claim": "C-MUN-64",
+   "reason": "no development (municipal site and X flood-only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge blocked a ueno aircraft and sent an attempted 30 October transfer to Grupo Vázquez to prosecutors.",
+   "es": "Un juez bloqueó una aeronave de ueno y remitió a la Fiscalía un intento de transferencia al Grupo Vázquez del 30 de octubre.",
+   "refs": [
+    "bot:event:0298"
+   ]
+  },
+  {
+   "en": "The Labour Ministry added eight ueno-linked companies to the workers' advance scheme (33 in total).",
+   "es": "El Ministerio de Trabajo sumó ocho empresas vinculadas a ueno al régimen de anticipo laboral (33 en total).",
+   "refs": [
+    "bot:event:0300"
+   ]
+  },
+  {
+   "en": "Court orders 419–421 set the measures for three co-defendants, including one house arrest.",
+   "es": "Los A.I. 419 a 421 fijaron las medidas de tres coimputados, entre ellas un arresto domiciliario.",
+   "refs": [
+    "bot:event:0299"
+   ]
+  },
+  {
+   "en": "President Alliana asked the Senate to review military promotions after the polygraph reports.",
+   "es": "El presidente Alliana pidió al Senado revisar ascensos militares tras las denuncias del polígrafo.",
+   "refs": [
+    "bot:event:0301"
+   ]
+  },
+  {
+   "en": "The Attorney General said prosecutors may widen the obstruction inquiry tied to the 'sobres del poder' case.",
+   "es": "La fiscala general dijo que la Fiscalía podría ampliar la investigación por frustración de la persecución penal ligada a «sobres del poder».",
+   "refs": [
+    "bot:event:0302"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Eight more ueno-linked companies' workers can apply for the labour-credit advance from 15 to 21 December.",
+   "es": "Los trabajadores de ocho empresas más vinculadas a ueno pueden solicitar el anticipo de créditos laborales del 15 al 21 de diciembre.",
+   "refs": [
+    "bot:event:0300"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-PEN-69 not delivered: ABC (15 Dec) reports, from a Contraloría asset exam sent to prosecutors on 25 May 2026, unexplained Ueno Casa de Bolsa operations in former President Peña's accounts (share movements of G. 6,144M each on 11/14 Aug 2023 without client instruction; CDA interest credited to the brokerage; a G. 500M CDA endorsed in Jan 2026). Single-outlet investigation; deliver if another outlet or the CGR/MP confirms.",
+  "C-PEN-70 not delivered: Col. Carlos Casco's on-record account (ABC, RDN, Telefuturo) naming officers and ex-minister Villate in the 2025 polygraph episode; none charged.",
+  "C-LEG-90 invitee-list conflict: 1000 Noticias lists Gens. Moreno Landaira, Lovera, Oviedo and Col. Casco; one ABC piece lists Casco, Lovera, Oviedo and Peña's former legal adviser Roberto Moreno.",
+  "Link check: all 2,583 sources checked; 2 transient errors OK on serial retry; 3 already-uncited deleted X posts remain dead; no new 404s."
+ ]
+}
