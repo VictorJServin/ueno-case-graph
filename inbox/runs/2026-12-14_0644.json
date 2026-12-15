@@ -1,0 +1,113 @@
+{
+ "generated_at": "2026-12-14T06:44:06.420990-08:00",
+ "dossier_version": "v7.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-14_0644.json",
+ "previous_run": "2026-12-13_1834",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-14-juez-extraccion-celulares-pena",
+   "src:abc-2026-12-14-bnf-prestamos-interbancarios-ueno",
+   "src:abc-2026-12-14-pena-retiro-titulo-acciones",
+   "src:hoy-2026-12-14-mengual-dejo-hendy"
+  ],
+  "events": [
+   "bot:event:0284",
+   "bot:event:0285",
+   "bot:event:0286",
+   "bot:event:0287"
+  ],
+  "facts": [],
+  "entities": [
+   "org:bnf"
+  ]
+ },
+ "claims_delivered": {
+  "C-LEG-77": [
+   "bot:event:0284"
+  ],
+  "C-PUB-63": [
+   "bot:event:0285"
+  ],
+  "C-PEN-68": [
+   "bot:event:0286"
+  ],
+  "C-DIR-41": [
+   "bot:event:0287"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-85",
+   "reason": "rests only on a social-media post (El Observador radio on X); defendants unnamed"
+  },
+  {
+   "claim": "C-COL-80",
+   "reason": "commentary by business guild leaders; no development"
+  },
+  {
+   "claim": "C-MUN-61",
+   "reason": "no development (municipal site and X flood-only)"
+  },
+  {
+   "claim": "C-OTH-02",
+   "reason": "social-media lead (Low); only annotated with the BNF figures"
+  },
+  {
+   "claim": "C-CB-34",
+   "reason": "restatement of the BCP timetable already delivered (bot:event:0273); no new BCP communiqué"
+  },
+  {
+   "claim": "C-COL-75",
+   "reason": "extra agenda detail (180-day asset-liquidation term) on the already-delivered 14 Dec session; vote pending"
+  },
+  {
+   "claim": "C-OTH-106",
+   "reason": "minor progress figures on affidavit signing (social post only); no payment yet"
+  },
+  {
+   "claim": "C-COL-77",
+   "reason": "announced protest only; outcome not reported"
+  },
+  {
+   "claim": "C-COL-78",
+   "reason": "social posts and announced protest at Congress only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The forensic extraction of data from Santiago Peña's three seized phones began before Judge Osmar Legal; the phones arrived locked and the work may take days.",
+   "es": "Comenzó ante el juez Osmar Legal la extracción forense de datos de los tres teléfonos incautados a Santiago Peña; llegaron bloqueados y el trabajo puede llevar días.",
+   "refs": [
+    "bot:event:0284"
+   ]
+  },
+  {
+   "en": "State bank BNF told the Senate it had 70 billion guaraníes and 8 million dollars in interbank loans outstanding with ueno at the resolution.",
+   "es": "El BNF informó al Senado que tenía 70.000 millones de guaraníes y 8 millones de dólares en préstamos interbancarios pendientes con ueno al momento de la resolución.",
+   "refs": [
+    "bot:event:0285"
+   ]
+  },
+  {
+   "en": "ABC reports that Peña took back his Banco Continental share certificate from Ueno Casa de Bolsa on 27 May 2026.",
+   "es": "ABC informa que Peña retiró de Ueno Casa de Bolsa el título de sus acciones del Banco Continental el 27 de mayo de 2026.",
+   "refs": [
+    "bot:event:0286"
+   ]
+  },
+  {
+   "en": "Charged executive César Mengual says he left Grupo Hendy before the loans under investigation.",
+   "es": "El imputado César Mengual afirma que dejó Grupo Hendy antes de los préstamos investigados.",
+   "refs": [
+    "bot:event:0287"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PEN-68 (Peña's share certificate) rests on an ABC investigation based on documents; RDN repeated the same details the same day but may not be independent. Delivered at medium; drop it if you treat it as a single-outlet investigation (Low).",
+  "C-PUB-63: the BNF note to the Senate was not located online; figures are as reported by ABC. New party org:bnf added with an entity row.",
+  "Link check: El Heraldo (3 URLs) and one pj.gov.py page returned connection errors (not 404s); 3 already-uncited deleted X posts remain dead.",
+  "Conflict carried: Ley 7751 first batch 1,250 (Última Hora) vs 1,220 (bot:event:0254/0255)."
+ ]
+}

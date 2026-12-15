@@ -1,0 +1,117 @@
+{
+ "generated_at": "2026-12-14T12:46:32.804279-08:00",
+ "dossier_version": "v7.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-14_1246.json",
+ "previous_run": "2026-12-14_0644",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-14-diputados-sancionan-ley-liquidacion",
+   "src:diputados-2026-12-14-sancionan-letras-tesoro",
+   "src:abc-2026-12-14-datos-celulares-pena-juzgado",
+   "src:lanacion-2026-12-14-ahorristas-movilizan-congreso",
+   "src:hoy-2026-12-14-exguardias-anticipo",
+   "src:abc-2026-12-14-mtess-portal-anticipos"
+  ],
+  "events": [
+   "bot:event:0288",
+   "bot:event:0289",
+   "bot:event:0290",
+   "bot:event:0291",
+   "bot:event:0292",
+   "bot:event:0293"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-81": [
+   "bot:event:0288"
+  ],
+  "C-PUB-64": [
+   "bot:event:0289"
+  ],
+  "C-LEG-77": [
+   "bot:event:0290"
+  ],
+  "C-COL-78": [
+   "bot:event:0291"
+  ],
+  "C-OTH-105": [
+   "bot:event:0292"
+  ],
+  "C-OTH-106": [
+   "bot:event:0293"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-86",
+   "reason": "Sala Cardozo hearing rests only on social posts (Ñandutí, Cuarto Poder on X) quoting the defence; no article located"
+  },
+  {
+   "claim": "C-LEG-87",
+   "reason": "aircraft rectification / DINAC transfer attempt rests only on an El Observador X post; article not located"
+  },
+  {
+   "claim": "C-COL-75",
+   "reason": "superseded by the sanction row (C-COL-81)"
+  },
+  {
+   "claim": "C-DIR-41",
+   "reason": "extra sources only (ÚH, ABC repeat the communiqué already delivered as bot:event:0287)"
+  },
+  {
+   "claim": "C-LEG-85",
+   "reason": "annotation only (hearing schedule); social-only basis"
+  },
+  {
+   "claim": "C-MUN-62",
+   "reason": "no development (municipal site and X flood-only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Chamber of Deputies sanctioned the special liquidation law for ueno bank; it now goes to the Executive for promulgation.",
+   "es": "La Cámara de Diputados sancionó la ley especial de liquidación de ueno bank; pasa al Poder Ejecutivo para su promulgación.",
+   "refs": [
+    "bot:event:0288"
+   ]
+  },
+  {
+   "en": "Data from Santiago Peña's three phones was extracted and handed to Judge Osmar Legal; the scope of analysis is still to be set.",
+   "es": "Los datos de los tres teléfonos de Santiago Peña fueron extraídos y entregados al juez Osmar Legal; falta definir el alcance del análisis.",
+   "refs": [
+    "bot:event:0290"
+   ]
+  },
+  {
+   "en": "Deputies also sanctioned 3.1 trillion guaraníes in Treasury bills, citing among other reasons the ueno resolution.",
+   "es": "Diputados sancionó además Letras del Tesoro por 3,1 billones de guaraníes, citando entre otras razones la resolución de ueno.",
+   "refs": [
+    "bot:event:0289"
+   ]
+  },
+  {
+   "en": "ueno savers protested in front of Congress; more than 700 former security guards asked to be included in the workers' advance.",
+   "es": "Ahorristas de ueno protestaron frente al Congreso; más de 700 exguardias pidieron ser incluidos en el anticipo laboral.",
+   "refs": [
+    "bot:event:0291",
+    "bot:event:0292"
+   ]
+  },
+  {
+   "en": "95.1% of eligible former workers have signed up for the labour advance; the ministry opened a transparency portal.",
+   "es": "El 95,1% de los extrabajadores habilitados adhirió al anticipo laboral; el ministerio habilitó un portal de transparencia.",
+   "refs": [
+    "bot:event:0293"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-COL-81: Última Hora dates the Senate vote to Thursday 10 Dec; bot:event:0246 has Wed 9 Dec (La Nación/ABC). Law number and vote count not yet published.",
+  "C-LEG-86 / C-LEG-87 (Sala measures hearing; aircraft rectification with DINAC note on a 30 Oct attempted transfer to Grupo Vázquez) held back: social-only (X posts by Ñandutí, Cuarto Poder, El Observador). Deliver if an article or court document appears.",
+  "C-OTH-105: conflicting guard counts (about 1,600 La Nación 11 Dec / more than 700 Hoy / about 450 at GSR per 780 AM social post); only the Hoy figure is delivered. Hoy/1000 Noticias cite 'Ley 7759' vs Law 7751.",
+  "Link check: El Heraldo (3 URLs) connection errors (not 404s); 3 already-uncited deleted X posts remain dead."
+ ]
+}
