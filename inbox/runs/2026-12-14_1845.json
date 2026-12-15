@@ -1,0 +1,111 @@
+{
+ "generated_at": "2026-12-14T18:45:25.266961-08:00",
+ "dossier_version": "v7.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-14_1845.json",
+ "previous_run": "2026-12-14_1246",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-14-grupo-vazquez-insolvente-quiebra",
+   "src:abc-2026-12-14-bcp-inicia-transferencia-10-entidades",
+   "src:cuartopoder-2026-12-14-tres-imputados-evitan-carcel",
+   "src:abc-2026-12-14-fiscalia-cooperacion-internacional-activos"
+  ],
+  "events": [
+   "bot:event:0294",
+   "bot:event:0295",
+   "bot:event:0296",
+   "bot:event:0297"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-OWN-09": [
+   "bot:event:0294"
+  ],
+  "C-COL-82": [
+   "bot:event:0295"
+  ],
+  "C-LEG-88": [
+   "bot:event:0296"
+  ],
+  "C-LEG-89": [
+   "bot:event:0297"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-IPS-30",
+   "reason": "prosecutors 'analysing' a possible imputation of a named person not charged, from unnamed sources in a single outlet — unverified accusation against a named person"
+  },
+  {
+   "claim": "C-IPS-29",
+   "reason": "annotation only (points to C-IPS-30); underlying co-defendant allegation not delivered earlier"
+  },
+  {
+   "claim": "C-LEG-87",
+   "reason": "aircraft measure / 30 Oct attempted transfer still rests only on social posts (El Observador, Ñandutí on X); conflicting judge attribution"
+  },
+  {
+   "claim": "C-LEG-86",
+   "reason": "superseded by the measures ruling row (C-LEG-88)"
+  },
+  {
+   "claim": "C-LEG-25",
+   "reason": "covered by the insolvency row (C-OWN-09); creditors are private non-party persons"
+  },
+  {
+   "claim": "C-CB-34",
+   "reason": "covered by the first-transfer row (C-COL-82)"
+  },
+  {
+   "claim": "C-MUN-63",
+   "reason": "no development (municipal site and X flood-only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Central Bank carried out the first transfer of ueno assets and liabilities, about 1.3 trillion guaraníes, to 10 banks and finance companies.",
+   "es": "El Banco Central realizó la primera transferencia de activos y pasivos de ueno, por unos 1,3 billones de guaraníes, a 10 bancos y financieras.",
+   "refs": [
+    "bot:event:0295"
+   ]
+  },
+  {
+   "en": "Grupo Vázquez acknowledged insolvency in court and asked to be declared bankrupt; the judge has not ruled.",
+   "es": "El Grupo Vázquez reconoció su insolvencia ante la Justicia y pidió que se declare su quiebra; el juez aún no resolvió.",
+   "refs": [
+    "bot:event:0294"
+   ]
+  },
+  {
+   "en": "A judge granted alternative measures with property bonds to three people charged in the ueno case.",
+   "es": "Un juez otorgó medidas alternativas con fianzas en inmuebles a tres imputados del caso ueno.",
+   "refs": [
+    "bot:event:0296"
+   ]
+  },
+  {
+   "en": "Prosecutors began an asset-recovery workshop with the Basel Institute and described cooperation requests abroad.",
+   "es": "La Fiscalía inició jornadas de recuperación de activos con el Basel Institute y describió pedidos de cooperación en el exterior.",
+   "refs": [
+    "bot:event:0297"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "First transfer of ueno deposits and assets to 10 entities (about 1.3 trillion guaraníes); lookup platform from 15 December; third call for offers this week.",
+   "es": "Primera transferencia de depósitos y activos de ueno a 10 entidades (unos 1,3 billones de guaraníes); plataforma de consulta desde el 15 de diciembre; tercer llamado a ofertas esta semana.",
+   "refs": [
+    "bot:event:0295"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-IPS-30 not delivered: La Nación (unnamed investigators) says prosecutors are weighing an imputation of ex-IPS president Jorge Brítez and possibly IPS council members; deliver if the Public Prosecutor's Office confirms.",
+  "C-LEG-87 still held (social-only): Ñandutí attributes the aircraft order and the referral of the 30 Oct transfer request to Judge Estigarribia; El Observador earlier named Judge Legal. Deliver when an article or court document appears.",
+  "C-LEG-88: Cuarto Poder counts 27 people charged; Última Hora's earlier tally was 40 (bot rows not changed).",
+  "Link check: gaceta7745 (csj.gov.py PDF) TLS error this cycle and El Heraldo (3 URLs) connection errors — not 404s; 3 already-uncited deleted X posts remain dead."
+ ]
+}
