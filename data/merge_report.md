@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 296 | 0 |
+| bot.events.jsonl | 305 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 302 | 0 |
+| bot.sources.jsonl | 311 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -307,6 +307,8 @@ None.
 - src:1000noticias-2026-12-10-juez-ordena-itti-continuidad-finera: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-10-juez-rechaza-arresto-domiciliario-exdirectora-bcp: source date 2026-12-10 is after the 2026-11-20 cutoff
 - src:1000noticias-2026-12-11-tribunal-rechaza-tobillera-exdirector-juridico-bcp: source date 2026-12-11 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-15-juez-bloquear-avion-ueno: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:1000noticias-2026-12-15-mtess-ocho-empresas-anticipo: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-21-cpm: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-afpisa-plan: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:5dias-2026-11-25-liquidacion-fondos: source date 2026-11-25 is after the 2026-11-20 cutoff
@@ -431,6 +433,9 @@ None.
 - src:abc-2026-12-14-juez-extraccion-celulares-pena: source date 2026-12-14 is after the 2026-11-20 cutoff
 - src:abc-2026-12-14-mtess-portal-anticipos: source date 2026-12-14 is after the 2026-11-20 cutoff
 - src:abc-2026-12-14-pena-retiro-titulo-acciones: source date 2026-12-14 is after the 2026-11-20 cutoff
+- src:abc-2026-12-15-alliana-revisar-ascensos-zacarias-convoca: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:abc-2026-12-15-bcp-exigir-cadiem-cronograma-pagos: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:abc-2026-12-15-juez-dicta-arresto-libertad-tres-imputados: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -524,6 +529,8 @@ None.
 - src:hoy-2026-12-11-ahorristas-ueno-esperan-dinero-bcp-ofertas: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:hoy-2026-12-14-exguardias-anticipo: source date 2026-12-14 is after the 2026-11-20 cutoff
 - src:hoy-2026-12-14-mengual-dejo-hendy: source date 2026-12-14 is after the 2026-11-20 cutoff
+- src:hoy-2026-12-15-95-extrabajadores-grupo-vazquez-anticipo: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:hoy-2026-12-15-fiscalia-revisa-nuevas-pistas-sobres: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-afd-ips: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-itaipu-bancos: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-schreiner: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -594,6 +601,7 @@ None.
 - src:npy-2026-11-25-anticipo: source date 2026-11-25 is after the 2026-11-20 cutoff
 - src:oas-iachr-2026-12-04-press-release-272-ueno-bank: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:observador-2026-12-11-nuevas-calificaciones-exdirectivos-ueno-grupo-vazquez: source date 2026-12-11 is after the 2026-11-20 cutoff
+- src:observador-2026-12-15-fiscales-negaron-injerencia-rolon: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:pj-2026-12-09-csj-recupera-tasas-ingresos-judiciales: source date 2026-12-09 is after the 2026-11-20 cutoff
 - src:radio1000-2026-11-23-rasmussen-vazquez: source date 2026-11-23 is after the 2026-11-20 cutoff
 - src:rcc-2026-11-23-itaipu-mendoza: source date 2026-11-23 is after the 2026-11-20 cutoff
@@ -697,6 +705,7 @@ None.
 - src:ultimahora-2026-12-12-excelsis-aclara-relacion-ueno: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-12-inicia-firma-declaracion-jurada: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-14-diputados-sancionan-ley-liquidacion: source date 2026-12-14 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-15-fiscalia-ampliar-involucrados-sobres: source date 2026-12-15 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -988,6 +997,15 @@ None.
 - bot:event:0295: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0296: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0297: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0298: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0299: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0300: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0301: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0302: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0303: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0304: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0305: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0306: date 2026-12-14 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
