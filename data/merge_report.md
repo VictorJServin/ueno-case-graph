@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 311 | 0 |
+| bot.events.jsonl | 313 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 317 | 0 |
+| bot.sources.jsonl | 319 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -470,6 +470,7 @@ None.
 - src:elnacional-2026-12-11-defensa-exdirector-juridico-bcp-pruebas: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-12-ahorristas-cacerolazo-mburuvicha-roga: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:elnacional-2026-12-12-diputados-convoca-ministros-bcp: source date 2026-12-12 is after the 2026-11-20 cutoff
+- src:elnacional-2026-12-16-libertad-ambulatoria-expresidentes-grupo-m-hendy: source date 2026-12-16 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-21-csj: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:elobservador-2026-11-22-investigados: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:faro-2026-11-21-fgd-88: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -604,6 +605,7 @@ None.
 - src:oas-iachr-2026-12-04-press-release-272-ueno-bank: source date 2026-12-04 is after the 2026-11-20 cutoff
 - src:observador-2026-12-11-nuevas-calificaciones-exdirectivos-ueno-grupo-vazquez: source date 2026-12-11 is after the 2026-11-20 cutoff
 - src:observador-2026-12-15-fiscales-negaron-injerencia-rolon: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:pds-2026-12-16-amplian-medidas-cautelares-grupo-vazquez: source date 2026-12-16 is after the 2026-11-20 cutoff
 - src:pj-2026-12-09-csj-recupera-tasas-ingresos-judiciales: source date 2026-12-09 is after the 2026-11-20 cutoff
 - src:radio1000-2026-11-23-rasmussen-vazquez: source date 2026-11-23 is after the 2026-11-20 cutoff
 - src:rcc-2026-11-23-itaipu-mendoza: source date 2026-11-23 is after the 2026-11-20 cutoff
@@ -1018,6 +1020,8 @@ None.
 - bot:event:0310: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0311: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0312: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0313: date 2026-12-16 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0314: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
