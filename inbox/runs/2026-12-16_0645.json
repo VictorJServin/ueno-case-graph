@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-16T06:45:38.740097-08:00",
+ "dossier_version": "v8.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-16_0645.json",
+ "previous_run": "2026-12-15_1850",
+ "rows_added": {
+  "sources": [
+   "src:pds-2026-12-16-amplian-medidas-cautelares-grupo-vazquez",
+   "src:elnacional-2026-12-16-libertad-ambulatoria-expresidentes-grupo-m-hendy"
+  ],
+  "events": [
+   "bot:event:0313",
+   "bot:event:0314"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-98": [
+   "bot:event:0313"
+  ],
+  "C-LEG-94": [
+   "bot:event:0314"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-88",
+   "reason": "depositors' spokesmen's second-hand account of BCP estimates (spokespeople not to be named; BCP side not located) — flagged in needs_human"
+  },
+  {
+   "claim": "C-LEG-92",
+   "reason": "Senate session on promotions under way, vote outcome unknown at cut-off; content is senators' opinions and officers' mutual accusations against uncharged named people"
+  },
+  {
+   "claim": "C-COL-86",
+   "reason": "only extra source (Gaceta Oficial N.º 336 publication detail); law already delivered as bot:event:0307"
+  },
+  {
+   "claim": "C-COL-87",
+   "reason": "only extra sources; platform already delivered as bot:event:0308"
+  },
+  {
+   "claim": "C-PUB-65",
+   "reason": "only extra source; already delivered as bot:event:0312"
+  },
+  {
+   "claim": "C-MUN-67",
+   "reason": "no development (municipal site emergency-only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge freezes 20 properties, 14 vehicles and a boat linked to Grupo Vázquez.",
+   "es": "El juez inmoviliza 20 inmuebles, 14 vehículos y una embarcación vinculados al Grupo Vázquez.",
+   "refs": [
+    "bot:event:0313"
+   ]
+  },
+  {
+   "en": "Property embargoes of up to 1.5 billion guaraníes guarantee two executives' alternative measures.",
+   "es": "Embargos de inmuebles de hasta 1.500 millones de guaraníes garantizan las medidas alternativas de dos directivos.",
+   "refs": [
+    "bot:event:0314"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-COL-88 not delivered: on 16 Dec depositors' representatives (GEN/Universo 970 via La Nación; Radio 780 AM) said the Central Bank told them its 'worst case' is recovering up to about 1 billion guaraníes per depositor through asset transfers, that the current transfer pays up to 130 million, and that about 15,000 depositors are not yet paid in full. One relay gives the figures in US dollars (conflict). No Central Bank statement located; decide whether an unnamed 'depositor group says' row is wanted.",
+  "C-LEG-92: the Senate was voting on military promotions including Gen. Lovera's on 16 Dec (outcome unknown at 06:45 PT); revisit next run."
+ ]
+}
