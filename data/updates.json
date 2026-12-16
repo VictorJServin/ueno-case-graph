@@ -1,5 +1,53 @@
 [
  {
+  "executed_at": "2026-12-16T13:14:04-08:00",
+  "run": "2026-12-16_1240",
+  "data_to": "2026-12-16",
+  "input": {
+   "en": "Monitoring dossier v8.2, generated 16 Dec 2026 12:40 PT",
+   "es": "Dossier de monitoreo v8.2, generado el 16 Dec 2026 12:40 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "Prosecutor says the Peña case stays open; new charges not ruled out.",
+    "es": "El fiscal afirma que la causa Peña sigue abierta y no descarta nuevas imputaciones.",
+    "refs": [
+     "bot:event:0317"
+    ]
+   },
+   {
+    "en": "Order A.I. 422 details the inhibition and account freeze of four Grupo Vázquez-linked firms.",
+    "es": "El A.I. 422 detalla la inhibición y el bloqueo de cuentas de cuatro firmas vinculadas al Grupo Vázquez.",
+    "refs": [
+     "bot:event:0315"
+    ]
+   },
+   {
+    "en": "ABC says the closure order also covers seizure of goods; an earlier report said it was rejected.",
+    "es": "ABC afirma que la orden de clausura incluye el secuestro de bienes; un reporte anterior decía que fue rechazado.",
+    "refs": [
+     "bot:event:0316"
+    ]
+   },
+   {
+    "en": "Deputies fall short of two-thirds to take up a call to remove Seprelad's head.",
+    "es": "Diputados no alcanza los dos tercios para tratar la destitución de la titular de la Seprelad.",
+    "refs": [
+     "bot:event:0318"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-16T07:13:55-08:00",
   "run": "2026-12-16_0645",
   "data_to": "2026-12-16",
