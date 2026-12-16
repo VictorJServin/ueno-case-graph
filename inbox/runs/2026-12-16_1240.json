@@ -1,0 +1,108 @@
+{
+ "generated_at": "2026-12-16T12:40:15.853886-08:00",
+ "dossier_version": "v8.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-16_1240.json",
+ "previous_run": "2026-12-16_0645",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-16-juez-dispone-clausura-locales-medidas-bienes",
+   "src:hoy-2026-12-16-caso-pena-fiscalia-no-descarta-nuevas-imputaciones",
+   "src:rdn-2026-12-16-diputados-frenan-destitucion-alcaraz-aguero"
+  ],
+  "events": [
+   "bot:event:0315",
+   "bot:event:0316",
+   "bot:event:0317",
+   "bot:event:0318"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-95": [
+   "bot:event:0315"
+  ],
+  "C-LEG-96": [
+   "bot:event:0316"
+  ],
+  "C-PEN-72": [
+   "bot:event:0317"
+  ],
+  "C-OTH-110": [
+   "bot:event:0318"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-99",
+   "reason": "Senate vote on promotions incl. Gen. Lovera: outcome and count only in X posts (Senate account, 780 AM, Ñandutí); no article located — social-only"
+  },
+  {
+   "claim": "C-LEG-92",
+   "reason": "only an extra (social) source pointing to C-LEG-99"
+  },
+  {
+   "claim": "C-LEG-97",
+   "reason": "indagatoria summons reported only on X (780 AM); conflicting status reports"
+  },
+  {
+   "claim": "C-IPS-31",
+   "reason": "prosecutor's IPS remark reported only on X (Ñandutí)"
+  },
+  {
+   "claim": "C-OTH-111",
+   "reason": "business associations' opinions/demands"
+  },
+  {
+   "claim": "C-MUN-68",
+   "reason": "municipal loan request; articles do not link it to ueno (no ueno development)"
+  },
+  {
+   "claim": "C-LEG-98",
+   "reason": "extra sources; property-count wording difference only"
+  },
+  {
+   "claim": "C-LEG-94",
+   "reason": "only extra source, consistent with bot:event:0314"
+  },
+  {
+   "claim": "C-COL-82",
+   "reason": "only extra source restating the BCP figures"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Prosecutor says the Peña case stays open; new charges not ruled out.",
+   "es": "El fiscal afirma que la causa Peña sigue abierta y no descarta nuevas imputaciones.",
+   "refs": [
+    "bot:event:0317"
+   ]
+  },
+  {
+   "en": "Order A.I. 422 details the inhibition and account freeze of four Grupo Vázquez-linked firms.",
+   "es": "El A.I. 422 detalla la inhibición y el bloqueo de cuentas de cuatro firmas vinculadas al Grupo Vázquez.",
+   "refs": [
+    "bot:event:0315"
+   ]
+  },
+  {
+   "en": "ABC says the closure order also covers seizure of goods; an earlier report said it was rejected.",
+   "es": "ABC afirma que la orden de clausura incluye el secuestro de bienes; un reporte anterior decía que fue rechazado.",
+   "refs": [
+    "bot:event:0316"
+   ]
+  },
+  {
+   "en": "Deputies fall short of two-thirds to take up a call to remove Seprelad's head.",
+   "es": "Diputados no alcanza los dos tercios para tratar la destitución de la titular de la Seprelad.",
+   "refs": [
+    "bot:event:0318"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-99 not delivered: on 16 Dec the Senate granted the constitutional agreement for military promotions (Message 449), which per Radio 780 AM includes Gen. Alcides Lovera's promotion (28 for, 3 against, 7 abstentions); Ñandutí describes it as confirmation as Army commander. Only X posts so far; deliver when an article or the Senate vote sheet is located.",
+  "C-LEG-97: Radio 780 AM (X) reports an indagatoria summons for Col. Casco on 22 Dec 08:00, conflicting with reports of witness status; awaiting MP confirmation."
+ ]
+}
