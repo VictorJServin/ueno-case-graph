@@ -1,0 +1,139 @@
+{
+ "generated_at": "2026-12-15T18:50:13.041049-08:00",
+ "dossier_version": "v8.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-15_1850.json",
+ "previous_run": "2026-12-15_1245",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-15-promulgan-ley-adelanta-venta-activos-ueno",
+   "src:abc-2026-12-15-bcp-habilita-plataforma-consulta-ahorristas",
+   "src:uh-2026-12-15-cinco-directivos-medidas-alternativas",
+   "src:uh-2026-12-15-inhibicion-general-cuatro-empresas",
+   "src:uh-2026-12-15-juez-autoriza-cerrar-locales-grupo-vazquez",
+   "src:uh-2026-12-15-reemplazan-julio-vera-annp"
+  ],
+  "events": [
+   "bot:event:0307",
+   "bot:event:0308",
+   "bot:event:0309",
+   "bot:event:0310",
+   "bot:event:0311",
+   "bot:event:0312"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-86": [
+   "bot:event:0307"
+  ],
+  "C-COL-87": [
+   "bot:event:0308"
+  ],
+  "C-LEG-94": [
+   "bot:event:0309"
+  ],
+  "C-LEG-95": [
+   "bot:event:0310"
+  ],
+  "C-LEG-96": [
+   "bot:event:0311"
+  ],
+  "C-PUB-65": [
+   "bot:event:0312"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-92",
+   "reason": "Senate hearing now has articles, but content is officers' mutual accusations against uncharged named people — flagged in needs_human"
+  },
+  {
+   "claim": "C-LEG-97",
+   "reason": "rests only on broadcasters' X posts quoting lawyers; no MP confirmation"
+  },
+  {
+   "claim": "C-PEN-71",
+   "reason": "politician's opinion and own account; no development"
+  },
+  {
+   "claim": "C-LEG-89",
+   "reason": "extra sources; minor detail (planned trip)"
+  },
+  {
+   "claim": "C-LEG-85",
+   "reason": "resolved; delivered as E_MEAS"
+  },
+  {
+   "claim": "C-COL-81",
+   "reason": "promulgation delivered as E_LAW"
+  },
+  {
+   "claim": "C-COL-83",
+   "reason": "only extra source; delivered as E_PLAT"
+  },
+  {
+   "claim": "C-MUN-66",
+   "reason": "no development (municipal site and X flood-only)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Law 7756/2026 promulgated: up to 180 days (extendable) to sell ueno's remaining assets before bankruptcy.",
+   "es": "Promulgada la Ley 7756/2026: hasta 180 días (prorrogables) para vender los activos restantes de ueno antes de la quiebra.",
+   "refs": [
+    "bot:event:0307"
+   ]
+  },
+  {
+   "en": "Central Bank lookup lets depositors see which entity received their ueno deposits.",
+   "es": "La consulta del Banco Central permite a los ahorristas saber qué entidad recibió sus depósitos de ueno.",
+   "refs": [
+    "bot:event:0308"
+   ]
+  },
+  {
+   "en": "Two more executives of ueno-linked firms get alternatives to pre-trial detention.",
+   "es": "Otros dos directivos de firmas vinculadas a ueno obtienen medidas alternativas a la prisión preventiva.",
+   "refs": [
+    "bot:event:0309"
+   ]
+  },
+  {
+   "en": "Asset inhibition and account freeze for four firms of the ueno circuit; new 10-day closure of group offices.",
+   "es": "Inhibición de bienes e inmovilización de cuentas de cuatro firmas del circuito ueno; nuevo cierre de 10 días de oficinas del grupo.",
+   "refs": [
+    "bot:event:0310",
+    "bot:event:0311"
+   ]
+  },
+  {
+   "en": "Ports authority head replaced amid reports on ueno's financing of port works.",
+   "es": "Reemplazan al titular de Puertos en medio de informes sobre el financiamiento de ueno a obras portuarias.",
+   "refs": [
+    "bot:event:0312"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Law 7756/2026: special asset-sale stage before bankruptcy; proceeds paid by priority starting with labour credits.",
+   "es": "Ley 7756/2026: etapa especial de venta de activos antes de la quiebra; lo recaudado se paga por prelación empezando por créditos laborales.",
+   "refs": [
+    "bot:event:0307"
+   ]
+  },
+  {
+   "en": "Depositor lookup platform live at the Central Bank.",
+   "es": "Plataforma de consulta para ahorristas habilitada en el Banco Central.",
+   "refs": [
+    "bot:event:0308"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-LEG-92 not delivered: full articles (Última Hora, La Nación, ABC, 15 Dec) on the Senate committee hearing — Gen. Oviedo says he only relayed a request from Peña's security chief and questions Col. Casco's motives; Gen. Lovera says he never knew of the polygraph and contradicts Casco. These are mutual accusations among uncharged named officers; decide whether a neutral 'hearing held' row is wanted.",
+  "C-LEG-97 not delivered: Casco's witness hearing (17 Dec) and officers' indagatoria (22 Dec) reported only via lawyers quoted on X.",
+  "C-COL-86 wording conflict: ABC lists the second payment tier as privileged obligations (pension funds); La Nación (14 Dec) says privileged obligations including deposits. Gaceta Oficial text not located."
+ ]
+}
