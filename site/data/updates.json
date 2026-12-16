@@ -1,5 +1,108 @@
 [
  {
+  "executed_at": "2026-12-15T13:14:06-08:00",
+  "run": "2026-12-15_1245",
+  "data_to": "2026-12-15",
+  "input": {
+   "en": "Monitoring dossier v7.9, generated 15 Dec 2026 12:45 PT",
+   "es": "Dossier de monitoreo v7.9, generado el 15 Dec 2026 12:45 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "Four prosecutors on the ueno/Peña cases testified they faced no interference from the former Attorney General.",
+    "es": "Cuatro fiscales de los casos ueno/Peña declararon que no sufrieron injerencias del ex fiscal general.",
+    "refs": [
+     "bot:event:0303"
+    ]
+   },
+   {
+    "en": "The Attorney General said the order of the ueno raids is under review; prosecutors call it a strategic choice.",
+    "es": "La fiscala general dijo que se revisa el orden de los allanamientos de ueno; los fiscales lo atribuyen a una decisión estratégica.",
+    "refs": [
+     "bot:event:0304"
+    ]
+   },
+   {
+    "en": "95% of eligible Grupo Vázquez ex-workers (3,404) have registered for the labour-credit advance.",
+    "es": "El 95 % de los extrabajadores habilitados del Grupo Vázquez (3.404) se inscribió para el anticipo laboral.",
+    "refs": [
+     "bot:event:0305"
+    ]
+   },
+   {
+    "en": "Cadiem fund investors say the securities regulator will demand a repayment calendar.",
+    "es": "Los partícipes de fondos de Cadiem dicen que la Superintendencia de Valores exigirá un calendario de devolución.",
+    "refs": [
+     "bot:event:0306"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-15T13:14:06-08:00",
+  "run": "2026-12-15_0647",
+  "data_to": "2026-12-15",
+  "input": {
+   "en": "Monitoring dossier v7.8, generated 15 Dec 2026 06:47 PT",
+   "es": "Dossier de monitoreo v7.8, generado el 15 Dec 2026 06:47 PT"
+  },
+  "counts": {
+   "events": 5,
+   "figures": 0,
+   "sources": 5
+  },
+  "items": [
+   {
+    "en": "A judge blocked a ueno aircraft and sent an attempted 30 October transfer to Grupo Vázquez to prosecutors.",
+    "es": "Un juez bloqueó una aeronave de ueno y remitió a la Fiscalía un intento de transferencia al Grupo Vázquez del 30 de octubre.",
+    "refs": [
+     "bot:event:0298"
+    ]
+   },
+   {
+    "en": "The Labour Ministry added eight ueno-linked companies to the workers' advance scheme (33 in total).",
+    "es": "El Ministerio de Trabajo sumó ocho empresas vinculadas a ueno al régimen de anticipo laboral (33 en total).",
+    "refs": [
+     "bot:event:0300"
+    ]
+   },
+   {
+    "en": "Court orders 419–421 set the measures for three co-defendants, including one house arrest.",
+    "es": "Los A.I. 419 a 421 fijaron las medidas de tres coimputados, entre ellas un arresto domiciliario.",
+    "refs": [
+     "bot:event:0299"
+    ]
+   },
+   {
+    "en": "President Alliana asked the Senate to review military promotions after the polygraph reports.",
+    "es": "El presidente Alliana pidió al Senado revisar ascensos militares tras las denuncias del polígrafo.",
+    "refs": [
+     "bot:event:0301"
+    ]
+   },
+   {
+    "en": "The Attorney General said prosecutors may widen the obstruction inquiry tied to the 'sobres del poder' case.",
+    "es": "La fiscala general dijo que la Fiscalía podría ampliar la investigación por frustración de la persecución penal ligada a «sobres del poder».",
+    "refs": [
+     "bot:event:0302"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 4 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 4 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-14T19:14:24-08:00",
   "run": "2026-12-14_1845",
   "data_to": "2026-12-14",
