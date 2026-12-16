@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -671,6 +671,28 @@
    },
    "refs": [
     "bot:event:0295"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "s": "done",
+   "t": {
+    "en": "ABC Color: Law 7756/2026 was promulgated on 15 Dec. Once the transfer of assets and liabilities ends, a special stage of 180 calendar days, extendable once for the same period by a reasoned BCP resolution, opens to sell ueno's remaining assets before the file goes to the bankruptcy judge; a liquidator appointed by the BCP and supervised by the Superintendency of Banks runs it, and new lawsuits, attachments or precautionary measures against the assets are barred meanwhile. Proceeds are paid in order of priority, starting with labour credits; shareholders, directors, managers and related persons are excluded. A Treasury bond of about G. 300 billion to cover the guarantee fund's loss was dropped from the final text. Another outlet describes the priority tiers in different words",
+    "es": "ABC Color: la Ley 7756/2026 fue promulgada el 15 dic. Al concluir la transferencia de activos y pasivos se abre una etapa especial de 180 días corridos, prorrogable una vez por el mismo periodo mediante resolución fundada del BCP, para vender los activos restantes de ueno antes de remitir el expediente al juez de quiebras; la conduce un liquidador designado por el BCP y supervisado por la Superintendencia de Bancos, y entretanto se prohíben nuevos juicios, embargos o medidas cautelares sobre los activos. Lo recaudado se paga según un orden de prelación que empieza por los créditos laborales; quedan excluidos accionistas, directores, gerentes y personas vinculadas. La emisión de bonos del Tesoro por unos G. 300.000 millones para cubrir la pérdida del fondo de garantía fue excluida del texto final. Otro medio describe los niveles de prelación con otras palabras"
+   },
+   "refs": [
+    "bot:event:0307"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "s": "done",
+   "t": {
+    "en": "ABC Color: on 15 Dec the BCP enabled a digital platform where ueno depositors and unit-holders of ueno's fund manager can check which financial entity received their deposits under the transfer of assets and liabilities. Data will be added as later phases advance, so clients not yet listed should check again later; clients were warned not to share passwords, PINs or verification codes",
+    "es": "ABC Color: el 15 dic el BCP habilitó una plataforma digital para que los ahorristas de ueno y los cuotapartistas de su administradora de fondos verifiquen qué entidad financiera recibió sus depósitos en el marco de la transferencia de activos y pasivos. Los datos se irán incorporando a medida que avancen las siguientes fases, por lo que quienes aún no figuren deben volver a consultar; se advirtió no compartir contraseñas, PIN ni códigos de verificación"
+   },
+   "refs": [
+    "bot:event:0308"
    ]
   },
   {

@@ -1,5 +1,61 @@
 [
  {
+  "executed_at": "2026-12-15T19:13:59-08:00",
+  "run": "2026-12-15_1850",
+  "data_to": "2026-12-15",
+  "input": {
+   "en": "Monitoring dossier v8.0, generated 15 Dec 2026 18:50 PT",
+   "es": "Dossier de monitoreo v8.0, generado el 15 Dec 2026 18:50 PT"
+  },
+  "counts": {
+   "events": 6,
+   "figures": 0,
+   "sources": 6
+  },
+  "items": [
+   {
+    "en": "Law 7756/2026 promulgated: up to 180 days (extendable) to sell ueno's remaining assets before bankruptcy.",
+    "es": "Promulgada la Ley 7756/2026: hasta 180 días (prorrogables) para vender los activos restantes de ueno antes de la quiebra.",
+    "refs": [
+     "bot:event:0307"
+    ]
+   },
+   {
+    "en": "Central Bank lookup lets depositors see which entity received their ueno deposits.",
+    "es": "La consulta del Banco Central permite a los ahorristas saber qué entidad recibió sus depósitos de ueno.",
+    "refs": [
+     "bot:event:0308"
+    ]
+   },
+   {
+    "en": "Two more executives of ueno-linked firms get alternatives to pre-trial detention.",
+    "es": "Otros dos directivos de firmas vinculadas a ueno obtienen medidas alternativas a la prisión preventiva.",
+    "refs": [
+     "bot:event:0309"
+    ]
+   },
+   {
+    "en": "Asset inhibition and account freeze for four firms of the ueno circuit; new 10-day closure of group offices.",
+    "es": "Inhibición de bienes e inmovilización de cuentas de cuatro firmas del circuito ueno; nuevo cierre de 10 días de oficinas del grupo.",
+    "refs": [
+     "bot:event:0310",
+     "bot:event:0311"
+    ]
+   },
+   {
+    "en": "Ports authority head replaced amid reports on ueno's financing of port works.",
+    "es": "Reemplazan al titular de Puertos en medio de informes sobre el financiamiento de ueno a obras portuarias.",
+    "refs": [
+     "bot:event:0312"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-15T13:14:06-08:00",
   "run": "2026-12-15_1245",
   "data_to": "2026-12-15",
