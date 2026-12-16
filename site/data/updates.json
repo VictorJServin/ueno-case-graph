@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-16T07:13:55-08:00",
+  "run": "2026-12-16_0645",
+  "data_to": "2026-12-16",
+  "input": {
+   "en": "Monitoring dossier v8.1, generated 16 Dec 2026 06:45 PT",
+   "es": "Dossier de monitoreo v8.1, generado el 16 Dec 2026 06:45 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "Judge freezes 20 properties, 14 vehicles and a boat linked to Grupo Vázquez.",
+    "es": "El juez inmoviliza 20 inmuebles, 14 vehículos y una embarcación vinculados al Grupo Vázquez.",
+    "refs": [
+     "bot:event:0313"
+    ]
+   },
+   {
+    "en": "Property embargoes of up to 1.5 billion guaraníes guarantee two executives' alternative measures.",
+    "es": "Embargos de inmuebles de hasta 1.500 millones de guaraníes garantizan las medidas alternativas de dos directivos.",
+    "refs": [
+     "bot:event:0314"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-15T19:13:59-08:00",
   "run": "2026-12-15_1850",
   "data_to": "2026-12-15",
