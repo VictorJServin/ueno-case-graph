@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-17T06:44:52.064450-08:00",
+ "dossier_version": "v8.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-17_0644.json",
+ "previous_run": "2026-12-16_1848",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-17-caso-ueno-traslado-penitenciarias-bcp",
+   "src:uh-2026-12-17-fiscalia-cita-coronel-casco-dos-causas",
+   "src:hoy-2026-12-17-bcp-explica-ley-recuperar-fondos-ueno"
+  ],
+  "events": [
+   "bot:event:0323",
+   "bot:event:0324",
+   "bot:event:0325"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-101": [
+   "bot:event:0323"
+  ],
+  "C-LEG-97": [
+   "bot:event:0324"
+  ],
+  "C-COL-90": [
+   "bot:event:0325"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-113",
+   "reason": "single-outlet investigative allegation (Última Hora) against named persons, no other outlet or official confirmation — Low under delivery policy; flagged in needs_human"
+  },
+  {
+   "claim": "C-IPS-33",
+   "reason": "prosecutor's remarks and councillors' names reported only in a radio X post — social-only"
+  },
+  {
+   "claim": "C-OTH-114",
+   "reason": "workers' suit: article page returns 403 to the fetcher (cannot open/quote); otherwise only a radio X post"
+  },
+  {
+   "claim": "C-PUB-67",
+   "reason": "DNCP head's remarks reported only in radio X posts — social-only, self-interested statement"
+  },
+  {
+   "claim": "C-PEN-74",
+   "reason": "detention-routine details (no legal development); personal and family details excluded by editorial rule 2"
+  },
+  {
+   "claim": "C-MUN-70",
+   "reason": "no-development summary"
+  },
+  {
+   "claim": "C-LEG-60",
+   "reason": "pointer to C-LEG-101 only"
+  },
+  {
+   "claim": "C-COL-88",
+   "reason": "only extra sources restating figures already delivered"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge orders ex-central bank president Carvallo and ex-superintendent Insfrán moved to prisons.",
+   "es": "El juez ordena trasladar a penitenciarías al expresidente del BCP Carvallo y al exsuperintendente Insfrán.",
+   "refs": [
+    "bot:event:0323"
+   ]
+  },
+  {
+   "en": "Colonel in the polygraph case summoned as witness (17 Dec) and, in a separate case, as investigated person (22 Dec).",
+   "es": "El coronel del caso del polígrafo, citado como testigo (17 dic) y, en otra causa, como investigado (22 dic).",
+   "refs": [
+    "bot:event:0324"
+   ]
+  },
+  {
+   "en": "Central bank: Law 7756 special stage for ueno not yet started; liquidator to be named after regulation.",
+   "es": "BCP: la etapa especial de la Ley 7756 para ueno aún no comenzó; se designará un liquidador tras la reglamentación.",
+   "refs": [
+    "bot:event:0325"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-OTH-113: Última Hora (17 Dec) reports, from presidential visit records, that then-MITIC minister Gustavo Villate had an audience with then-President Peña on 8 Jul 2025, the day his wife's firm sold E-Services SRL to itti's CEO; single-outlet investigation, no MP action — not delivered.",
+  "C-LEG-96 (carried from 2026-12-16_1848): A.I. 424 correction of bot:event:0316 still only on X (Cuarto Poder); La Tribuna (17 Dec) restates the closure but not the seizure ruling — still not delivered."
+ ]
+}
