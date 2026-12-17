@@ -1,0 +1,109 @@
+{
+ "generated_at": "2026-12-16T18:48:53.313571-08:00",
+ "dossier_version": "v8.3",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-16_1848.json",
+ "previous_run": "2026-12-16_1240",
+ "rows_added": {
+  "sources": [
+   "src:uh-2026-12-16-senado-concede-ascenso-lovera",
+   "src:abc-2026-12-16-caso-pena-fiscalia-detalla-estado-avances",
+   "src:elnacional-2026-12-16-sobres-poder-fiscalia-convoca-casco",
+   "src:abc-2026-12-16-bcp-habilita-a-medias-plataforma-ueno"
+  ],
+  "events": [
+   "bot:event:0319",
+   "bot:event:0320",
+   "bot:event:0321",
+   "bot:event:0322"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-99": [
+   "bot:event:0319"
+  ],
+  "C-PEN-73": [
+   "bot:event:0320"
+  ],
+  "C-LEG-97": [
+   "bot:event:0321"
+  ],
+  "C-COL-89": [
+   "bot:event:0322"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-96",
+   "reason": "clarifying order A.I. 424 (seizure rejected) reported only in a Cuarto Poder X post; no article or court publication — social-only; flagged in needs_human"
+  },
+  {
+   "claim": "C-LEG-100",
+   "reason": "complainant's lawyer's on-air allegations against named persons, relayed only in X posts — social-only and unverified accusations"
+  },
+  {
+   "claim": "C-IPS-32",
+   "reason": "IPS legal director's remark reported only in an X clip (Unicanal)"
+  },
+  {
+   "claim": "C-PUB-66",
+   "reason": "anonymous filing against a named official reported by one outlet (Canal-E) plus a radio X post — single-source, unverified accusations; flagged in needs_human"
+  },
+  {
+   "claim": "C-OTH-112",
+   "reason": "lawyer's own social-media announcement; no filing located"
+  },
+  {
+   "claim": "C-MUN-68",
+   "reason": "only the mayor's own X post added (social source)"
+  },
+  {
+   "claim": "C-MUN-69",
+   "reason": "no-development summary"
+  },
+  {
+   "claim": "C-LEG-95",
+   "reason": "only an extra source (ADN Digital) consistent with bot:event:0315"
+  },
+  {
+   "claim": "C-LEG-98",
+   "reason": "only an extra source (La Nación) adding property-list detail to bot:event:0313"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Prosecutor details the Peña case stage and a legal-assistance request to Luxembourg.",
+   "es": "El fiscal detalla la etapa de la causa Peña y un pedido de asistencia jurídica a Luxemburgo.",
+   "refs": [
+    "bot:event:0320"
+   ]
+  },
+  {
+   "en": "Senate approves military promotions including General Lovera, 28 votes to 3.",
+   "es": "El Senado aprueba ascensos militares que incluyen al general Lovera, por 28 votos contra 3.",
+   "refs": [
+    "bot:event:0319"
+   ]
+  },
+  {
+   "en": "Attorney General orders the colonel in the polygraph case to be summoned.",
+   "es": "La fiscal general ordena convocar al coronel del caso del polígrafo.",
+   "refs": [
+    "bot:event:0321"
+   ]
+  },
+  {
+   "en": "Central bank lookup platform works only partly; about 1,600 savers pending per ABC.",
+   "es": "La plataforma del BCP funciona a medias; unos 1.600 ahorristas pendientes según ABC.",
+   "refs": [
+    "bot:event:0322"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-96: Cuarto Poder (X post, 16 Dec) reports a clarifying order A.I. 424 dated 15 Dec: an editing error appended an earlier draft's operative text to A.I. 423; the seizure of goods was rejected (Senabico inventory only). This would correct bot:event:0316 (ABC: seizure granted). Deliver when an article or court publication is located.",
+  "C-PUB-66: Canal-E reports an anonymous filing to the Contraloría questioning Petropar president William Wilka's asset declarations and the Petropar–ueno agreement; single outlet, anonymous source, no response from Wilka — not delivered."
+ ]
+}

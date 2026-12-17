@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-17T12:39:22.581225-08:00",
+ "dossier_version": "v8.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-17_1239.json",
+ "previous_run": "2026-12-17_0644",
+ "rows_added": {
+  "sources": [
+   "src:uh-2026-12-17-agujero-ueno-12-7-billones",
+   "src:1000noticias-2026-12-17-hermano-miguel-vazquez-arresto-domiciliario",
+   "src:observador-2026-12-17-tribunal-rechaza-aclaratoria-aldo-rodriguez",
+   "src:1000noticias-2026-12-17-casco-orden-poligrafo-superiores",
+   "src:lanacion-2026-12-17-ejecutivo-ahorristas-mesa-recuperacion",
+   "src:abc-2026-12-17-senado-informes-datos-biometricos"
+  ],
+  "events": [
+   "bot:event:0326",
+   "bot:event:0327",
+   "bot:event:0328",
+   "bot:event:0329",
+   "bot:event:0330",
+   "bot:event:0331"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-91": [
+   "bot:event:0326"
+  ],
+  "C-LEG-102": [
+   "bot:event:0327"
+  ],
+  "C-LEG-104": [
+   "bot:event:0328"
+  ],
+  "C-LEG-97": [
+   "bot:event:0329"
+  ],
+  "C-COL-92": [
+   "bot:event:0330"
+  ],
+  "C-OTH-115": [
+   "bot:event:0331"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-103",
+   "reason": "release of three defendants reported only in a radio X post (Ñandutí) — social-only; no article or resolution located"
+  },
+  {
+   "claim": "C-PEN-73",
+   "reason": "update rests only on a TV station's X post — social-only"
+  },
+  {
+   "claim": "C-IPS-33",
+   "reason": "update rests only on a radio X post compilation — social-only"
+  },
+  {
+   "claim": "C-COL-90",
+   "reason": "only extra sources restating the BCP text already delivered (bot:event:0325)"
+  },
+  {
+   "claim": "C-COL-55",
+   "reason": "pointer to C-COL-91 only"
+  },
+  {
+   "claim": "C-MUN-71",
+   "reason": "no-development summary"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Central bank report puts ueno's deficit at about G. 12.7 trillion after asset evaluation.",
+   "es": "Un informe del BCP sitúa el déficit de ueno en unos G. 12,7 billones tras la evaluación de activos.",
+   "refs": [
+    "bot:event:0326"
+   ]
+  },
+  {
+   "en": "House arrest without ankle monitor and G. 1,500 million bond for Guillermo Vázquez.",
+   "es": "Arresto domiciliario sin tobillera y caución de G. 1.500 millones para Guillermo Vázquez.",
+   "refs": [
+    "bot:event:0327"
+   ]
+  },
+  {
+   "en": "Prosecutors confirm the polygraph-case colonel testified as a witness.",
+   "es": "La Fiscalía confirma que el coronel del caso del polígrafo declaró como testigo.",
+   "refs": [
+    "bot:event:0329"
+   ]
+  },
+  {
+   "en": "Appeals court rejects Aldo Rodríguez's clarification request; detention stays.",
+   "es": "El tribunal rechaza la aclaratoria de Aldo Rodríguez; sigue en prisión preventiva.",
+   "refs": [
+    "bot:event:0328"
+   ]
+  },
+  {
+   "en": "Vice-President sets up a follow-up table with large ueno depositors.",
+   "es": "El vicepresidente instala una mesa de seguimiento con grandes ahorristas de ueno.",
+   "refs": [
+    "bot:event:0330"
+   ]
+  },
+  {
+   "en": "Senate requests reports on ueno/ITTI biometric data.",
+   "es": "El Senado pide informes sobre datos biométricos de ueno/ITTI.",
+   "refs": [
+    "bot:event:0331"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-103: Ñandutí (X, 17 Dec) reports judge Estigarribia freed Diego Gómez Arce, André Gayol Pires and Luis Fernando Ríos on G. 1,500M bonds; no article or resolution located — not delivered.",
+  "C-OTH-113 (carried from 2026-12-17_0644): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction of bot:event:0316 still only on X (Cuarto Poder) — still not delivered."
+ ]
+}
