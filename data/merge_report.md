@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 313 | 0 |
+| bot.events.jsonl | 317 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 319 | 0 |
+| bot.sources.jsonl | 322 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -83,7 +83,7 @@ Every correction could be applied.
 - `org:wepa` -> `org:redisa` (applied): Press and Solventa give Wepa as the brand of Red Digital S.A. (REDISA); Rey says WEPA ran the former Visión Banco branches. Caveat: ABC (12 Oct) pairs the brands the other way round ("Redipro (Wepa)"); medium confidence.
 - `org:bankitti` -> `org:itti` (applied): "Bankitti" is ITTI's banking-software product/brand (press:fact:0218 files Bankitti metrics under org:itti); the record says L. F. Ríos is an "employee" at Bankitti. Medium confidence; if kept separate, add a brand_of link.
 
-- alias in force: `auth:diputados` -> `auth:camara-de-diputados` (10 references rewritten)
+- alias in force: `auth:diputados` -> `auth:camara-de-diputados` (11 references rewritten)
 - alias in force: `org:bankitti` -> `org:itti` (3 references rewritten)
 - alias in force: `org:credicentro` -> `org:ueno-holding` (3 references rewritten)
 - alias in force: `org:muv` -> `org:click-sa-muv` (2 references rewritten)
@@ -438,6 +438,7 @@ None.
 - src:abc-2026-12-15-bcp-habilita-plataforma-consulta-ahorristas: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:abc-2026-12-15-juez-dicta-arresto-libertad-tres-imputados: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:abc-2026-12-15-promulgan-ley-adelanta-venta-activos-ueno: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:abc-2026-12-16-juez-dispone-clausura-locales-medidas-bienes: source date 2026-12-16 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -534,6 +535,7 @@ None.
 - src:hoy-2026-12-14-mengual-dejo-hendy: source date 2026-12-14 is after the 2026-11-20 cutoff
 - src:hoy-2026-12-15-95-extrabajadores-grupo-vazquez-anticipo: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:hoy-2026-12-15-fiscalia-revisa-nuevas-pistas-sobres: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:hoy-2026-12-16-caso-pena-fiscalia-no-descarta-nuevas-imputaciones: source date 2026-12-16 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-afd-ips: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-itaipu-bancos: source date 2026-11-21 is after the 2026-11-20 cutoff
 - src:lanacion-2026-11-21-schreiner: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -619,6 +621,7 @@ None.
 - src:rdn-2026-12-03-diputada-datos-biometricos-ueno: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:rdn-2026-12-03-ejecutivo-pide-emitir-bonos-fgd: source date 2026-12-03 is after the 2026-11-20 cutoff
 - src:rdn-2026-12-03-juez-autoriza-aire-heladera-pena: source date 2026-12-03 is after the 2026-11-20 cutoff
+- src:rdn-2026-12-16-diputados-frenan-destitucion-alcaraz-aguero: source date 2026-12-16 is after the 2026-11-20 cutoff
 - src:senado-2026-11-23-unificar: source date 2026-11-23 is after the 2026-11-20 cutoff
 - src:senado-2026-11-30-aconsejan-anticipo: source date 2026-11-30 is after the 2026-11-20 cutoff
 - src:senado-2026-11-30-sesion-extraordinaria: source date 2026-11-30 is after the 2026-11-20 cutoff
@@ -1022,6 +1025,10 @@ None.
 - bot:event:0312: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0313: date 2026-12-16 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0314: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0315: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0316: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0317: date 2026-12-16 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0318: date 2026-12-15 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
