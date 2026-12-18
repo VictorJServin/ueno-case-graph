@@ -1,5 +1,94 @@
 [
  {
+  "executed_at": "2026-12-18T07:09:04-08:00",
+  "run": "2026-12-18_0647",
+  "data_to": "2026-12-18",
+  "input": {
+   "en": "Monitoring dossier v8.7, generated 18 Dec 2026 06:47 PT",
+   "es": "Dossier de monitoreo v8.7, generado el 18 Dec 2026 06:47 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "Ueno depositors give the central bank 24 hours to answer in writing on the asset tenders and repayment dates.",
+    "es": "Ahorristas de ueno emplazan al Banco Central a responder por escrito en 24 horas sobre las licitaciones y los plazos de devolución.",
+    "refs": [
+     "bot:event:0336"
+    ]
+   },
+   {
+    "en": "Senator asks Congress to convene the central bank and the securities regulator over Cadiem mutual-fund investors.",
+    "es": "Senador pide al Congreso convocar al Banco Central y a la Superintendencia de Valores por los inversionistas de Cadiem.",
+    "refs": [
+     "bot:event:0337"
+    ]
+   },
+   {
+    "en": "Labour Ministry says Dobrestec (GSR Security) is not among the companies linked to ueno for the workers' severance advance.",
+    "es": "El Ministerio de Trabajo aclara que Dobrestec (GSR Security) no está entre las empresas vinculadas a ueno para el anticipo laboral.",
+    "refs": [
+     "bot:event:0338"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-18T07:09:04-08:00",
+  "run": "2026-12-17_1837",
+  "data_to": "2026-12-17",
+  "input": {
+   "en": "Monitoring dossier v8.6, generated 17 Dec 2026 18:37 PT",
+   "es": "Dossier de monitoreo v8.6, generado el 17 Dec 2026 18:37 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "Judge grants freedom with G. 1,500 million bonds to three defendants linked to Grupo Vázquez companies.",
+    "es": "El juez otorga libertad ambulatoria con cauciones de G. 1.500 millones a tres imputados vinculados a empresas del Grupo Vázquez.",
+    "refs": [
+     "bot:event:0332"
+    ]
+   },
+   {
+    "en": "Police stop ueno depositors' protest from reaching the presidential residence.",
+    "es": "La Policía impide que una manifestación de ahorristas de ueno llegue hasta la residencia presidencial.",
+    "refs": [
+     "bot:event:0333"
+    ]
+   },
+   {
+    "en": "Central bank says ueno's G. 12.7 trillion deficit is not necessarily a final loss.",
+    "es": "El BCP señala que el déficit de G. 12,7 billones de ueno no es necesariamente una pérdida definitiva.",
+    "refs": [
+     "bot:event:0334"
+    ]
+   },
+   {
+    "en": "Colonel says the former technology minister asked him for the polygraph computers and he declined.",
+    "es": "El coronel dice que el exministro de tecnología le pidió las computadoras del polígrafo y que se negó.",
+    "refs": [
+     "bot:event:0335"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-17T13:14:41-08:00",
   "run": "2026-12-17_1239",
   "data_to": "2026-12-17",
