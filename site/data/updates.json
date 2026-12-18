@@ -1,5 +1,156 @@
 [
  {
+  "executed_at": "2026-12-17T13:14:41-08:00",
+  "run": "2026-12-17_1239",
+  "data_to": "2026-12-17",
+  "input": {
+   "en": "Monitoring dossier v8.5, generated 17 Dec 2026 12:39 PT",
+   "es": "Dossier de monitoreo v8.5, generado el 17 Dec 2026 12:39 PT"
+  },
+  "counts": {
+   "events": 6,
+   "figures": 0,
+   "sources": 6
+  },
+  "items": [
+   {
+    "en": "Central bank report puts ueno's deficit at about G. 12.7 trillion after asset evaluation.",
+    "es": "Un informe del BCP sitúa el déficit de ueno en unos G. 12,7 billones tras la evaluación de activos.",
+    "refs": [
+     "bot:event:0326"
+    ]
+   },
+   {
+    "en": "House arrest without ankle monitor and G. 1,500 million bond for Guillermo Vázquez.",
+    "es": "Arresto domiciliario sin tobillera y caución de G. 1.500 millones para Guillermo Vázquez.",
+    "refs": [
+     "bot:event:0327"
+    ]
+   },
+   {
+    "en": "Prosecutors confirm the polygraph-case colonel testified as a witness.",
+    "es": "La Fiscalía confirma que el coronel del caso del polígrafo declaró como testigo.",
+    "refs": [
+     "bot:event:0329"
+    ]
+   },
+   {
+    "en": "Appeals court rejects Aldo Rodríguez's clarification request; detention stays.",
+    "es": "El tribunal rechaza la aclaratoria de Aldo Rodríguez; sigue en prisión preventiva.",
+    "refs": [
+     "bot:event:0328"
+    ]
+   },
+   {
+    "en": "Vice-President sets up a follow-up table with large ueno depositors.",
+    "es": "El vicepresidente instala una mesa de seguimiento con grandes ahorristas de ueno.",
+    "refs": [
+     "bot:event:0330"
+    ]
+   },
+   {
+    "en": "Senate requests reports on ueno/ITTI biometric data.",
+    "es": "El Senado pide informes sobre datos biométricos de ueno/ITTI.",
+    "refs": [
+     "bot:event:0331"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-17T13:14:41-08:00",
+  "run": "2026-12-17_0644",
+  "data_to": "2026-12-17",
+  "input": {
+   "en": "Monitoring dossier v8.4, generated 17 Dec 2026 06:44 PT",
+   "es": "Dossier de monitoreo v8.4, generado el 17 Dec 2026 06:44 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "Judge orders ex-central bank president Carvallo and ex-superintendent Insfrán moved to prisons.",
+    "es": "El juez ordena trasladar a penitenciarías al expresidente del BCP Carvallo y al exsuperintendente Insfrán.",
+    "refs": [
+     "bot:event:0323"
+    ]
+   },
+   {
+    "en": "Colonel in the polygraph case summoned as witness (17 Dec) and, in a separate case, as investigated person (22 Dec).",
+    "es": "El coronel del caso del polígrafo, citado como testigo (17 dic) y, en otra causa, como investigado (22 dic).",
+    "refs": [
+     "bot:event:0324"
+    ]
+   },
+   {
+    "en": "Central bank: Law 7756 special stage for ueno not yet started; liquidator to be named after regulation.",
+    "es": "BCP: la etapa especial de la Ley 7756 para ueno aún no comenzó; se designará un liquidador tras la reglamentación.",
+    "refs": [
+     "bot:event:0325"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
+  "executed_at": "2026-12-17T13:14:41-08:00",
+  "run": "2026-12-16_1848",
+  "data_to": "2026-12-16",
+  "input": {
+   "en": "Monitoring dossier v8.3, generated 16 Dec 2026 18:48 PT",
+   "es": "Dossier de monitoreo v8.3, generado el 16 Dec 2026 18:48 PT"
+  },
+  "counts": {
+   "events": 4,
+   "figures": 0,
+   "sources": 4
+  },
+  "items": [
+   {
+    "en": "Prosecutor details the Peña case stage and a legal-assistance request to Luxembourg.",
+    "es": "El fiscal detalla la etapa de la causa Peña y un pedido de asistencia jurídica a Luxemburgo.",
+    "refs": [
+     "bot:event:0320"
+    ]
+   },
+   {
+    "en": "Senate approves military promotions including General Lovera, 28 votes to 3.",
+    "es": "El Senado aprueba ascensos militares que incluyen al general Lovera, por 28 votos contra 3.",
+    "refs": [
+     "bot:event:0319"
+    ]
+   },
+   {
+    "en": "Attorney General orders the colonel in the polygraph case to be summoned.",
+    "es": "La fiscal general ordena convocar al coronel del caso del polígrafo.",
+    "refs": [
+     "bot:event:0321"
+    ]
+   },
+   {
+    "en": "Central bank lookup platform works only partly; about 1,600 savers pending per ABC.",
+    "es": "La plataforma del BCP funciona a medias; unos 1.600 ahorristas pendientes según ABC.",
+    "refs": [
+     "bot:event:0322"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 2 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 2 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-16T13:14:04-08:00",
   "run": "2026-12-16_1240",
   "data_to": "2026-12-16",
