@@ -1,0 +1,82 @@
+{
+ "generated_at": "2026-12-18T06:47:11.859896-08:00",
+ "dossier_version": "v8.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-18_0647.json",
+ "previous_run": "2026-12-17_1837",
+ "rows_added": {
+  "sources": [
+   "src:hoy-2026-12-18-ahorristas-emplazan-bcp",
+   "src:abc-2026-12-18-senado-bcp-siv-cadiem",
+   "src:abc-2026-12-18-gsr-security-mtess-no-vinculada"
+  ],
+  "events": [
+   "bot:event:0336",
+   "bot:event:0337",
+   "bot:event:0338"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-94": [
+   "bot:event:0336"
+  ],
+  "C-COL-95": [
+   "bot:event:0337"
+  ],
+  "C-OTH-105": [
+   "bot:event:0338"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-102",
+   "reason": "extra sources only (El Observador, El Nacional, Hoy) — no material change"
+  },
+  {
+   "claim": "C-COL-91",
+   "reason": "extra sources only (La Nación print, La Tribuna repeats) — no material change"
+  },
+  {
+   "claim": "C-LEG-97",
+   "reason": "witness's further appearance and opinions; no new development"
+  },
+  {
+   "claim": "C-LEG-24",
+   "reason": "covered by the C-OTH-105 row (MTESS clarification)"
+  },
+  {
+   "claim": "C-MUN-73",
+   "reason": "no development (Asunción)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Ueno depositors give the central bank 24 hours to answer in writing on the asset tenders and repayment dates.",
+   "es": "Ahorristas de ueno emplazan al Banco Central a responder por escrito en 24 horas sobre las licitaciones y los plazos de devolución.",
+   "refs": [
+    "bot:event:0336"
+   ]
+  },
+  {
+   "en": "Senator asks Congress to convene the central bank and the securities regulator over Cadiem mutual-fund investors.",
+   "es": "Senador pide al Congreso convocar al Banco Central y a la Superintendencia de Valores por los inversionistas de Cadiem.",
+   "refs": [
+    "bot:event:0337"
+   ]
+  },
+  {
+   "en": "Labour Ministry says Dobrestec (GSR Security) is not among the companies linked to ueno for the workers' severance advance.",
+   "es": "El Ministerio de Trabajo aclara que Dobrestec (GSR Security) no está entre las empresas vinculadas a ueno para el anticipo laboral.",
+   "refs": [
+    "bot:event:0338"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}
