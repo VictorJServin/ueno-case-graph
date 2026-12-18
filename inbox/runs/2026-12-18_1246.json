@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-12-18T12:46:56.023977-08:00",
+ "dossier_version": "v8.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-18_1246.json",
+ "previous_run": "2026-12-18_0647",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-18-ahorristas-fideicomiso",
+   "src:uh-2026-12-18-cartera-mal-clasificada",
+   "src:abc-2026-12-18-ips-prestamos-cinco-bancos",
+   "src:lanacion-2026-12-18-confianza-consumidor",
+   "src:uh-2026-12-18-ahorristas-reiteran-incumplimiento"
+  ],
+  "events": [
+   "bot:event:0339",
+   "bot:event:0340",
+   "bot:event:0341",
+   "bot:event:0342",
+   "bot:event:0343"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-96": [
+   "bot:event:0339"
+  ],
+  "C-COL-91": [
+   "bot:event:0340"
+  ],
+  "C-IPS-34": [
+   "bot:event:0341"
+  ],
+  "C-OTH-116": [
+   "bot:event:0342"
+  ],
+  "C-COL-94": [
+   "bot:event:0343"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-97",
+   "reason": "lawyer's opinion on radio; no development"
+  },
+  {
+   "claim": "C-COL-93",
+   "reason": "Telefuturo adds detail on the 17 Dec protest already delivered (bot:event:0333); no new development"
+  },
+  {
+   "claim": "C-OTH-105",
+   "reason": "MTESS meeting restates the exclusion already delivered (bot:event:0338); social-media source only"
+  },
+  {
+   "claim": "C-MUN-74",
+   "reason": "no development (Asunción)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Depositors say only two of about 2,000 people in their group confirmed receiving the G. 131 million transfer.",
+   "es": "Ahorristas dicen que solo dos de unas 2.000 personas de su grupo confirmaron haber recibido la transferencia de G. 131 millones.",
+   "refs": [
+    "bot:event:0343"
+   ]
+  },
+  {
+   "en": "Depositors' representative proposes securitisation or a trust to protect depositors' payment priority.",
+   "es": "Representante de ahorristas propone una titularización o fideicomiso para proteger la preferencia de cobro de los depositantes.",
+   "refs": [
+    "bot:event:0339"
+   ]
+  },
+  {
+   "en": "Supervisory report: G. 8.4 trillion of ueno loans were under-classified; 21 of 22 related companies moved to the highest risk category.",
+   "es": "Informe de la Superintendencia: G. 8,4 billones de créditos de ueno estaban mal clasificados; 21 de 22 empresas vinculadas pasaron a la categoría de máximo riesgo.",
+   "refs": [
+    "bot:event:0340"
+   ]
+  },
+  {
+   "en": "IPS moves loan disbursements to a multi-bank scheme after the ueno collapse.",
+   "es": "El IPS pasa el desembolso de préstamos a un esquema multibanco tras la caída de ueno.",
+   "refs": [
+    "bot:event:0341"
+   ]
+  },
+  {
+   "en": "Consumer confidence fell in November to pandemic-era levels after the ueno collapse.",
+   "es": "La confianza del consumidor cayó en noviembre a niveles de la pandemia tras la caída de ueno.",
+   "refs": [
+    "bot:event:0342"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}
