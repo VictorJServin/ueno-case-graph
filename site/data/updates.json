@@ -1,5 +1,60 @@
 [
  {
+  "executed_at": "2026-12-18T13:14:31-08:00",
+  "run": "2026-12-18_1246",
+  "data_to": "2026-12-18",
+  "input": {
+   "en": "Monitoring dossier v8.8, generated 18 Dec 2026 12:46 PT",
+   "es": "Dossier de monitoreo v8.8, generado el 18 Dec 2026 12:46 PT"
+  },
+  "counts": {
+   "events": 5,
+   "figures": 0,
+   "sources": 5
+  },
+  "items": [
+   {
+    "en": "Depositors say only two of about 2,000 people in their group confirmed receiving the G. 131 million transfer.",
+    "es": "Ahorristas dicen que solo dos de unas 2.000 personas de su grupo confirmaron haber recibido la transferencia de G. 131 millones.",
+    "refs": [
+     "bot:event:0343"
+    ]
+   },
+   {
+    "en": "Depositors' representative proposes securitisation or a trust to protect depositors' payment priority.",
+    "es": "Representante de ahorristas propone una titularización o fideicomiso para proteger la preferencia de cobro de los depositantes.",
+    "refs": [
+     "bot:event:0339"
+    ]
+   },
+   {
+    "en": "Supervisory report: G. 8.4 trillion of ueno loans were under-classified; 21 of 22 related companies moved to the highest risk category.",
+    "es": "Informe de la Superintendencia: G. 8,4 billones de créditos de ueno estaban mal clasificados; 21 de 22 empresas vinculadas pasaron a la categoría de máximo riesgo.",
+    "refs": [
+     "bot:event:0340"
+    ]
+   },
+   {
+    "en": "IPS moves loan disbursements to a multi-bank scheme after the ueno collapse.",
+    "es": "El IPS pasa el desembolso de préstamos a un esquema multibanco tras la caída de ueno.",
+    "refs": [
+     "bot:event:0341"
+    ]
+   },
+   {
+    "en": "Consumer confidence fell in November to pandemic-era levels after the ueno collapse.",
+    "es": "La confianza del consumidor cayó en noviembre a niveles de la pandemia tras la caída de ueno.",
+    "refs": [
+     "bot:event:0342"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-18T07:09:04-08:00",
   "run": "2026-12-18_0647",
   "data_to": "2026-12-18",
