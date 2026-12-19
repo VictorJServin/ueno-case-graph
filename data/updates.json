@@ -1,5 +1,32 @@
 [
  {
+  "executed_at": "2026-12-19T13:08:49-08:00",
+  "run": "2026-12-19_1246",
+  "data_to": "2026-12-19",
+  "input": {
+   "en": "Monitoring dossier v9.1, generated 19 Dec 2026 12:46 PT",
+   "es": "Dossier de monitoreo v9.1, generado el 19 Dec 2026 12:46 PT"
+  },
+  "counts": {
+   "events": 1,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "Judge Osmar Legal partially lifts asset freeze (A.I. N.º 463) so the BCP pays G. 45.43 million in proportional salary and 2026 aguinaldo to detained ex-BCP legal director Aldo Rodríguez; general embargo and detention remain in force.",
+    "es": "El juez Osmar Legal levanta parcialmente el embargo (A.I. N.º 463) para que el BCP pague G. 45,43 millones en salario proporcional y aguinaldo 2026 al exdirector jurídico del BCP Aldo Rodríguez; el embargo general y la prisión preventiva continúan vigentes.",
+    "refs": [
+     "bot:event:0350"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-19T07:08:47-08:00",
   "run": "2026-12-19_0650",
   "data_to": "2026-12-19",

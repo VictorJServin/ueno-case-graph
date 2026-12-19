@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 348 | 0 |
+| bot.events.jsonl | 349 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 353 | 0 |
+| bot.sources.jsonl | 354 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -632,6 +632,7 @@ None.
 - src:observador-2026-12-15-fiscales-negaron-injerencia-rolon: source date 2026-12-15 is after the 2026-11-20 cutoff
 - src:observador-2026-12-17-casco-nego-entregar-computadoras-villate: source date 2026-12-17 is after the 2026-11-20 cutoff
 - src:observador-2026-12-17-tribunal-rechaza-aclaratoria-aldo-rodriguez: source date 2026-12-17 is after the 2026-11-20 cutoff
+- src:observador-2026-12-19-juez-autoriza-salario-aguinaldo-aldo-rodriguez: source date 2026-12-19 is after the 2026-11-20 cutoff
 - src:pds-2026-12-16-amplian-medidas-cautelares-grupo-vazquez: source date 2026-12-16 is after the 2026-11-20 cutoff
 - src:pj-2026-12-09-csj-recupera-tasas-ingresos-judiciales: source date 2026-12-09 is after the 2026-11-20 cutoff
 - src:radio1000-2026-11-23-rasmussen-vazquez: source date 2026-11-23 is after the 2026-11-20 cutoff
@@ -1090,6 +1091,7 @@ None.
 - bot:event:0346: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0348: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0349: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0350: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
