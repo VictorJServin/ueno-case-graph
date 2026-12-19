@@ -1,0 +1,82 @@
+{
+ "generated_at": "2026-12-19T06:50:17.823210-08:00",
+ "dossier_version": "v9.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-19_0650.json",
+ "previous_run": "2026-12-18_1839",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-19-estado-inyecto-47-millones-a-la-vista",
+   "src:hoy-2026-12-19-bancos-recibieron-activos-esperar-contacto",
+   "src:lanacion-2026-12-19-ahorristas-cuestionan-bcp-exigen-respuestas"
+  ],
+  "events": [
+   "bot:event:0347",
+   "bot:event:0348",
+   "bot:event:0349"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-68": [
+   "bot:event:0347"
+  ],
+  "C-COL-98": [
+   "bot:event:0348"
+  ],
+  "C-COL-96": [
+   "bot:event:0349"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-IPS-33",
+   "reason": "ABC Color (19 Dec) status roundup confirming no new imputation against former IPS head or councillors; reiterates prosecutor's earlier comment that investigation remains open."
+  },
+  {
+   "claim": "C-OTH-116",
+   "reason": "La Nación (19 Dec) publishes exact October-vs-November counts for the November credit-card drop (−22% count, −31% POS) already delivered in bot:event:0342."
+  },
+  {
+   "claim": "C-COL-91",
+   "reason": "Adds only Saturday X relays of Última Hora front page and Monumental 1080 AM, plus La Tribuna repeating the already-delivered G. 12.7 trillion deficit figure."
+  },
+  {
+   "claim": "C-LEG-106",
+   "reason": "Adds only a Saturday morning Ñandutí X video recap of the 18 Dec libertad ambulatoria ruling already delivered in bot:event:0344."
+  },
+  {
+   "claim": "C-MUN-76",
+   "reason": "No development on Asunción municipal ueno funds."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "MEF monthly reports show state entities added over US$ 47 million to ueno bank in its final month, mainly in zero-interest accounts.",
+   "es": "Informes del MEF muestran que el Estado sumó más de US$ 47 millones a ueno bank en su último mes, sobre todo en cuentas sin interés.",
+   "refs": [
+    "bot:event:0347"
+   ]
+  },
+  {
+   "en": "Receiving banks ask transferred ueno clients to wait for individual contact under a 3-day BCP window; Nov/Dec loan installments deferred.",
+   "es": "Bancos receptores piden a exclientes de ueno esperar contacto individual en plazo de 3 días; se difieren cuotas de noviembre y diciembre.",
+   "refs": [
+    "bot:event:0348"
+   ]
+  },
+  {
+   "en": "BCP reminds depositors to return undue FGD advances as press corroborates savers' fideicomiso proposal.",
+   "es": "El BCP recuerda devolver anticipos indebidos del FGD mientras la prensa corrobora la propuesta de fideicomiso.",
+   "refs": [
+    "bot:event:0349"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}
