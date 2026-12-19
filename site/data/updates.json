@@ -1,5 +1,46 @@
 [
  {
+  "executed_at": "2026-12-19T07:08:47-08:00",
+  "run": "2026-12-19_0650",
+  "data_to": "2026-12-19",
+  "input": {
+   "en": "Monitoring dossier v9.0, generated 19 Dec 2026 06:50 PT",
+   "es": "Dossier de monitoreo v9.0, generado el 19 Dec 2026 06:50 PT"
+  },
+  "counts": {
+   "events": 3,
+   "figures": 0,
+   "sources": 3
+  },
+  "items": [
+   {
+    "en": "MEF monthly reports show state entities added over US$ 47 million to ueno bank in its final month, mainly in zero-interest accounts.",
+    "es": "Informes del MEF muestran que el Estado sumó más de US$ 47 millones a ueno bank en su último mes, sobre todo en cuentas sin interés.",
+    "refs": [
+     "bot:event:0347"
+    ]
+   },
+   {
+    "en": "Receiving banks ask transferred ueno clients to wait for individual contact under a 3-day BCP window; Nov/Dec loan installments deferred.",
+    "es": "Bancos receptores piden a exclientes de ueno esperar contacto individual en plazo de 3 días; se difieren cuotas de noviembre y diciembre.",
+    "refs": [
+     "bot:event:0348"
+    ]
+   },
+   {
+    "en": "BCP reminds depositors to return undue FGD advances as press corroborates savers' fideicomiso proposal.",
+    "es": "El BCP recuerda devolver anticipos indebidos del FGD mientras la prensa corrobora la propuesta de fideicomiso.",
+    "refs": [
+     "bot:event:0349"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-18T19:08:48-08:00",
   "run": "2026-12-18_1839",
   "data_to": "2026-12-18",
