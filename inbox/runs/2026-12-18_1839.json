@@ -1,0 +1,74 @@
+{
+ "generated_at": "2026-12-18T18:39:01.135634-08:00",
+ "dossier_version": "v8.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-18_1839.json",
+ "previous_run": "2026-12-18_1246",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-18-libertad-ambulatoria-tres-directivos",
+   "src:abc-2026-12-18-informe-bcp-maquillaje-cartera",
+   "src:lanacion-2026-12-18-ahorristas-cronograma-claro"
+  ],
+  "events": [
+   "bot:event:0344",
+   "bot:event:0345",
+   "bot:event:0346"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-106": [
+   "bot:event:0344"
+  ],
+  "C-COL-91": [
+   "bot:event:0345"
+  ],
+  "C-COL-94": [
+   "bot:event:0346"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-107",
+   "reason": "Defence lawyer's on-air statements reported only on X (Ñandutí); social-only source, defence opinion."
+  },
+  {
+   "claim": "C-OTH-116",
+   "reason": "ABC repeats the November consumer-confidence figure already delivered (bot:event:0342); adds only that it is the lowest since July 2020."
+  },
+  {
+   "claim": "C-MUN-75",
+   "reason": "No development on Asunción municipal ueno funds."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge grants freedom with measures to three more defendants linked to Grupo Vázquez companies.",
+   "es": "El juez otorga libertad ambulatoria a otros tres imputados vinculados a empresas del Grupo Vázquez.",
+   "refs": [
+    "bot:event:0344"
+   ]
+  },
+  {
+   "en": "ABC reports the central bank published in full its technical report on ueno's deficit.",
+   "es": "ABC informa que el Banco Central publicó íntegramente su informe técnico sobre el déficit de ueno.",
+   "refs": [
+    "bot:event:0345"
+   ]
+  },
+  {
+   "en": "Depositors' representative asks the central bank for a clear repayment schedule.",
+   "es": "Representante de ahorristas pide al Banco Central un cronograma claro de devolución.",
+   "refs": [
+    "bot:event:0346"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}
