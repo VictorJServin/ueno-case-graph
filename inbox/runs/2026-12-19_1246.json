@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-19T12:46:46.207563-08:00",
+ "dossier_version": "v9.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-19_1246.json",
+ "previous_run": "2026-12-19_0650",
+ "rows_added": {
+  "sources": [
+   "src:observador-2026-12-19-juez-autoriza-salario-aguinaldo-aldo-rodriguez"
+  ],
+  "events": [
+   "bot:event:0350"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-108": [
+   "bot:event:0350"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-96",
+   "reason": "Adds only La Nación's 18 Dec standalone business report corroborating the BCP FGD refund procedure already delivered in bot:event:0349."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge Osmar Legal partially lifts asset freeze (A.I. N.º 463) so the BCP pays G. 45.43 million in proportional salary and 2026 aguinaldo to detained ex-BCP legal director Aldo Rodríguez; general embargo and detention remain in force.",
+   "es": "El juez Osmar Legal levanta parcialmente el embargo (A.I. N.º 463) para que el BCP pague G. 45,43 millones en salario proporcional y aguinaldo 2026 al exdirector jurídico del BCP Aldo Rodríguez; el embargo general y la prisión preventiva continúan vigentes.",
+   "refs": [
+    "bot:event:0350"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}
