@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 342 | 0 |
+| bot.events.jsonl | 345 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 347 | 0 |
+| bot.sources.jsonl | 350 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -447,7 +447,9 @@ None.
 - src:abc-2026-12-17-libertad-ambulatoria-directivos-grupo-vazquez: source date 2026-12-17 is after the 2026-11-20 cutoff
 - src:abc-2026-12-17-senado-informes-datos-biometricos: source date 2026-12-17 is after the 2026-11-20 cutoff
 - src:abc-2026-12-18-gsr-security-mtess-no-vinculada: source date 2026-12-18 is after the 2026-11-20 cutoff
+- src:abc-2026-12-18-informe-bcp-maquillaje-cartera: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:abc-2026-12-18-ips-prestamos-cinco-bancos: source date 2026-12-18 is after the 2026-11-20 cutoff
+- src:abc-2026-12-18-libertad-ambulatoria-tres-directivos: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:abc-2026-12-18-senado-bcp-siv-cadiem: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
@@ -608,6 +610,7 @@ None.
 - src:lanacion-2026-12-14-grupo-vazquez-insolvente-quiebra: source date 2026-12-14 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-17-caso-ueno-traslado-penitenciarias-bcp: source date 2026-12-17 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-17-ejecutivo-ahorristas-mesa-recuperacion: source date 2026-12-17 is after the 2026-11-20 cutoff
+- src:lanacion-2026-12-18-ahorristas-cronograma-claro: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-18-ahorristas-fideicomiso: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:lanacion-2026-12-18-confianza-consumidor: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:latribuna-2026-11-21-marcha-extrabajadores: source date 2026-11-21 is after the 2026-11-20 cutoff
@@ -1079,6 +1082,9 @@ None.
 - bot:event:0341: date 2026-12-17 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0342: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0343: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0344: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0345: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0346: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
