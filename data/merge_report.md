@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 351 | 0 |
+| bot.events.jsonl | 353 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 355 | 0 |
+| bot.sources.jsonl | 357 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -452,6 +452,8 @@ None.
 - src:abc-2026-12-18-libertad-ambulatoria-tres-directivos: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:abc-2026-12-18-senado-bcp-siv-cadiem: source date 2026-12-18 is after the 2026-11-20 cutoff
 - src:abc-2026-12-19-estado-inyecto-47-millones-a-la-vista: source date 2026-12-19 is after the 2026-11-20 cutoff
+- src:abc-2026-12-20-abogados-bcp-suavizaron-controles-ueno-cgr: source date 2026-12-20 is after the 2026-11-20 cutoff
+- src:abc-2026-12-20-cgr-bcp-habilito-ueno-alertas-lavado: source date 2026-12-20 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-cardenal: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-22-workers22: source date 2026-11-22 is after the 2026-11-20 cutoff
 - src:adn-2026-11-24-bienes-exterior: source date 2026-11-24 is after the 2026-11-20 cutoff
@@ -1095,6 +1097,8 @@ None.
 - bot:event:0350: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0351: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0352: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0353: date 2026-12-20 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0354: date 2026-12-20 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

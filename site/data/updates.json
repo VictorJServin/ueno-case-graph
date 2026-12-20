@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-20T07:09:38-08:00",
+  "run": "2026-12-20_0639",
+  "data_to": "2026-12-20",
+  "input": {
+   "en": "Monitoring dossier v9.3, generated 20 Dec 2026 06:40 PT",
+   "es": "Dossier de monitoreo v9.3, generado el 20 Dec 2026 06:40 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 2
+  },
+  "items": [
+   {
+    "en": "CGR remits >100-page, 11-finding audit report to prosecutors concluding BCP licensed Ueno Bank in 83 days (22 Nov 2023) using outdated Dec 2021 ownership data, despite 4 Seprelad AML/CFT ROS, 4 uncorrected AML deficiencies, 17 repeated financial-risk requirements, 5 absent suitability reports, and Carvallo's incomplete recusal.",
+    "es": "La CGR remite a la Fiscalía un informe de más de 100 páginas (11 hallazgos) concluyendo que el BCP habilitó a Ueno Bank en 83 días (22 nov 2023) con datos accionarios de dic 2021, pese a 4 ROS de Seprelad, 4 fallas de lavado sin corregir, 17 requerimientos reiterados, 5 informes de idoneidad ausentes y excusación incompleta de Carvallo.",
+    "refs": [
+     "bot:event:0353"
+    ]
+   },
+   {
+    "en": "CGR audit of BCP's Legal Unit (signed 17–18 Dec, 7 observations, remitted to prosecutors) finds indications of punishable acts in Aldo Rodríguez's 12-minute Visión merger opinion, sidestepping Law 2334/03 Regularization Plan (Dictámenes 72/84/95), and altering/withholding SIB findings in Senate Note BCP/P No. 016.",
+    "es": "Auditoría de la CGR a la Unidad Jurídica del BCP (firmada 17–18 dic, 7 observaciones, remitida a la Fiscalía) halla indicios de hechos punibles en el dictamen de 12 minutos de Aldo Rodríguez sobre la fusión con Visión, la omisión de la Ley 2334/03 (dictámenes 72/84/95) y la alteración/omisión de datos en la nota BCP/P N.º 016 al Senado.",
+    "refs": [
+     "bot:event:0354"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-19T19:14:21-08:00",
   "run": "2026-12-19_1840",
   "data_to": "2026-12-19",
