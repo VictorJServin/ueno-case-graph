@@ -1,5 +1,39 @@
 [
  {
+  "executed_at": "2026-12-19T19:14:21-08:00",
+  "run": "2026-12-19_1840",
+  "data_to": "2026-12-19",
+  "input": {
+   "en": "Monitoring dossier v9.2, generated 19 Dec 2026 18:42 PT",
+   "es": "Dossier de monitoreo v9.2, generado el 19 Dec 2026 18:42 PT"
+  },
+  "counts": {
+   "events": 2,
+   "figures": 0,
+   "sources": 1
+  },
+  "items": [
+   {
+    "en": "Última Hora reports from the BCP/SIB evaluation that after covering private (G. 6T) and IPS/pension (G. 3T) deposits at 100%, only G. 260,750M (~10%) remains for non-pension state deposits of G. 2.504T (~US$ 400M), leaving a G. 2.243T uncovered shortfall.",
+    "es": "Última Hora informa desde la evaluación del BCP/SIB que tras cubrir al 100 % depósitos privados (G. 6 B) y previsionales/IPS (G. 3 B), quedan solo G. 260.750 M (~10 %) para depósitos estatales no previsionales de G. 2,504 B (~US$ 400 M), con un descalce de G. 2,243 B.",
+    "refs": [
+     "bot:event:0351"
+    ]
+   },
+   {
+    "en": "G. 10.414T in domestic/foreign/subordinated bonds, FGD claims (G. 3.999T) and other obligations remain unbacked in the initial resolution phase, while ~90% of the G. 1.962T merger trust and G. 604,629M in related-party shares were excluded.",
+    "es": "G. 10,414 B en bonos locales, externos y subordinados, acreencias del FGD (G. 3,999 B) y otras obligaciones quedan sin respaldo en esta fase, mientras se excluyeron ~90 % del Fideicomiso de la Fusión (G. 1,962 B) y G. 604.629 M en acciones vinculadas.",
+    "refs": [
+     "bot:event:0352"
+    ]
+   }
+  ],
+  "not_done": {
+   "en": "Automatic refresh from the monitoring bot's delivery. Not updated in this run: the missing-money estimate, the charges table and the written reports. 3 point(s) were flagged for a person to check.",
+   "es": "Actualización automática a partir de la entrega del bot de monitoreo. No actualizado en esta corrida: la estimación del dinero faltante, la tabla de imputaciones y los informes escritos. Se marcaron 3 punto(s) para revisión humana."
+  }
+ },
+ {
   "executed_at": "2026-12-19T13:08:49-08:00",
   "run": "2026-12-19_1246",
   "data_to": "2026-12-19",

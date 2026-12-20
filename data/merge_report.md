@@ -7,9 +7,9 @@ Things a human should review. The builder never merges two different ids on its 
 | file | rows read | malformed lines |
 |---|---|---|
 | bot.entities.jsonl | 4 | 0 |
-| bot.events.jsonl | 349 | 0 |
+| bot.events.jsonl | 351 | 0 |
 | bot.facts.jsonl | 20 | 0 |
-| bot.sources.jsonl | 354 | 0 |
+| bot.sources.jsonl | 355 | 0 |
 | chrono.accused.jsonl | 35 | 0 |
 | chrono.entities.jsonl | 81 | 0 |
 | chrono.events.jsonl | 233 | 0 |
@@ -749,6 +749,7 @@ None.
 - src:ultimahora-2026-12-12-inicia-firma-declaracion-jurada: source date 2026-12-12 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-14-diputados-sancionan-ley-liquidacion: source date 2026-12-14 is after the 2026-11-20 cutoff
 - src:ultimahora-2026-12-15-fiscalia-ampliar-involucrados-sobres: source date 2026-12-15 is after the 2026-11-20 cutoff
+- src:ultimahora-2026-12-19-ueno-agujero-estado-usd-400-millones-10-por-ciento: source date 2026-12-19 is after the 2026-11-20 cutoff
 - press:loan:0034: status 'cancelled' but outstanding is 6321573.22
 - rec:loan:0025: outstanding 25024500 exceeds principal 24900000
 - rec:loan:0027: outstanding 10645965 exceeds principal 10593000
@@ -1092,6 +1093,8 @@ None.
 - bot:event:0348: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0349: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - bot:event:0350: date 2026-12-18 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0351: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
+- bot:event:0352: date 2026-12-19 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos4:event:0013: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0001: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)
 - dos5:event:0002: date 2026-11-21 is after the 2026-11-20 cutoff (fine if it is a maturity or a projection)

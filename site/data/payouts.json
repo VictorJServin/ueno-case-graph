@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-19",
  "disclaimer": {
   "en": "This view explains what has been reported about repayments. It is not advice and it is not an official notice: confirm your own case with the BCP or the deposit guarantee fund. Figures come from officials' statements as reported by the press and are shown as each source gave them.",
   "es": "Esta vista explica lo que se ha informado sobre los pagos. No es asesoramiento ni un aviso oficial: confirme su caso con el BCP o el Fondo de Garantía de Depósitos. Las cifras provienen de declaraciones de autoridades según la prensa y se muestran tal como las dio cada fuente."
@@ -693,6 +693,17 @@
    },
    "refs": [
     "bot:event:0308"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "s": "done",
+   "t": {
+    "en": "Última Hora, citing the Superintendency of Banks' technical report: once ueno's G. 9.512 trillion of transferable assets are used up by priority deposits and partial public-sector cover, G. 10.414 trillion of other obligations have no asset backing in this initial phase of the resolution: local bonds (G. 300,000 million), bonds issued abroad (G. 2.161 trillion), subordinated bonds (G. 493,689 million), the guarantee fund's claims for the payouts it made (G. 3.999 trillion) and other obligations (G. 3.461 trillion). The report says later verification, liquidation and collection stages will seek recoveries, so this is not a final loss figure",
+    "es": "Última Hora, citando el informe técnico de la Superintendencia de Bancos: una vez agotados los G. 9,512 billones de activos transferibles de ueno en los depósitos prioritarios y la cobertura parcial del sector público, quedan G. 10,414 billones de otras obligaciones sin respaldo de activos en esta fase inicial de la resolución: bonos locales (G. 300.000 millones), bonos emitidos en el exterior (G. 2,161 billones), bonos subordinados (G. 493.689 millones), acreencias del Fondo de Garantía por los pagos ejecutados (G. 3,999 billones) y otras obligaciones (G. 3,461 billones). El informe señala que las etapas posteriores de verificación, liquidación y cobro buscarán recuperaciones, por lo que no es una cifra de pérdida definitiva"
+   },
+   "refs": [
+    "bot:event:0352"
    ]
   },
   {
