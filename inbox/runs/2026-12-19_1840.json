@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-19T18:42:27.365751-08:00",
+ "dossier_version": "v9.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-19_1840.json",
+ "previous_run": "2026-12-19_1246",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-19-ueno-agujero-estado-usd-400-millones-10-por-ciento"
+  ],
+  "events": [
+   "bot:event:0351",
+   "bot:event:0352"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-69": [
+   "bot:event:0351"
+  ],
+  "C-COL-99": [
+   "bot:event:0352"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-108",
+   "reason": "Adds only corroboration from Cuarto Poder and an X post for A.I. N.º 463 already delivered in bot:event:0350."
+  },
+  {
+   "claim": "C-PUB-68",
+   "reason": "Adds only Cuarto Poder corroboration for ABC Color's >US$ 47M final-month state deposit surge already delivered in bot:event:0346."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Última Hora reports from the BCP/SIB evaluation that after covering private (G. 6T) and IPS/pension (G. 3T) deposits at 100%, only G. 260,750M (~10%) remains for non-pension state deposits of G. 2.504T (~US$ 400M), leaving a G. 2.243T uncovered shortfall.",
+   "es": "Última Hora informa desde la evaluación del BCP/SIB que tras cubrir al 100 % depósitos privados (G. 6 B) y previsionales/IPS (G. 3 B), quedan solo G. 260.750 M (~10 %) para depósitos estatales no previsionales de G. 2,504 B (~US$ 400 M), con un descalce de G. 2,243 B.",
+   "refs": [
+    "bot:event:0351"
+   ]
+  },
+  {
+   "en": "G. 10.414T in domestic/foreign/subordinated bonds, FGD claims (G. 3.999T) and other obligations remain unbacked in the initial resolution phase, while ~90% of the G. 1.962T merger trust and G. 604,629M in related-party shares were excluded.",
+   "es": "G. 10,414 B en bonos locales, externos y subordinados, acreencias del FGD (G. 3,999 B) y otras obligaciones quedan sin respaldo en esta fase, mientras se excluyeron ~90 % del Fideicomiso de la Fusión (G. 1,962 B) y G. 604.629 M en acciones vinculadas.",
+   "refs": [
+    "bot:event:0352"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "BCP/SIB exclusion-balance waterfall leaves G. 10.414T in bonds (domestic G. 300B, foreign G. 2.161T, subordinated G. 493.689B), FGD reimbursement claims (G. 3.999T) and other obligations unbacked in the initial resolution phase, pending later liquidation recoveries.",
+   "es": "La prelación del balance de exclusión del BCP/SIB deja sin respaldo en esta fase G. 10,414 B en bonos (locales G. 300.000 M, externos G. 2,161 B, subordinados G. 493.689 M), acreencias del FGD (G. 3,999 B) y otras obligaciones, pendientes de liquidación.",
+   "refs": [
+    "bot:event:0352"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}
