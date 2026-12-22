@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-22T12:40:43.679202-08:00",
+ "dossier_version": "v10.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-22_1240.json",
+ "previous_run": "2026-12-22_0648",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-22-bcp-habilita-refinanciacion-temporales-ueno",
+   "src:abc-2026-12-22-juez-ratifica-prision-preventiva-exdirector-bcp",
+   "src:abc-2026-12-22-fiscalia-pide-inmovilizar-bienes-exdirectivos-ips",
+   "src:abc-2026-12-22-se-presentan-jose-argana-hugo-diaz-ips-ueno",
+   "src:uh-2026-12-22-ejecutivo-pago-liquidaciones-3301-extrabajadores-vazquez",
+   "src:5dias-2026-12-22-paraguay-emision-bonos-2000-millones-mercados"
+  ],
+  "events": [
+   "bot:event:0384",
+   "bot:event:0385",
+   "bot:event:0386",
+   "bot:event:0387",
+   "bot:event:0388",
+   "bot:event:0389"
+  ],
+  "facts": [
+   "bot:fact:0022"
+  ],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-39": [
+   "bot:event:0384"
+  ],
+  "C-LEG-118": [
+   "bot:event:0385"
+  ],
+  "C-IPS-38": [
+   "bot:event:0386",
+   "bot:event:0387"
+  ],
+  "C-OTH-121": [
+   "bot:event:0388",
+   "bot:fact:0022"
+  ],
+  "C-PUB-75": [
+   "bot:event:0389"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-IPS-39",
+   "reason": "Live Palacio de Justicia hearing updates & declaration-status conflict sourced only from X/radio posts; no print ruling yet."
+  },
+  {
+   "claim": "C-IPS-40",
+   "reason": "Single journalist X post (@brunomasitv) reciting fiscal imputation text; social-media-only source refused for repo rows."
+  },
+  {
+   "claim": "C-DIR-43",
+   "reason": "Single radio outlet X posts (@nanduti) reporting unverified private fraud complaint (G. 1,000M vs. G. 1,100M); social-media-only URLs."
+  },
+  {
+   "claim": "C-LEG-119",
+   "reason": "Single X post (@ABCDigital) on Fiscal General Cantero defending MP independence; social-media-only URL."
+  },
+  {
+   "claim": "C-OTH-122",
+   "reason": "Single X post (@nanduti) reporting depositor demonstration outside BCP; social-media-only URL."
+  },
+  {
+   "claim": "C-PEN-79",
+   "reason": "Unverified airport-tip allegation by opposition senator following already-delivered C-PEN-78."
+  },
+  {
+   "claim": "C-MUN-78",
+   "reason": "Political commentary by ex-mayor Nenecho Rodríguez on X; opinion/statement outside core factual record."
+  },
+  {
+   "claim": "C-OTH-123",
+   "reason": "Secondary sports human-interest story (Palmeiras president covering players' ueno losses); outside core legal/regulatory scope."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "BCP enables loan renewal, refinancing, and restructuring through May 2027 for borrowers hit by severe weather (Law 7757/2026) and the ueno bank resolution (ABC Color).",
+   "es": "El BCP habilita renovación, refinanciación y reestructuración de préstamos hasta mayo de 2027 para afectados por temporales (Ley 7757/2026) y la resolución de ueno bank (ABC Color).",
+   "refs": [
+    "bot:event:0384"
+   ]
+  },
+  {
+   "en": "Judge Osmar Legal denies house arrest and upholds preventive detention of ex-BCP director Miguel Ángel Mora (A.I. No. 467, case 92/2026), despite prosecutors consenting (ABC Color).",
+   "es": "El juez Osmar Legal rechaza el arresto domiciliario y ratifica la prisión preventiva del exdirector del BCP Miguel Ángel Mora (A.I. N.º 467, causa 92/2026), pese al allanamiento fiscal (ABC Color).",
+   "refs": [
+    "bot:event:0385"
+   ]
+  },
+  {
+   "en": "Prosecutors confirm asset-freeze request for all 9 indicted ex-IPS officials (offshoot of Peña/Carvallo probe); ABC Color corroborates surrenders of José Argaña and Hugo Díaz (ABC Color).",
+   "es": "La Fiscalía confirma el pedido de inmovilización de bienes de los 9 exdirectivos del IPS imputados; ABC Color confirma las presentaciones de José Argaña y Hugo Díaz.",
+   "refs": [
+    "bot:event:0386",
+    "bot:event:0387"
+   ]
+  },
+  {
+   "en": "Executive & BNF begin disbursing over G. 45,485 million in labor-credit advances to 3,301 ex-Grupo Vázquez workers (Última Hora).",
+   "es": "El Poder Ejecutivo y el BNF inician el pago de más de G. 45.485 millones en anticipos laborales a 3.301 extrabajadores del Grupo Vázquez (Última Hora).",
+   "refs": [
+    "bot:event:0388",
+    "bot:fact:0022"
+   ]
+  },
+  {
+   "en": "Paraguay prepares a US$ 2,000 million sovereign bond issuance in early 2027 amid expected higher financing costs (5Días).",
+   "es": "Paraguay prepara una emisión de bonos soberanos por US$ 2.000 millones para inicios de 2027 en un contexto de mayores costos de financiamiento (5Días).",
+   "refs": [
+    "bot:event:0389"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": []
+}
