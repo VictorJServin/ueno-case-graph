@@ -1,0 +1,95 @@
+{
+ "generated_at": "2026-12-23T12:40:14-08:00",
+ "dossier_version": "v10.3",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-23_1240.json",
+ "previous_run": "2026-12-23_0639",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-23-julio-rey-seguira-preso",
+   "src:abc-2026-12-23-ips-ex-jefa-inversiones-arresto",
+   "src:abc-2026-12-23-ips-embargo-bienes-imputados",
+   "src:1000noticias-2026-12-23-britez-allanamientos-50m",
+   "src:abc-2026-12-23-ips-exconsejeros-ex-tacumbu",
+   "src:ln-2026-12-23-ueno-cash-76-rescates",
+   "src:abc-2026-12-23-afectados-cadiem-audiencia-bcp",
+   "src:abc-2026-12-23-aneaes-aclara-fondos-ueno",
+   "src:ln-2026-12-23-martinez-appleyard-prision",
+   "src:abc-2026-12-23-imputan-pena-poligrafo-luz-candado"
+  ],
+  "events": [
+   "bot:event:0406",
+   "bot:event:0407",
+   "bot:event:0408",
+   "bot:event:0409",
+   "bot:event:0410",
+   "bot:event:0411",
+   "bot:event:0412",
+   "bot:event:0413",
+   "bot:event:0414",
+   "bot:event:0415"
+  ],
+  "facts": [
+   "bot:fact:0027",
+   "bot:fact:0028",
+   "bot:fact:0029"
+  ],
+  "entities": [
+   "person:sandra-ortellado",
+   "person:diana-vega",
+   "person:jose-jara-rojas",
+   "person:jose-argana",
+   "person:fabricio-martinez-appleyard",
+   "org:investor-casa-de-bolsa",
+   "org:cadiem",
+   "org:aneaes"
+  ]
+ },
+ "claims_delivered": {
+  "C-LEG-122": [
+   "bot:event:0406"
+  ],
+  "C-IPS-47": [
+   "bot:event:0407"
+  ],
+  "C-IPS-48": [
+   "bot:event:0408"
+  ],
+  "C-IPS-49": [
+   "bot:event:0409",
+   "bot:fact:0029"
+  ],
+  "C-IPS-50": [
+   "bot:event:0410"
+  ],
+  "C-CB-44": [
+   "bot:event:0411",
+   "bot:fact:0027",
+   "bot:fact:0028"
+  ],
+  "C-CB-45": [
+   "bot:event:0412"
+  ],
+  "C-PUB-80": [
+   "bot:event:0413"
+  ],
+  "C-LEG-123": [
+   "bot:event:0414"
+  ],
+  "C-PEN-82": [
+   "bot:event:0415"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-IPS-51",
+   "reason": "Social-media-only report (@nanduti on X) of IPS appointing Víctor Manuel Rivas Granados as interim Director of Investments (Res. C.A. N.º 104-021/2026); awaiting non-social article or official IPS communiqué."
+  },
+  {
+   "claim": "C-OTH-129",
+   "reason": "Social-media-only / unverified items (Angulo Rivera libertad ambulatoria per @observapy; Sen. Filizzola unofficial tip on Peña Argentina trip per @UltimaHoracom; Villarejo & Fernández Bogado commentary per @nanduti)."
+  }
+ ],
+ "whats_new": [],
+ "payouts": [],
+ "needs_human": []
+}
