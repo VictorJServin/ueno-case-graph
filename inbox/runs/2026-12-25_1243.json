@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-25T12:43:30-08:00",
+ "dossier_version": "v10.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-25_1243.json",
+ "previous_run": "2026-12-25_0643",
+ "rows_added": {
+  "sources": [
+   "src:senabico-2026-12-25-alquiler-casa-quinta-san-bernardino",
+   "src:lanacion-2026-12-25-comision-informes-binacionales"
+  ],
+  "events": [
+   "bot:event:0439",
+   "bot:event:0440"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-86": [
+   "bot:event:0439"
+  ],
+  "C-PUB-84": [
+   "bot:event:0440"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-140",
+   "reason": "Secondary sports-sponsorship reassurance (Olimpia president Rodrigo Nogués on stadium funding); no direct legal, supervisory or financial development in the Ueno collapse."
+  },
+  {
+   "claim": "C-OTH-141",
+   "reason": "Opinion/commentary (Hugo Richer wealth-tax proposal), year-end retrospectives (El Nacional PY, Metrópoles) and X amplifications of v10.8 stories; no new case facts."
+  },
+  {
+   "claim": "C-MUN-82",
+   "reason": "No-development monitoring claim (Asunción Municipality, Barrio Ueno, BCP/FGD, IPS, directors, Instagram HTTP 429)."
+  }
+ ],
+ "whats_new": [],
+ "payouts": [],
+ "needs_human": [
+  "SENABICO notice (senabico.gov.py/alquiler-de-casa-quinta-san-bernardino/) labels the San Bernardino location as 'Dpto. Central' (likely typo; San Bernardino is in Dpto. Cordillera) and omits the owner's name in body text (draft contract filename carries '92.26-SP'). Draft contract DOCX returned HTTP 200 on first HEAD check but timed out on retry; confirm cadastral/causa details when accessible."
+ ]
+}
