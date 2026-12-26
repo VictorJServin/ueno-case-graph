@@ -1,0 +1,89 @@
+{
+ "generated_at": "2026-12-23T06:39:15.646209-08:00",
+ "dossier_version": "v10.2",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-23_0639.json",
+ "previous_run": "2026-12-22_1841",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-23-sin-facilidades-ueno-patrimonio-negativo-2024",
+   "src:abc-2026-12-22-itaipu-ueno-lara-dictamen-propio",
+   "src:abc-2026-12-23-allanan-residencia-jorge-britez-ips",
+   "src:lanacion-2026-12-23-fiscalia-indaga-modificaciones-ips-ueno",
+   "src:abc-2026-12-23-emisiones-titulos-desplomaron-847-cavapy",
+   "src:independiente-2026-12-23-bcp-flexibiliza-creditos-res-35-acta-65",
+   "src:uh-2026-12-23-mafia-pagares-nuevas-ejecuciones-grupo-vazquez",
+   "src:uh-2026-12-22-hangares-privados-destitucion-pena-nakayama",
+   "src:lanacion-2026-12-23-senador-villalba-alivio-financiero-ueno"
+  ],
+  "events": [
+   "bot:event:0398",
+   "bot:event:0399",
+   "bot:event:0400",
+   "bot:event:0401",
+   "bot:event:0402",
+   "bot:event:0403",
+   "bot:event:0404",
+   "bot:event:0405"
+  ],
+  "facts": [
+   "bot:fact:0025",
+   "bot:fact:0026"
+  ],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-41": [
+   "bot:event:0398",
+   "bot:fact:0025"
+  ],
+  "C-PUB-77": [
+   "bot:event:0399"
+  ],
+  "C-IPS-43": [
+   "bot:event:0400"
+  ],
+  "C-IPS-45": [
+   "bot:event:0401"
+  ],
+  "C-CB-43": [
+   "bot:event:0402"
+  ],
+  "C-OTH-127": [
+   "bot:event:0403"
+  ],
+  "C-PUB-78": [
+   "bot:event:0404"
+  ],
+  "C-PUB-79": [
+   "bot:event:0405"
+  ],
+  "C-CB-42": [
+   "bot:fact:0026"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-IPS-44",
+   "reason": "Social-media-only live courtroom coverage (@nanduti, @1000_am, @PerlaSilguero, @Lucas_zPy) of Jara Rojas/Ortellado hearings and Diana Vega surrender; awaiting non-social article URL."
+  },
+  {
+   "claim": "C-IPS-46",
+   "reason": "Only non-social source (El Observador) returned Cloudflare 403 to automated HTTP fetchers, blocking automated quotecheck; retained in dossier PDF/JSON until an HTTP-200 T2 outlet reports Lovera's expanded filing."
+  },
+  {
+   "claim": "C-LEG-121",
+   "reason": "Social-media-only (@780AM, @PerlaSilguero) live hearing update for ex-Ueno VP2 Julio Daniel Rey Fernández; awaiting ruling and non-social article URL."
+  },
+  {
+   "claim": "C-OTH-128",
+   "reason": "Social-media-only items (Canal E EBY USD 10M question, Judiciales.net Defensa Pública, NotiPolítica KAITEL), Diario Extra human-interest story, and login-gated Instagram reel."
+  },
+  {
+   "claim": "C-PEN-81",
+   "reason": "ABC Color editorial opinion piece (Low confidence); excluded under editorial rules."
+  }
+ ],
+ "whats_new": [],
+ "payouts": [],
+ "needs_human": []
+}

@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-26T06:51:03.013356-08:00",
+ "dossier_version": "v11.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-26_0651.json",
+ "previous_run": "2026-12-25_1840",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-26-cgr-copaco-fondos-ueno",
+   "src:ultimahora-2026-12-26-cgr-petropar-recursos-ueno",
+   "src:ultimahora-2026-12-26-cgr-conatel-trazabilidad",
+   "src:ultimahora-2026-12-26-mora-apelacion-arresto-domiciliario",
+   "src:elobservador-2026-12-23-angulo-libertad-ambulatoria",
+   "src:abc-2026-12-25-emergencia-ips-limbo",
+   "src:elnacional-2026-12-26-senado-ruta-pagares-ueno"
+  ],
+  "events": [
+   "bot:event:0442",
+   "bot:event:0443",
+   "bot:event:0444",
+   "bot:event:0445",
+   "bot:event:0446",
+   "bot:event:0447",
+   "bot:event:0448"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-85": [
+   "bot:event:0442"
+  ],
+  "C-PUB-86": [
+   "bot:event:0443"
+  ],
+  "C-PUB-87": [
+   "bot:event:0444"
+  ],
+  "C-LEG-128": [
+   "bot:event:0445"
+  ],
+  "C-LEG-129": [
+   "bot:event:0446"
+  ],
+  "C-IPS-60": [
+   "bot:event:0447"
+  ],
+  "C-OTH-143": [
+   "bot:event:0448"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-DIR-48",
+   "reason": "Última Hora's own single-outlet investigation linking INCOP/GSR Security to SNPP contracts backed by a ueno credit-line certificate; no second outlet. Flagged in needs_human."
+  },
+  {
+   "claim": "C-PEN-88",
+   "reason": "Commentary by a defence-side human-rights lawyer on how the Luz Candado charge against Peña should be classified; no change to charges or proceedings."
+  },
+  {
+   "claim": "C-PEN-89",
+   "reason": "Defence lawyer Óscar Tuma's opinion on the Peña investigation; commentary, no procedural development."
+  },
+  {
+   "claim": "C-PEN-90",
+   "reason": "Reprints of the SENABICO San Bernardino rental tender already delivered in run 2026-12-25_1840; no material change."
+  },
+  {
+   "claim": "C-OTH-144",
+   "reason": "Opinion columns, radio commentary and social-media recirculation; no new development."
+  },
+  {
+   "claim": "C-MUN-84",
+   "reason": "No-development monitoring claim (Asunción Municipality, Barrio Ueno, BCP/FGD, directors, Instagram login wall)."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Comptroller audits reported by Última Hora: Copaco cannot establish with certainty how much it holds in ueno (declared G. 35.1M vs BCP extracts G. 983.1M); Petropar committed public resources in advance via its ueno agreement; Conatel cited for incomplete documentation and a transfer that did not follow its board's split.",
+   "es": "Auditorías de la Contraloría según Última Hora: Copaco no puede establecer con certeza cuánto tiene en ueno (declaró G. 35,1 millones frente a G. 983,1 millones en extractos del BCP); Petropar comprometió de antemano recursos públicos con su acuerdo con ueno; Conatel señalada por documentación incompleta y una transferencia que no siguió el reparto de su directorio.",
+   "refs": [
+    "bot:event:0442",
+    "bot:event:0443",
+    "bot:event:0444"
+   ]
+  },
+  {
+   "en": "Former BCP director Miguel Ángel Mora's defence appeals A.I. No. 467 and again seeks house arrest with an ankle monitor; no ruling reported.",
+   "es": "La defensa del exdirector del BCP Miguel Ángel Mora apela el A.I. N.º 467 y vuelve a pedir arresto domiciliario con tobillera; sin resolución informada.",
+   "refs": [
+    "bot:event:0445"
+   ]
+  },
+  {
+   "en": "Press confirms Judge Rodrigo Estigarribia granted libertad ambulatoria to Luis Ernesto Angulo Rivera of Grupo M S.A. (23 Dec).",
+   "es": "La prensa confirma que el juez Rodrigo Estigarribia concedió libertad ambulatoria a Luis Ernesto Angulo Rivera, de Grupo M S.A. (23 dic).",
+   "refs": [
+    "bot:event:0446"
+   ]
+  },
+  {
+   "en": "El Nacional details the Senate promissory-note commission's tracing of credit portfolios linked to Ueno Holding, including G. 434,422 million in overdue credits assigned to a trust.",
+   "es": "El Nacional detalla el rastreo de la comisión senatorial de pagarés sobre carteras vinculadas a Ueno Holding, incluida la cesión de G. 434.422 millones en créditos vencidos a un fideicomiso.",
+   "refs": [
+    "bot:event:0448"
+   ]
+  },
+  {
+   "en": "ABC Color: the IPS emergency bill that would have relaxed IPS investment limits remains in limbo, with no recorded veto by President Alliana.",
+   "es": "ABC Color: el proyecto de emergencia del IPS que habría flexibilizado límites de inversión sigue en el limbo, sin veto registrado del presidente Alliana.",
+   "refs": [
+    "bot:event:0447"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-DIR-48 not delivered: Última Hora investigation (26 Dec) says INCOP, linked to GSR Security, won SNPP 'Equípate' contracts of up to G. 16bn (extended to G. 19.2bn) using a ueno bank credit-line certificate of G. 4bn dated 13 Jan 2026. Single-outlet investigation; persons named are presumed innocent. https://www.ultimahora.com/firma-gano-millonaria-licitacion-en-el-snpp-con-respaldo-financiero-de-ueno",
+  "Copaco, Petropar and Conatel have no entity ids in the graph, so the CGR audit events list only auth:contraloria, auth:bcp and org:ueno-bank as parties.",
+  "La Nación PY's 26 Dec print reprint of the SENABICO tender refers to the property's link with 'el actual jefe de Estado', although Peña was removed and Pedro Alliana is president."
+ ]
+}
