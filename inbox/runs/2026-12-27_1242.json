@@ -1,0 +1,106 @@
+{
+ "generated_at": "2026-12-27T12:42:24.260510-08:00",
+ "dossier_version": "v11.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-27_1242.json",
+ "previous_run": "2026-12-27_0655",
+ "rows_added": {
+  "sources": [
+   "src:ultimahora-2026-12-27-cgr-59-de-111-cuentas-publicas",
+   "src:lanacion-2026-12-27-cgr-respondio-diputados-advertencias",
+   "src:abc-2026-12-27-contraloria-alerto-ips-informes",
+   "src:ultimahora-2026-12-27-nenecho-depositos-ueno-pena",
+   "src:abc-2026-12-27-libertad-ambulatoria-otro-directivo-grupo-vazquez"
+  ],
+  "events": [
+   "bot:event:0455",
+   "bot:event:0456",
+   "bot:event:0457",
+   "bot:event:0458",
+   "bot:event:0459"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-91": [
+   "bot:event:0455"
+  ],
+  "C-PUB-92": [
+   "bot:event:0456",
+   "bot:event:0457"
+  ],
+  "C-MUN-89": [
+   "bot:event:0458"
+  ],
+  "C-LEG-129": [
+   "bot:event:0459"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-107",
+   "reason": "Última Hora's own single-outlet investigative analysis of the merger expense trust; core 90% figure already recorded. Flagged in needs_human."
+  },
+  {
+   "claim": "C-MUN-90",
+   "reason": "No-development monitoring claim (Barrio Ueno land scheme, 13 Nov municipal complaint)."
+  },
+  {
+   "claim": "C-OTH-150",
+   "reason": "Recaps and commentary (Ley 7751 payments already delivered; Caja Fiscal reprints; year-end economy and opinion)."
+  },
+  {
+   "claim": "C-OTH-151",
+   "reason": "Social-media monitoring only."
+  },
+  {
+   "claim": "C-PUB-90",
+   "reason": "Already delivered as bot:event:0453; HOY and Desde Caaguazú only corroborate."
+  },
+  {
+   "claim": "C-MUN-04",
+   "reason": "Earlier contested social-media claim; the new interview is delivered under C-MUN-89."
+  },
+  {
+   "claim": "C-COL-100",
+   "reason": "Already delivered; Última Hora analysis adds detail recorded under skipped C-COL-107."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Última Hora: the Comptroller found 59 of 111 public accounts and securities in Ueno Bank lacked risk analysis, covering more than USD 26 million and more than G. 930 billion.",
+   "es": "Última Hora: la Contraloría constató que 59 de 111 cuentas y títulos públicos en ueno bank no tuvieron análisis de riesgo, por más de USD 26 millones y más de G. 930.000 millones.",
+   "refs": [
+    "bot:event:0455"
+   ]
+  },
+  {
+   "en": "La Nación: the Comptroller told Deputies that more than G. 5.2 trillion of public funds were exposed in Ueno Bank; ABC Color questions its claim of earlier warnings.",
+   "es": "La Nación: la Contraloría informó a Diputados que más de G. 5,2 billones de fondos públicos estuvieron expuestos en Ueno Bank; ABC Color cuestiona su afirmación de advertencias previas.",
+   "refs": [
+    "bot:event:0456",
+    "bot:event:0457"
+   ]
+  },
+  {
+   "en": "Última Hora: former Asunción mayor Óscar Rodríguez says he refused to open a municipal account in Ueno Bank and clashed with then-President Peña.",
+   "es": "Última Hora: el exintendente de Asunción Óscar Rodríguez dice que se negó a habilitar una cuenta municipal en ueno bank y se enfrentó con el entonces presidente Peña.",
+   "refs": [
+    "bot:event:0458"
+   ]
+  },
+  {
+   "en": "ABC Color corroborates the libertad ambulatoria and G. 1,500 million bond for Luis Ernesto Angulo Rivera in case 89/2026.",
+   "es": "ABC Color corrobora la libertad ambulatoria y la fianza de G. 1.500 millones para Luis Ernesto Angulo Rivera en la causa 89/2026.",
+   "refs": [
+    "bot:event:0459"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-COL-107 not delivered: Última Hora investigation (27 Dec) on the merger expense trust; single-outlet analysis. https://www.ultimahora.com/el-fideicomiso-de-ueno-g-2-5-billones-en-gastos-licencias-ajenas-y-un-activo-que-no-aparecio",
+  "C-PUB-92: La Nación says the Deputies resolution had 16 points; ABC Color says 15 questions. Delivered as separate rows.",
+  "C-MUN-89: Última Hora lead says two sight accounts; body and earlier CGR audit say four. Noted in the row."
+ ]
+}
