@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-28T06:49:07.401358-08:00",
+ "dossier_version": "v11.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-28_0649.json",
+ "previous_run": "2026-12-27_1842",
+ "rows_added": {
+  "sources": [
+   "src:abc-color-2026-12-28-juez-procesa-santiago-pena-poligrafo-luz-candado",
+   "src:ultimahora-2026-12-28-contraloria-corte-investigacion-depositos-ueno",
+   "src:ultimahora-2026-12-28-cgr-ande-16-cci-ueno",
+   "src:economia-virtual-2026-12-28-bcp-flexibilizacion-deudores-ueno"
+  ],
+  "events": [
+   "bot:event:0461",
+   "bot:event:0462",
+   "bot:event:0463",
+   "bot:event:0464"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-94": [
+   "bot:event:0461"
+  ],
+  "C-PUB-94": [
+   "bot:event:0462"
+  ],
+  "C-PUB-95": [
+   "bot:event:0463"
+  ],
+  "C-CB-52": [
+   "bot:event:0464"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PUB-96",
+   "reason": "ABC Color's own single-outlet analysis of Itaipú's reply to prosecutors; no other outlet corroborates it in this window (single-source investigation policy: skipped, flagged in needs_human)."
+  },
+  {
+   "claim": "C-DIR-49",
+   "reason": "Concerns relatives of Miguel Vázquez named in a private fraud complaint, not an official act; they are not charged. Also follows a complaint previously skipped (C-DIR-43/44)."
+  },
+  {
+   "claim": "C-MUN-92",
+   "reason": "No-development monitoring claim (Barrio Ueno land scheme, municipal funds, 13 Nov complaint)."
+  },
+  {
+   "claim": "C-OTH-154",
+   "reason": "Recaps, print reprints and commentary without new underlying facts."
+  },
+  {
+   "claim": "C-OTH-155",
+   "reason": "Social-media monitoring only (Low)."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge admitted the imputation and processed former President Santiago Peña and four military officers in the Luz Candado polygraph case, with measures hearings set for 11 January 2027.",
+   "es": "Un juez admitió la imputación y procesó al expresidente Santiago Peña y a cuatro militares en el caso del polígrafo a Luz Candado, con audiencias de medidas fijadas para el 11 de enero de 2027.",
+   "refs": [
+    "bot:event:0461"
+   ]
+  },
+  {
+   "en": "The Comptroller recommended that the Supreme Court open an internal investigation over its G. 250.4 million in Ueno Bank, citing incomplete documentation.",
+   "es": "La Contraloría recomendó a la Corte Suprema abrir una investigación interna sobre sus G. 250,4 millones en ueno bank, por documentación incompleta.",
+   "refs": [
+    "bot:event:0462"
+   ]
+  },
+  {
+   "en": "The Comptroller warned ANDE about 16 prepaid letters of credit worth USD 46.9 million at Ueno Bank with no counterpart in Central Bank statements.",
+   "es": "La Contraloría alertó a la ANDE sobre 16 cartas de crédito prepagadas por USD 46,9 millones en ueno bank sin contrapartida en los extractos del Banco Central.",
+   "refs": [
+    "bot:event:0463"
+   ]
+  },
+  {
+   "en": "The Central Bank set temporary relief until 31 May 2027 for debtors affected by the climate emergency or the Ueno Bank resolution.",
+   "es": "El Banco Central fijó alivios transitorios hasta el 31 de mayo de 2027 para deudores afectados por la emergencia climática o la resolución de Ueno Bank.",
+   "refs": [
+    "bot:event:0464"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PUB-96 (ABC Color, Itaipú note E/JE/176/2026 blaming the BCP; no per-bank exposure limit) skipped as a single-outlet analysis; reviewer may wish to add it.",
+  "C-DIR-49 (statements due from Miguel Vázquez's father and stepmother after a private fraud complaint) skipped under the relatives rule."
+ ]
+}
