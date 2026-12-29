@@ -1,0 +1,133 @@
+{
+ "generated_at": "2026-12-29T12:40:38.030525-08:00",
+ "dossier_version": "v12.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-29_1240.json",
+ "previous_run": "2026-12-29_0644",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-29-justicia-investiga-celulares-prision-ueno",
+   "src:observador-2026-12-29-apelacion-confirma-prision-pereira-argana",
+   "src:abc-2026-12-29-filizzola-pide-integrar-comision-ueno",
+   "src:ultimahora-2026-12-29-ips-amplia-bancos-prestamos",
+   "src:abc-2026-12-29-limpio-ediles-informes-fondos-ueno",
+   "src:abc-2026-12-29-nueva-colombia-fondos-ueno",
+   "src:1000noticias-2026-12-29-corte-remitio-documentos-contraloria",
+   "src:mitic-2026-12-29-identidad-electronica-consultas-ueno",
+   "src:abc-2026-12-29-suspenden-indagatoria-familiares-vazquez"
+  ],
+  "events": [
+   "bot:event:0483",
+   "bot:event:0484",
+   "bot:event:0485",
+   "bot:event:0486",
+   "bot:event:0487",
+   "bot:event:0488",
+   "bot:event:0489",
+   "bot:event:0490",
+   "bot:event:0491"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-DIR-53": [
+   "bot:event:0483"
+  ],
+  "C-IPS-63": [
+   "bot:event:0484"
+  ],
+  "C-OTH-165": [
+   "bot:event:0485"
+  ],
+  "C-IPS-64": [
+   "bot:event:0486"
+  ],
+  "C-PUB-97": [
+   "bot:event:0487",
+   "bot:event:0488"
+  ],
+  "C-PUB-94": [
+   "bot:event:0489"
+  ],
+  "C-CB-54": [
+   "bot:event:0490"
+  ],
+  "C-DIR-52": [
+   "bot:event:0491"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-COL-110",
+   "reason": "Single-outlet report based on the account of an investors' spokesperson."
+  },
+  {
+   "claim": "C-PUB-99",
+   "reason": "Single-outlet report of a legislator's unverified accusations against named people."
+  },
+  {
+   "claim": "C-PUB-98",
+   "reason": "Additional confirmation only; charges already delivered in the previous run."
+  },
+  {
+   "claim": "C-LEG-131",
+   "reason": "Additional details from a social-media post only; raids already delivered."
+  },
+  {
+   "claim": "C-MUN-96",
+   "reason": "No development on Barrio Ueno or Asunción municipal funds."
+  },
+  {
+   "claim": "C-OTH-166",
+   "reason": "Social-media monitoring only (Low)."
+  },
+  {
+   "claim": "C-OTH-167",
+   "reason": "Political commentary and recaps."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Justice Ministry says it seized mobile phones from two detainees in the Ueno Bank case; both are presumed innocent.",
+   "es": "El Ministerio de Justicia informa que incautó celulares a dos detenidos por el caso Ueno Bank; ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0483"
+   ]
+  },
+  {
+   "en": "El Observador reports that an appeals court upheld preventive detention for two former IPS council members; both are presumed innocent.",
+   "es": "El Observador informa que un tribunal de apelaciones ratificó la prisión preventiva de dos exconsejeros del IPS; ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0484"
+   ]
+  },
+  {
+   "en": "Senator Filizzola asked to join the Senate's Ueno Bank investigative commission, which has not yet been formed.",
+   "es": "El senador Filizzola pidió integrar la comisión del Senado sobre Ueno Bank, que aún no fue conformada.",
+   "refs": [
+    "bot:event:0485"
+   ]
+  },
+  {
+   "en": "Última Hora details IPS agreements with five banks for loan disbursements after the Ueno Bank collapse.",
+   "es": "Última Hora detalla los acuerdos del IPS con cinco bancos para desembolsar préstamos tras la caída de Ueno Bank.",
+   "refs": [
+    "bot:event:0486"
+   ]
+  },
+  {
+   "en": "The Supreme Court president says the court sent the comptroller all requested documents on its Ueno Bank funds.",
+   "es": "El presidente de la Corte Suprema afirma que remitió a la Contraloría todos los documentos solicitados sobre sus fondos en Ueno Bank.",
+   "refs": [
+    "bot:event:0489"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-IPS-63: only El Observador reported the appeals ruling upholding preventive detention of two former IPS council members.",
+  "C-COL-110: single-outlet report (ABC Color) that the BCP met Cadiem investors and, according to their spokesperson, promised responses in January 2027.",
+  "C-PUB-94: reports on 29 December differ on whether the Supreme Court was still preparing documents for the comptroller or had already sent all of them.",
+  "C-PUB-97: ABC gives both G. 157 million immobilised and G. 150,010,206 in three current accounts for Nueva Colombia; Última Hora earlier gave G. 157,279,206."
+ ]
+}
