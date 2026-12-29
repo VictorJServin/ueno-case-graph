@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-12-29T06:44:27.798453-08:00",
+ "dossier_version": "v12.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-29_0644.json",
+ "previous_run": "2026-12-28_1847",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2026-12-29-conatel-imputacion-seis-exautoridades",
+   "src:abc-2026-12-29-dnit-exoneracion-vehiculos-grupo-vazquez",
+   "src:abc-2026-12-29-dnit-respuesta-exoneracion-vehiculos",
+   "src:adn-2026-12-29-bcp-plataforma-consultas-ueno",
+   "src:hoy-2026-12-29-bcp-plataforma-consultas-fallas",
+   "src:abc-2026-12-29-carvallo-sigue-preso-emboscada"
+  ],
+  "events": [
+   "bot:event:0477",
+   "bot:event:0478",
+   "bot:event:0479",
+   "bot:event:0480",
+   "bot:event:0481",
+   "bot:event:0482"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-98": [
+   "bot:event:0477"
+  ],
+  "C-OWN-10": [
+   "bot:event:0478",
+   "bot:event:0479"
+  ],
+  "C-CB-54": [
+   "bot:event:0480",
+   "bot:event:0481"
+  ],
+  "C-LEG-130": [
+   "bot:event:0482"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-DIR-52",
+   "reason": "Suspension of investigative statements reported only by local media on X; social media only."
+  },
+  {
+   "claim": "C-DIR-50",
+   "reason": "Cross-reference only; the suspension update is known only from social media."
+  },
+  {
+   "claim": "C-LEG-134",
+   "reason": "Single-outlet report of a private lawyer's allegations; conflicting figures with earlier complaint."
+  },
+  {
+   "claim": "C-COL-109",
+   "reason": "Single-outlet report (ABC Color) of a planned investors' protest."
+  },
+  {
+   "claim": "C-CB-55",
+   "reason": "Mostly retrospective single-outlet report; transfer status not corroborated by another outlet."
+  },
+  {
+   "claim": "C-OTH-162",
+   "reason": "Previously uncaptured Taiwan article published before the window; wider context."
+  },
+  {
+   "claim": "C-MUN-95",
+   "reason": "No development on Barrio Ueno or Asunción municipal funds."
+  },
+  {
+   "claim": "C-OTH-163",
+   "reason": "Social-media monitoring only (Low)."
+  },
+  {
+   "claim": "C-OTH-164",
+   "reason": "Recaps, commentary and opinion."
+  },
+  {
+   "claim": "C-PUB-69",
+   "reason": "No material change; Última Hora republished earlier public-deposit figures."
+  },
+  {
+   "claim": "C-PUB-94",
+   "reason": "Update known only from Radio 780 AM on X; linked article returned 403."
+  },
+  {
+   "claim": "C-CB-53",
+   "reason": "Additional reports of the same customer complaints; no material change."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Prosecutors charged six former Conatel officials over an alleged irregular placement of G. 50,000 million in Ueno Bank; all are presumed innocent.",
+   "es": "La Fiscalía imputó a seis exautoridades de Conatel por una presunta colocación irregular de G. 50.000 millones en Ueno Bank; todos se presumen inocentes.",
+   "refs": [
+    "bot:event:0477"
+   ]
+  },
+  {
+   "en": "The BCP opened a consultation service for former Ueno clients; Hoy reports that some users cannot access it.",
+   "es": "El BCP habilitó un servicio de consulta para exclientes de Ueno; Hoy informa que algunos usuarios no pueden acceder.",
+   "refs": [
+    "bot:event:0480",
+    "bot:event:0481"
+   ]
+  },
+  {
+   "en": "The comptroller questioned a tax exemption for two Grupo Vázquez vehicles; the tax authority director says the exemption applies to all importers.",
+   "es": "La Contraloría cuestionó la exoneración de impuestos a dos vehículos de Grupo Vázquez; el director de la DNIT dice que la exoneración alcanza a todos los importadores.",
+   "refs": [
+    "bot:event:0478",
+    "bot:event:0479"
+   ]
+  },
+  {
+   "en": "ABC Color published the judge's reasons for keeping Carlos Carvallo at Emboscada; he is presumed innocent.",
+   "es": "ABC Color publicó los fundamentos del juez para mantener a Carlos Carvallo en Emboscada; se presume inocente.",
+   "refs": [
+    "bot:event:0482"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-DIR-52: two local media accounts on X report that the 29 December investigative statements by two relatives of Miguel Vázquez were suspended; no press article or official notice was located.",
+  "C-LEG-134: ABC Color quotes Nubicom Argentina's lawyer saying the company received USD 4.9 million for its shares; the earlier complaint recorded a US$ 4.6 million transfer. Both mention US$ 2.9 million as the remainder.",
+  "C-COL-109: single-outlet report on the Cadiem investors' protest called for 29 December."
+ ]
+}
