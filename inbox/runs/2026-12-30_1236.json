@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-30T12:36:21.339304-08:00",
+ "dossier_version": "v12.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-30_1236.json",
+ "previous_run": "2026-12-30_0640",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-30-cgr-detecta-otros-g-20000-millones-conatel",
+   "src:observador-2026-12-30-confirman-prision-preventiva-gsr",
+   "src:observador-2026-12-30-jubilacion-victor-insfran",
+   "src:abc-2026-12-30-juez-admite-querella-luz-candado",
+   "src:abc-2026-12-30-fiscalia-abre-investigacion-destruccion-evidencias",
+   "src:ultimahora-2026-12-30-mora-defensa-conversion-ueno",
+   "src:lanacion-2026-12-30-diputados-piden-mef-fondos-publicos-ueno",
+   "src:ultimahora-2026-12-30-bachi-comision-investigacion-receso",
+   "src:elnacional-2026-12-30-leite-secreto-bancario-ueno",
+   "src:abc-2026-12-30-conatel-licencia-nubicom",
+   "src:lanacion-2026-12-30-fge-caso-ueno-desafios",
+   "src:ultimahora-2026-12-30-compras-tarjetas-noviembre"
+  ],
+  "events": [
+   "bot:event:0506",
+   "bot:event:0507",
+   "bot:event:0508",
+   "bot:event:0509",
+   "bot:event:0510",
+   "bot:event:0511",
+   "bot:event:0512",
+   "bot:event:0513",
+   "bot:event:0514",
+   "bot:event:0515",
+   "bot:event:0516",
+   "bot:event:0517"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-103": [
+   "bot:event:0506"
+  ],
+  "C-LEG-138": [
+   "bot:event:0507"
+  ],
+  "C-IPS-67": [
+   "bot:event:0508"
+  ],
+  "C-PEN-97": [
+   "bot:event:0509"
+  ],
+  "C-PEN-98": [
+   "bot:event:0510"
+  ],
+  "C-CB-59": [
+   "bot:event:0511"
+  ],
+  "C-PUB-104": [
+   "bot:event:0512"
+  ],
+  "C-OTH-174": [
+   "bot:event:0513"
+  ],
+  "C-OTH-175": [
+   "bot:event:0514"
+  ],
+  "C-LEG-139": [
+   "bot:event:0515"
+  ],
+  "C-LEG-140": [
+   "bot:event:0516"
+  ],
+  "C-COL-111": [
+   "bot:event:0517"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-CB-60",
+   "reason": "Social-media posts only"
+  },
+  {
+   "claim": "C-CB-61",
+   "reason": "Social-media post only; speaker not identified"
+  },
+  {
+   "claim": "C-MUN-99",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-OTH-176",
+   "reason": "Social-media monitoring and opinion"
+  },
+  {
+   "claim": "C-LEG-110",
+   "reason": "Added detail from social-media post only"
+  },
+  {
+   "claim": "C-PUB-98",
+   "reason": "Additional sources; already covered by bot:event:0498 and bot:event:0499; conflicting count appears only in a social-media post"
+  },
+  {
+   "claim": "C-OWN-10",
+   "reason": "Minor additional context on an earlier tax-exemption report already delivered"
+  },
+  {
+   "claim": "C-DIR-53",
+   "reason": "Additional detail from social-media post only"
+  },
+  {
+   "claim": "C-COL-110",
+   "reason": "Additional detail from social-media post repeating an earlier meeting"
+  },
+  {
+   "claim": "C-LEG-136",
+   "reason": "New development delivered under C-LEG-138"
+  },
+  {
+   "claim": "C-IPS-66",
+   "reason": "Social-media post repeating earlier information"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A court admitted the Candado family's adhesive complaint against Santiago Peña and four military officers; all are presumed innocent.",
+   "es": "Un juzgado admitió la querella adhesiva de la familia de Luz Candado contra Santiago Peña y cuatro militares; todos se presumen inocentes.",
+   "refs": [
+    "bot:event:0509"
+   ]
+  },
+  {
+   "en": "The Attorney General opened a separate investigation arising from the polygraph case.",
+   "es": "La fiscala general abrió una investigación separada derivada del caso del polígrafo.",
+   "refs": [
+    "bot:event:0510"
+   ]
+  },
+  {
+   "en": "ABC Color reported that the Conatel charging document omits an additional G. 20,000 million transfer flagged by the comptroller.",
+   "es": "ABC Color informó que la imputación sobre Conatel omite una transferencia adicional de G. 20.000 millones señalada por la Contraloría.",
+   "refs": [
+    "bot:event:0506"
+   ]
+  },
+  {
+   "en": "Judge Otazú maintained the detention of GSR Security's director and partially lifted an attachment affecting a former IPS council member; both defendants are presumed innocent.",
+   "es": "El juez Otazú mantuvo la prisión del director de GSR Security y levantó parcialmente un embargo que afectaba a un exconsejero del IPS; ambos imputados se presumen inocentes.",
+   "refs": [
+    "bot:event:0507",
+    "bot:event:0508"
+   ]
+  },
+  {
+   "en": "The Chamber of Deputies asked the Finance Ministry for details of public funds deposited in Ueno Bank.",
+   "es": "La Cámara de Diputados pidió al Ministerio de Economía detalles de los fondos públicos depositados en Ueno Bank.",
+   "refs": [
+    "bot:event:0512"
+   ]
+  },
+  {
+   "en": "Congress president Basilio Núñez said he would push to install the Senate's Ueno investigative commission during the recess.",
+   "es": "El presidente del Congreso, Basilio Núñez, afirmó que impulsará la instalación de la comisión investigadora del Senado sobre Ueno durante el receso.",
+   "refs": [
+    "bot:event:0513"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PEN-97: Última Hora says the Candado complaint was filed on 29 Dec 2026; ABC Color says 30 Dec 2026.",
+  "C-OTH-174: Última Hora names five senators interested in the Senate commission; Agenda Paraguay reports eight.",
+  "C-LEG-138 and C-IPS-67: single Paraguayan outlet reports judicial decisions; delivered as medium confidence, following the previous run's practice for court decisions.",
+  "C-PUB-98: a state agency X post says five persons were charged over Conatel; other reports say six.",
+  "C-LEG-138: El Observador names Judge Otazú; an earlier Radio 780 AM post said the appeals court sent the review to Judge Estigarribia.",
+  "Link check on 30 Dec 2026 midday: 1000 Noticias and a few other sites failed to connect; existing links retained and flagged in the dossier."
+ ]
+}
