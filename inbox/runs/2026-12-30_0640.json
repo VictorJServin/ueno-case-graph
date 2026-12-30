@@ -1,0 +1,131 @@
+{
+ "generated_at": "2026-12-30T06:40:32.319232-08:00",
+ "dossier_version": "v12.3",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-30_0640.json",
+ "previous_run": "2026-12-29_1843",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-30-juez-admite-imputacion-conatel",
+   "src:hoy-2026-12-30-bcp-habilita-reclamos-deudas-ueno",
+   "src:hoy-2026-12-30-rey-almada-celulares-sumarios",
+   "src:observador-2026-12-30-cantero-itaipu-investigaciones",
+   "src:ultimahora-2026-12-30-ahorristas-cierran-ano-ueno",
+   "src:adn-2026-12-30-cantero-fiscalia-desafio-ueno",
+   "src:1000noticias-2026-12-30-juez-advertencia-abogados-grupo-vazquez"
+  ],
+  "events": [
+   "bot:event:0499",
+   "bot:event:0500",
+   "bot:event:0501",
+   "bot:event:0502",
+   "bot:event:0503",
+   "bot:event:0504",
+   "bot:event:0505"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-101": [
+   "bot:event:0499"
+  ],
+  "C-CB-57": [
+   "bot:event:0500"
+  ],
+  "C-DIR-53": [
+   "bot:event:0501"
+  ],
+  "C-PUB-102": [
+   "bot:event:0502",
+   "bot:event:0504"
+  ],
+  "C-CB-58": [
+   "bot:event:0503"
+  ],
+  "C-LEG-137": [
+   "bot:event:0505"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-136",
+   "reason": "Accessible reports are social-media posts only; linked news article could not be opened."
+  },
+  {
+   "claim": "C-IPS-66",
+   "reason": "New IPS information reported only in social-media posts."
+  },
+  {
+   "claim": "C-PEN-96",
+   "reason": "Speculation about possible release and political commentary; no change in detention."
+  },
+  {
+   "claim": "C-MUN-98",
+   "reason": "No development on Barrio Ueno or Asunción municipal funds."
+  },
+  {
+   "claim": "C-OTH-172",
+   "reason": "Social-media monitoring only (Low)."
+  },
+  {
+   "claim": "C-OTH-173",
+   "reason": "Political commentary and no development."
+  },
+  {
+   "claim": "C-IPS-63",
+   "reason": "Additional confirmation only; appeals ruling already delivered."
+  },
+  {
+   "claim": "C-LEG-133",
+   "reason": "Recap of previously delivered Salta raids; additional comment only on social media."
+  },
+  {
+   "claim": "C-DIR-43",
+   "reason": "Additional complainant account only on social media."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge admitted the charges against six former Conatel officials and set hearings for 18 January 2027; all six are presumed innocent.",
+   "es": "Un juez admitió la imputación contra seis exautoridades de Conatel y fijó audiencias para el 18 de enero de 2027; los seis se presumen inocentes.",
+   "refs": [
+    "bot:event:0499"
+   ]
+  },
+  {
+   "en": "The Attorney General said investigations into Itaipú deposits at Ueno Bank will continue as far as the evidence allows.",
+   "es": "La fiscala general dijo que las investigaciones sobre los depósitos de Itaipú en Ueno Bank continuarán hasta donde lleguen las evidencias.",
+   "refs": [
+    "bot:event:0502"
+   ]
+  },
+  {
+   "en": "The Justice Ministry opened disciplinary proceedings over phones seized from Julio Rey and Miguel Ángel Almada; both are presumed innocent.",
+   "es": "El Ministerio de Justicia abrió sumarios por los celulares incautados a Julio Rey y Miguel Ángel Almada; ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0501"
+   ]
+  },
+  {
+   "en": "The central bank offered an email channel for inquiries from former Ueno Bank customers.",
+   "es": "El Banco Central habilitó un correo para consultas de exclientes de Ueno Bank.",
+   "refs": [
+    "bot:event:0500"
+   ]
+  },
+  {
+   "en": "Affected depositors are preparing a trust proposal for the liquidation stage.",
+   "es": "Los ahorristas afectados preparan una propuesta de fideicomiso para la etapa de liquidación.",
+   "refs": [
+    "bot:event:0503"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-137: only 1000 Noticias reported the judge's warning to Grupo Vázquez's lawyers; delivered as medium confidence because it describes a numbered court ruling.",
+  "C-PUB-102: El Observador quotes the Attorney General denying that there was no investigation into Itaipú deposits; Cuarto Poder on X reports she said there were so far no elements to proceed against Itaipú authorities.",
+  "C-PUB-101: earlier sources still differ on whether prosecutors requested house arrest for all six former Conatel officials or excluded Neri González.",
+  "C-LEG-136 and C-IPS-66: appeals court order on GSR Security owner's detention and IPS statement on recovery of funds were found only on social media."
+ ]
+}
