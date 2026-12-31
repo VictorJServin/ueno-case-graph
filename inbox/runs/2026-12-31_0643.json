@@ -1,0 +1,141 @@
+{
+ "generated_at": "2026-12-31T06:43:47.339644-08:00",
+ "dossier_version": "v12.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-31_0643.json",
+ "previous_run": "2026-12-30_1835",
+ "rows_added": {
+  "sources": [
+   "src:1000noticias-2026-12-31-apelacion-confirma-prision-mora",
+   "src:1000noticias-2026-12-31-libera-parcialmente-jubilaciones-ips",
+   "src:lanacion-2026-12-31-bcp-devolucion-ahorros-enero",
+   "src:hoy-2026-12-31-mas-de-1100-ahorristas-sin-cobrar",
+   "src:lanacion-2026-12-31-fiscal-imputaciones-pena-pruebas"
+  ],
+  "events": [
+   "bot:event:0521",
+   "bot:event:0522",
+   "bot:event:0523",
+   "bot:event:0524",
+   "bot:event:0525"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-143": [
+   "bot:event:0521"
+  ],
+  "C-CB-63": [
+   "bot:event:0522",
+   "bot:event:0523"
+  ],
+  "C-IPS-69": [
+   "bot:event:0524"
+  ],
+  "C-PEN-101": [
+   "bot:event:0525"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-CB-64",
+   "reason": "Social-media posts only for the G. 5.9 trillion figure"
+  },
+  {
+   "claim": "C-CB-65",
+   "reason": "The net-shortfall estimate was reported only on X; the newspaper mentions only a general estimate"
+  },
+  {
+   "claim": "C-CB-66",
+   "reason": "Mostly restates the existing BCP consultation process"
+  },
+  {
+   "claim": "C-OTH-178",
+   "reason": "Cabinet appointment peripheral to the Ueno case"
+  },
+  {
+   "claim": "C-OTH-179",
+   "reason": "Political opinion and general statements about a parliamentary commission"
+  },
+  {
+   "claim": "C-COL-112",
+   "reason": "Year-end retrospective; no new development"
+  },
+  {
+   "claim": "C-MUN-101",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-OTH-180",
+   "reason": "Social-media monitoring; individual comments are unverified"
+  },
+  {
+   "claim": "C-DIR-56",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-LEG-128",
+   "reason": "Update delivered under C-LEG-143"
+  },
+  {
+   "claim": "C-IPS-67",
+   "reason": "Update delivered under C-IPS-69"
+  },
+  {
+   "claim": "C-IPS-63",
+   "reason": "Additional corroborating source only; previously delivered ruling"
+  },
+  {
+   "claim": "C-PEN-99",
+   "reason": "Additional corroborating source only"
+  },
+  {
+   "claim": "C-PUB-102",
+   "reason": "Additional coverage of a previously recorded statement"
+  },
+  {
+   "claim": "C-PUB-104",
+   "reason": "Additional corroborating source only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "An appeals court upheld the preventive detention of former BCP director Miguel Ángel Mora, who is presumed innocent.",
+   "es": "Un Tribunal de Apelación confirmó la prisión preventiva del exdirector del BCP Miguel Ángel Mora, quien se presume inocente.",
+   "refs": [
+    "bot:event:0521"
+   ]
+  },
+  {
+   "en": "The BCP reported that, as of 30 December, 1,865,000 Ueno depositors had been fully paid and 1,139 remained in the payment process.",
+   "es": "El BCP informó que, al 30 de diciembre, 1.865.000 ahorristas de Ueno habían cobrado la totalidad y 1.139 seguían en proceso de pago.",
+   "refs": [
+    "bot:event:0522",
+    "bot:event:0523"
+   ]
+  },
+  {
+   "en": "Judge Otazú partially lifted attachments to release pension payments of two former IPS officials, who are presumed innocent.",
+   "es": "El juez Otazú levantó parcialmente embargos para liberar jubilaciones de dos exautoridades del IPS, quienes se presumen inocentes.",
+   "refs": [
+    "bot:event:0524"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "A further 304 depositors are expected to be covered by the fourth tender next week, leaving 835; repayment may continue until the end of January 2027.",
+   "es": "Se prevé que la cuarta licitación cubra a otros 304 ahorristas la próxima semana y queden 835; la devolución podría continuar hasta finales de enero de 2027.",
+   "refs": [
+    "bot:event:0522",
+    "bot:event:0523"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-CB-63: La Nación and Radio 780 AM attribute the BCP repayment statements to Pedro Acosta; Diario HOY names Pedro Costas. Radio 780 AM reported 1,867,000 settled account balances and said four tenders had been closed.",
+  "C-IPS-69: the release of Jorge Brítez's pensions is reported by one outlet citing court orders; delivered as medium confidence.",
+  "C-CB-64 and C-CB-65: BCP figures of G. 5.9 trillion still needed and a USD 2,000 million net shortfall were found only in Radio 780 AM posts on X.",
+  "Link check on 31 Dec 2026 morning PT: gaceta7745 and cgr_diputados_16_114 failed to connect; ppy_senado_agenda redirected to an account-suspended page. Existing links retained and flagged in the dossier."
+ ]
+}
