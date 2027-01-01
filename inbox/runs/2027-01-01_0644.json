@@ -1,0 +1,134 @@
+{
+ "generated_at": "2027-01-01T06:44:43.654937-08:00",
+ "dossier_version": "v12.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2027-01-01_0644.json",
+ "previous_run": "2026-12-31_1236",
+ "rows_added": {
+  "sources": [
+   "src:abc-2027-01-01-55-imputados-caso-ueno",
+   "src:cuartopoder-2027-01-01-consejo-ips-solidaridad-imputados",
+   "src:5dias-2027-01-01-bcp-extiende-liberacion-encaje-legal"
+  ],
+  "events": [
+   "bot:event:0529",
+   "bot:event:0530",
+   "bot:event:0531"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-144": [
+   "bot:event:0529"
+  ],
+  "C-IPS-71": [
+   "bot:event:0530"
+  ],
+  "C-CB-68": [
+   "bot:event:0531"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-181",
+   "reason": "Additional corroborating source only; presidential message peripheral to the Ueno case"
+  },
+  {
+   "claim": "C-COL-114",
+   "reason": "General macroeconomic forecast; no Ueno-specific development"
+  },
+  {
+   "claim": "C-PEN-104",
+   "reason": "Police-promotion bill peripheral to the Ueno case"
+  },
+  {
+   "claim": "C-PEN-105",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-MUN-104",
+   "reason": "No new development on municipal funds or Barrio Ueno"
+  },
+  {
+   "claim": "C-DIR-58",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-PUB-107",
+   "reason": "Social-media commentary; low confidence"
+  },
+  {
+   "claim": "C-IPS-70",
+   "reason": "No new development; recirculation of earlier IPS appointment"
+  },
+  {
+   "claim": "C-OTH-184",
+   "reason": "Political commentary peripheral to the Ueno case"
+  },
+  {
+   "claim": "C-OTH-185",
+   "reason": "Social-media monitoring; low confidence"
+  },
+  {
+   "claim": "C-PEN-106",
+   "reason": "No change in Peña case; remaining content is political opinion"
+  },
+  {
+   "claim": "C-MUN-105",
+   "reason": "No new development on municipal funds or Barrio Ueno"
+  },
+  {
+   "claim": "C-DIR-59",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-IPS-72",
+   "reason": "Political opinion and allegations by a senator; no new development"
+  },
+  {
+   "claim": "C-OTH-186",
+   "reason": "Retrospective commentary; no new development"
+  },
+  {
+   "claim": "C-COL-115",
+   "reason": "Retrospective coverage; no new development"
+  },
+  {
+   "claim": "C-OTH-187",
+   "reason": "Social-media monitoring; low confidence"
+  },
+  {
+   "claim": "C-PUB-99",
+   "reason": "Recirculation on social media of an earlier announcement; no new development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "ABC Color reports 55 people charged and 19 in preventive detention in the Ueno case and related proceedings; all are presumed innocent.",
+   "es": "ABC Color informa que hay 55 imputados y 19 personas con prisión preventiva en el caso Ueno y sus derivaciones; todas se presumen inocentes.",
+   "refs": [
+    "bot:event:0529"
+   ]
+  },
+  {
+   "en": "The IPS council expressed solidarity with charged former officials, prompting criticism from a retirees' leader.",
+   "es": "El Consejo del IPS expresó solidaridad con exautoridades imputadas, lo que provocó críticas de un dirigente de jubilados.",
+   "refs": [
+    "bot:event:0530"
+   ]
+  },
+  {
+   "en": "5Días detailed the BCP's extension to 29 January 2027 of banks' use of legal reserves to buy or repurchase securities.",
+   "es": "5Días detalló la extensión por el BCP, hasta el 29 de enero de 2027, del uso del encaje legal por los bancos para comprar o recomprar títulos.",
+   "refs": [
+    "bot:event:0531"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-144: ABC Color reports 55 charged persons on 1 January 2027; La Nación reported 37 on 30 December 2026 (bot:event:0516). ABC does not explain the difference; possibly a broader count including related proceedings.",
+  "C-IPS-71: reported only by Cuarto Poder; the original IPS statement dated 29 December 2026 was not located. Cuarto Poder gives an alleged loss of USD 517 million, whereas earlier reports give USD 516 million for IPS funds at Ueno. Delivered as medium confidence.",
+  "Link check on 1 Jan 2027 morning PT: ppy_senado_agenda, pj_basel_77 and cgr_diputados_16_114 failed; existing links retained and flagged in the dossier."
+ ]
+}
