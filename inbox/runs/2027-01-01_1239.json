@@ -1,0 +1,122 @@
+{
+ "generated_at": "2027-01-01T12:39:02.851935-08:00",
+ "dossier_version": "v13.0",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2027-01-01_1239.json",
+ "previous_run": "2027-01-01_0644",
+ "rows_added": {
+  "sources": [
+   "src:cuartopoder-2027-01-01-justicia-amplia-transferencia-ueno-cash-dolares",
+   "src:abc-2027-01-01-tsje-niega-riesgo-padron-ueno-itti",
+   "src:abc-2027-01-01-contadores-solicitan-dnit-medidas-ueno",
+   "src:ministerio-publico-2026-12-30-rendicion-cuentas-caso-ueno"
+  ],
+  "events": [
+   "bot:event:0532",
+   "bot:event:0533",
+   "bot:event:0534",
+   "bot:event:0535"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-116": [
+   "bot:event:0532"
+  ],
+  "C-LEG-145": [
+   "bot:event:0533"
+  ],
+  "C-OTH-188": [
+   "bot:event:0534"
+  ],
+  "C-PUB-108": [
+   "bot:event:0535"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-189",
+   "reason": "Political opinion by a senator"
+  },
+  {
+   "claim": "C-MUN-106",
+   "reason": "No new development on municipal funds or Barrio Ueno"
+  },
+  {
+   "claim": "C-PEN-107",
+   "reason": "No change in Peña case; remaining content is contextual"
+  },
+  {
+   "claim": "C-DIR-60",
+   "reason": "Social-media post only; no change in custody or ownership"
+  },
+  {
+   "claim": "C-OTH-190",
+   "reason": "Social-media monitoring; low confidence"
+  },
+  {
+   "claim": "C-LEG-76",
+   "reason": "Additional working source for a link-check failure only"
+  },
+  {
+   "claim": "C-IPS-47",
+   "reason": "Repeat report of an earlier house-arrest order; no new decision"
+  },
+  {
+   "claim": "C-LEG-140",
+   "reason": "Additional official source; new official details delivered under C-LEG-145"
+  },
+  {
+   "claim": "C-DIR-54",
+   "reason": "Social-media post only"
+  },
+  {
+   "claim": "C-LEG-144",
+   "reason": "Additional official source on the conflicting count; delivered under C-LEG-145"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A court authorised up to USD 504,637.36 more for redemptions from the Ueno Cash Dólares mutual fund.",
+   "es": "La Justicia autorizó hasta USD 504.637,36 adicionales para rescates del fondo mutuo Ueno Cash Dólares.",
+   "refs": [
+    "bot:event:0532"
+   ]
+  },
+  {
+   "en": "The Public Ministry officially reported 37 people charged in two Ueno cases and about USD 35.1 million in seized assets; all charged persons are presumed innocent.",
+   "es": "El Ministerio Público informó oficialmente que hay 37 imputados en dos causas de Ueno y unos USD 35,1 millones en bienes incautados; todas las personas imputadas se presumen inocentes.",
+   "refs": [
+    "bot:event:0533"
+   ]
+  },
+  {
+   "en": "An electoral authority official denied any risk to electoral data following Senate inquiries concerning Ueno and Itti.",
+   "es": "Un funcionario de la Justicia Electoral negó riesgos para los datos electorales tras los pedidos del Senado sobre Ueno e Itti.",
+   "refs": [
+    "bot:event:0534"
+   ]
+  },
+  {
+   "en": "Accounting groups asked the tax authority for exceptional relief for taxpayers affected by the Ueno collapse and floods.",
+   "es": "Gremios contables pidieron a la autoridad tributaria medidas excepcionales para contribuyentes afectados por la caída de Ueno y las inundaciones.",
+   "refs": [
+    "bot:event:0535"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Court order A.I. No. 459 of 29 December 2026 authorises up to USD 504,637.36 for Ueno Cash Dólares redemptions through Investor Casa de Bolsa; completion has not been reported.",
+   "es": "El A.I. N.º 459 del 29 de diciembre de 2026 autoriza hasta USD 504.637,36 para rescates de Ueno Cash Dólares a través de Investor Casa de Bolsa; no se informó que la transferencia se haya completado.",
+   "refs": [
+    "bot:event:0532"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-LEG-145: the Public Ministry's official 30 December 2026 account confirms 37 charged persons in two criminal proceedings; ABC Color reported 55 charged on 1 January 2027 (bot:event:0529). The difference remains unexplained.",
+  "C-COL-116: Cuarto Poder is the only outlet found reporting A.I. No. 459 (USD 504,637.36). A separate earlier order of 28 December 2026 authorised up to USD 460,257.82 for the same fund (bot:event:0469, recorded there as A.I. No. 4551); Cuarto Poder refers to an A.I. No. 455 concerning Banco Nacional de Fomento deposits. The relationship between these orders is unclear.",
+  "Link check on 1 Jan 2027 midday PT: gaceta7745, ip_fv_orden_27, pj_plazos_60, senabico_dj_docx_109 and cgr_diputados_16_114 failed; existing links retained and flagged. A working La Nación source was added to C-LEG-76."
+ ]
+}
