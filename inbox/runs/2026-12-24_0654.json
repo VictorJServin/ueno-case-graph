@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-12-24T06:54:30.196455-08:00",
+ "dossier_version": "v10.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-24_0654.json",
+ "previous_run": "2026-12-23_1845",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-24-asfixia-vision-fusion-ueno",
+   "src:uh-2026-12-24-dnit-retuvo-recaudaciones-ueno",
+   "src:uh-2026-12-23-convenios-grupo-vazquez-ips",
+   "src:ln-2026-12-24-anticipos-garantia-81-cobertura",
+   "src:hoy-2026-12-24-bcp-transferencias-1404-saldo-residual",
+   "src:hoy-2026-12-24-ahorristas-apertura-bcp-cobertura",
+   "src:ln-2026-12-24-exconsejeros-ips-expenal-tacumbu",
+   "src:observador-2026-12-24-ips-caja-ahorro-vista-sin-concurso",
+   "src:abc-2026-12-24-zarate-lara-inversiones-ueno-itaipu",
+   "src:observador-2026-12-22-embargo-itti-grupo-vazquez-laboral"
+  ],
+  "events": [
+   "bot:event:0422",
+   "bot:event:0423",
+   "bot:event:0424",
+   "bot:event:0425",
+   "bot:event:0426",
+   "bot:event:0427",
+   "bot:event:0428",
+   "bot:event:0429",
+   "bot:event:0430",
+   "bot:event:0431",
+   "bot:event:0432"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-DIR-45": [
+   "bot:event:0422",
+   "bot:event:0423"
+  ],
+  "C-PUB-81": [
+   "bot:event:0424"
+  ],
+  "C-IPS-56": [
+   "bot:event:0425"
+  ],
+  "C-CB-49": [
+   "bot:event:0426",
+   "bot:event:0427"
+  ],
+  "C-CB-50": [
+   "bot:event:0428"
+  ],
+  "C-IPS-57": [
+   "bot:event:0429"
+  ],
+  "C-IPS-58": [
+   "bot:event:0430"
+  ],
+  "C-PUB-82": [
+   "bot:event:0431"
+  ],
+  "C-OTH-132": [
+   "bot:event:0432"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-84",
+   "reason": "Status update only: ex-President Peña to spend Christmas in Viñas Cué; Última Hora reports no defendant requested holiday flexibility and measures unchanged. No procedural development."
+  },
+  {
+   "claim": "C-OTH-133",
+   "reason": "Low-confidence social-only lead: unverified X user complaints about higher transferred credit-card balances; social URLs refused."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "ABC Color reports alleged pre-merger pressure on Visión Banco before Ueno absorbed it, based on CGR records; prosecutor opened separate case 102/26 on Nubicom S.R.L.'s complaint.",
+   "es": "ABC Color informa una presunta presión previa contra Visión Banco antes de su absorción por Ueno, según registros de la CGR; el fiscal abrió la causa 102/26 por la denuncia de Nubicom S.R.L.",
+   "refs": [
+    "bot:event:0422",
+    "bot:event:0423"
+   ]
+  },
+  {
+   "en": "La Nación and Diario HOY confirm in writing the BCP's 23 Dec FGD and tender progress figures; depositors' spokesperson says coverage by amount is about 50%.",
+   "es": "La Nación y Diario HOY confirman por escrito las cifras del BCP del 23 de diciembre sobre anticipos del FGD y licitaciones; el vocero de ahorristas dice que la cobertura por monto ronda el 50 %.",
+   "refs": [
+    "bot:event:0426",
+    "bot:event:0427",
+    "bot:event:0428"
+   ]
+  },
+  {
+   "en": "Última Hora reports DNIT tax and customs collections of G. 49.96 billion stayed at ueno bank for about 15 days.",
+   "es": "Última Hora informa que recaudaciones de la DNIT por G. 49.961 millones permanecieron unos 15 días en ueno bank.",
+   "refs": [
+    "bot:event:0424"
+   ]
+  },
+  {
+   "en": "Última Hora details four IPS agreements with ueno and Grupo Vázquez firms; El Observador cites the indictment on a USD sight account opened without tender.",
+   "es": "Última Hora detalla cuatro convenios del IPS con ueno y empresas del Grupo Vázquez; El Observador cita la imputación sobre una cuenta en dólares abierta sin concurso.",
+   "refs": [
+    "bot:event:0425",
+    "bot:event:0430"
+   ]
+  },
+  {
+   "en": "La Nación confirms ex-IPS councilors Pereira and Argaña entered the ex-Tacumbú detention centre.",
+   "es": "La Nación confirma que los exconsejeros del IPS Pereira y Argaña ingresaron al expenal de Tacumbú.",
+   "refs": [
+    "bot:event:0429"
+   ]
+  },
+  {
+   "en": "ABC Color reports Itaipú resolution RDE-004/2025 enabled Ueno for financial applications; labour court embargoed ITTI and Grupo Vázquez assets for G. 484.65 million.",
+   "es": "ABC Color informa que la RDE-004/2025 de Itaipú habilitó a Ueno para aplicaciones financieras; un juzgado laboral embargó bienes de ITTI y Grupo Vázquez por G. 484,65 millones.",
+   "refs": [
+    "bot:event:0431",
+    "bot:event:0432"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": []
+}

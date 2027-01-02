@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-28T12:46:27.303852-08:00",
+ "dossier_version": "v11.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-28_1246.json",
+ "previous_run": "2026-12-28_0649",
+ "rows_added": {
+  "sources": [
+   "src:1000-noticias-2026-12-28-carvallo-emboscada-reposicion",
+   "src:5dias-2026-12-28-allanan-nubicom-argentina-caso-ueno",
+   "src:abc-color-2026-12-28-municipalidad-limpio-g-359-millones-ueno",
+   "src:1000-noticias-2026-12-28-intervencion-fiscalizadora-factopar",
+   "src:1000-noticias-2026-12-28-ueno-cash-dolares-rescates-460257",
+   "src:ultimahora-2026-12-28-evacuar-santiago-pena-vinas-cue",
+   "src:el-observador-2026-12-28-director-inversiones-ips-prohibido-contactar",
+   "src:abc-color-2026-12-28-clientes-deudas-infladas-traspaso",
+   "src:la-nacion-2026-12-28-procesan-pena-caso-poligrafo"
+  ],
+  "events": [
+   "bot:event:0465",
+   "bot:event:0466",
+   "bot:event:0467",
+   "bot:event:0468",
+   "bot:event:0469",
+   "bot:event:0470",
+   "bot:event:0471",
+   "bot:event:0472",
+   "bot:event:0473"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-LEG-130": [
+   "bot:event:0465"
+  ],
+  "C-LEG-131": [
+   "bot:event:0466"
+  ],
+  "C-PUB-97": [
+   "bot:event:0467"
+  ],
+  "C-LEG-132": [
+   "bot:event:0468"
+  ],
+  "C-COL-108": [
+   "bot:event:0469"
+  ],
+  "C-PEN-95": [
+   "bot:event:0470"
+  ],
+  "C-IPS-62": [
+   "bot:event:0471"
+  ],
+  "C-CB-53": [
+   "bot:event:0472"
+  ],
+  "C-PEN-94": [
+   "bot:event:0473"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-156",
+   "reason": "Single-outlet political report based on anonymous sources (LPO on Alliana and SNPP director Cogliolo); opinion/unverified."
+  },
+  {
+   "claim": "C-MUN-93",
+   "reason": "No development on Barrio Ueno or Asunción municipal funds."
+  },
+  {
+   "claim": "C-OTH-157",
+   "reason": "Recaps of previously logged BCP figures and commentary."
+  },
+  {
+   "claim": "C-OTH-158",
+   "reason": "Social-media monitoring only (Low)."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A judge rejected former BCP president Carlos Carvallo's motion and confirmed his preventive detention at Emboscada; the appeal goes to the appeals court.",
+   "es": "Un juez rechazó la reposición del expresidente del BCP Carlos Carvallo y confirmó su prisión preventiva en Emboscada; la apelación pasa al Tribunal de Apelación.",
+   "refs": [
+    "bot:event:0465"
+   ]
+  },
+  {
+   "en": "Argentine federal justice ordered ten raids in Salta on Nubicom offices and owners' properties in a case linked to Ueno Bank.",
+   "es": "La Justicia federal argentina ordenó diez allanamientos en Salta en oficinas de Nubicom y propiedades de sus dueños por una causa vinculada a Ueno Bank.",
+   "refs": [
+    "bot:event:0466"
+   ]
+  },
+  {
+   "en": "The Comptroller found the Municipality of Limpio has G. 359 million immobilised in Ueno Bank and that four municipalities lacked technical studies for their deposits.",
+   "es": "La Contraloría señaló que la Municipalidad de Limpio tiene G. 359 millones inmovilizados en Ueno Bank y que cuatro municipios no tenían estudios técnicos sobre sus depósitos.",
+   "refs": [
+    "bot:event:0467"
+   ]
+  },
+  {
+   "en": "A judge ordered a supervisory intervention of FACTOPAR S.A. and authorised up to US$ 460,257.82 to pay Ueno Cash Dólares redemptions.",
+   "es": "Un juez ordenó la intervención fiscalizadora de FACTOPAR S.A. y autorizó hasta US$ 460.257,82 para pagar rescates de Ueno Cash Dólares.",
+   "refs": [
+    "bot:event:0468",
+    "bot:event:0469"
+   ]
+  },
+  {
+   "en": "The Armed Forces are evaluating where to move former President Santiago Peña if flooding forces evacuation of the Viñas Cué prison; no transfer decided.",
+   "es": "Las Fuerzas Armadas evalúan adónde trasladar al expresidente Santiago Peña si la crecida obliga a evacuar la prisión de Viñas Cué; no hay traslado decidido.",
+   "refs": [
+    "bot:event:0470"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-OTH-156 (LPO: Alliana distances himself from SNPP director Cogliolo) skipped as single-outlet reporting from anonymous sources.",
+  "C-PUB-97: Última Hora prints the Limpio amount as 'G. 359.001.86', apparently truncated; ABC Color gives G. 359 million. Row uses ABC."
+ ]
+}

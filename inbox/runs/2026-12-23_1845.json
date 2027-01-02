@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-23T18:45:40.874531-08:00",
+ "dossier_version": "v10.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-23_1845.json",
+ "previous_run": "2026-12-23_1240",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-23-ips-licencia-argana",
+   "src:abc-2026-12-23-ips-nuevo-director-interino-inversiones",
+   "src:uh-2026-12-23-fiscalia-coima-britez-insfran",
+   "src:uh-2026-12-22-cavapy-mercado-primario-2027",
+   "src:hoy-2026-12-23-afectados-ueno-navidad-rivarola",
+   "src:abc-2026-12-23-leticia-ocampos-luz-candado"
+  ],
+  "events": [
+   "bot:event:0416",
+   "bot:event:0417",
+   "bot:event:0418",
+   "bot:event:0419",
+   "bot:event:0420",
+   "bot:event:0421"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-IPS-52": [
+   "bot:event:0416"
+  ],
+  "C-IPS-53": [
+   "bot:event:0417"
+  ],
+  "C-IPS-54": [
+   "bot:event:0418"
+  ],
+  "C-CB-47": [
+   "bot:event:0419"
+  ],
+  "C-CB-48": [
+   "bot:event:0420"
+  ],
+  "C-PEN-83": [
+   "bot:event:0421"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-CB-46",
+   "reason": "BCP Dec 23 progress infographic circulated on X (@780AM, @acostasamu); direct bcp.gov.py HTML URL returned HTTP 403/timeout from box — social-only URLs refused until official non-social URL located."
+  },
+  {
+   "claim": "C-IPS-55",
+   "reason": "Social-only broadcast post (@Unicanal on X) reporting transfer of ex-IPS councilors Pereira and Argaña to ex-Tacumbú; awaiting written press URL."
+  },
+  {
+   "claim": "C-LEG-124",
+   "reason": "Corroborates C-LEG-123 (already delivered in v10.3 via E_MARTINEZ_APPLEYARD_RATIFIED); no new material change."
+  },
+  {
+   "claim": "C-OTH-130",
+   "reason": "Parallel non-Ueno Petropar/CGR corruption case involving ex-Petropar president Eddie Ramón Jara; tracked in dossier for context only."
+  },
+  {
+   "claim": "C-OTH-131",
+   "reason": "Social-only evening monitoring (Humberto Colmán macro commentary on @nanduti, individual X reports on credit-card transfers, Instagram login wall)."
+  },
+  {
+   "claim": "C-LEG-24",
+   "reason": "Hash-only delta on existing November claim; no new factual development."
+  },
+  {
+   "claim": "C-OTH-105",
+   "reason": "Hash-only delta on existing claim; no new factual development."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "IPS Board granted 20 working days of leave (23 Dec–18 Jan, Acta 104/2026) to indicted/detained councilor José Emilio Argaña Contreras.",
+   "es": "El Consejo del IPS concedió 20 días hábiles de licencia (23 dic.–18 ene., Acta 104/2026) al consejero imputado y detenido José Emilio Argaña Contreras.",
+   "refs": [
+    "bot:event:0416"
+   ]
+  },
+  {
+   "en": "ABC Color confirmed IPS appointed Víctor Manuel Rivas Granados as interim Director of Investments replacing detained Hugo Díaz López.",
+   "es": "ABC Color confirmó que el IPS designó a Víctor Manuel Rivas Granados como director interino de Inversiones en reemplazo del detenido Hugo Díaz López.",
+   "refs": [
+    "bot:event:0417"
+   ]
+  },
+  {
+   "en": "Última Hora detailed alleged 13 Ueno Bank CDAs (G. 1.25B) and free safe-deposit box #417 in Brítez's bribery count, omitting Insfrán Dietrich's G. 1.116B loan.",
+   "es": "Última Hora detalló los presuntos 13 CDA (G. 1.250 millones) y la caja #417 en la imputación a Brítez, sin incluir el crédito de G. 1.116 millones de Insfrán Dietrich.",
+   "refs": [
+    "bot:event:0418"
+   ]
+  },
+  {
+   "en": "Cavapy GM Marcelo Prono warned the primary securities market could shrink 40–50% in 2027 due to lost investor confidence after Ueno's collapse.",
+   "es": "El gerente general de Cavapy, Marcelo Prono, advirtió que el mercado primario podría caer entre 40 % y 50 % en 2027 tras la crisis de ueno.",
+   "refs": [
+    "bot:event:0419"
+   ]
+  },
+  {
+   "en": "Ueno depositors protested outside BCP demanding Fernando Rivarola's resignation over payout delays beyond the 40-minimum-wage FGD advance.",
+   "es": "Ahorristas de ueno protestaron frente al BCP pidiendo la renuncia de Fernando Rivarola por las demoras tras el anticipo de 40 salarios mínimos del FGD.",
+   "refs": [
+    "bot:event:0420"
+   ]
+  },
+  {
+   "en": "Parallel Luz Candado polygraph case: counsel announced a querella adhesiva and request to impute ex-First Lady Leticia Ocampos.",
+   "es": "Causa paralela Luz Candado: abogado anunció querella adhesiva y pedido para imputar a la exprimera dama Leticia Ocampos.",
+   "refs": [
+    "bot:event:0421"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": []
+}

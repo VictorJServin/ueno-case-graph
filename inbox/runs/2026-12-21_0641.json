@@ -1,0 +1,109 @@
+{
+ "generated_at": "2026-12-21T06:42:33.783226-08:00",
+ "dossier_version": "v9.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-21_0641.json",
+ "previous_run": "2026-12-20_1835",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-21-bcp-registra-us-200m-no-declarados-cgr",
+   "src:abc-2026-12-21-vazquez-alertas-antilavado-sib-omitio",
+   "src:abc-2026-12-21-informe-fideicomiso-21-empresas-sin-garantias",
+   "src:observador-2026-12-21-levantan-inhibicion-technoma",
+   "src:ln-2026-12-21-miguel-mora-pide-prision-domiciliaria",
+   "src:hoy-2026-12-21-15-imputados-caso-ueno-salieron-de-prision",
+   "src:uh-2026-12-21-alba-cantero-garantiza-caso-ueno-avanza"
+  ],
+  "events": [
+   "bot:event:0358",
+   "bot:event:0359",
+   "bot:event:0360",
+   "bot:event:0361",
+   "bot:event:0362",
+   "bot:event:0363",
+   "bot:event:0364"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-71": [
+   "bot:event:0358"
+  ],
+  "C-CB-37": [
+   "bot:event:0359"
+  ],
+  "C-COL-100": [
+   "bot:event:0360"
+  ],
+  "C-LEG-110": [
+   "bot:event:0361"
+  ],
+  "C-LEG-111": [
+   "bot:event:0362"
+  ],
+  "C-LEG-112": [
+   "bot:event:0363"
+  ],
+  "C-LEG-113": [
+   "bot:event:0364"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-117",
+   "reason": "Monday press follow-up on Decreto 7367 (already delivered in v9.5) plus political/market commentary"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "A Comptroller General (CGR) audit comparing public-agency filings against BCP account extracts found US$ 200M in undeclared public funds in Ueno Bank (led by Itaipú US$ 183.1M), US$ 907M total in BCP records vs US$ 788M declared, and 157 non-responding entities.",
+   "es": "Una auditoría de la Contraloría (CGR) frente a extractos del BCP detectó US$ 200 millones en fondos públicos no declarados en Ueno Bank (encabezados por Itaipú con US$ 183,1 millones), US$ 907 millones registrados por el BCP frente a US$ 788 millones declarados y 157 entes sin respuesta.",
+   "refs": [
+    "bot:event:0358"
+   ]
+  },
+  {
+   "en": "CGR remitted the first advance of its SIB audit to prosecutors, finding the Superintendency of Banks omitted Seprelad AML alerts on Federico and Guillermo Vázquez when licensing Ueno Bank in 83 days 'Por instrucción de la Presidencia'.",
+   "es": "La CGR remitió a la Fiscalía el primer avance de su auditoría a la SIB, señalando que la Superintendencia omitió alertas antilavado de Seprelad sobre Federico y Guillermo Vázquez al habilitar a Ueno Bank en 83 días 'Por instrucción de la Presidencia'.",
+   "refs": [
+    "bot:event:0359"
+   ]
+  },
+  {
+   "en": "The published 9 December BCP/SIB technical report shows ~90% of the G. 1.96T Visión–Ueno merger trust was non-transferable and 21 of 22 Category-6 firms received uncollateralized ('a sola firma') loans totaling G. 5.395T (US$ 864.4M) in provisions.",
+   "es": "El informe técnico del BCP/SIB del 9 de diciembre expone que ~90% del fideicomiso de la fusión Visión–Ueno (G. 1,96 billones) no era transferible y 21 de 22 empresas en categoría 6 recibieron créditos a sola firma con previsiones por G. 5,395 billones (US$ 864,4 millones).",
+   "refs": [
+    "bot:event:0360"
+   ]
+  },
+  {
+   "en": "Judge Rodrigo Estigarribia (A.I. No. 443) lifted the general asset freeze on Technoma S.A.E.C.A. with prosecutor Cabrera's consent while maintaining judicial oversight intervention.",
+   "es": "El juez Rodrigo Estigarribia (A.I. N.º 443) levantó la inhibición general de bienes de Technoma S.A.E.C.A. con allanamiento del fiscal Cabrera, manteniendo la intervención judicial fiscalizadora.",
+   "refs": [
+    "bot:event:0361"
+   ]
+  },
+  {
+   "en": "Former BCP Board member Miguel Ángel Mora filed a new request for house arrest with an electronic ankle monitor, while Diario HOY tallied 15 Ueno-case defendants released from pretrial detention before year-end holidays.",
+   "es": "El exdirector del BCP Miguel Ángel Mora pidió revisar su prisión preventiva para pasar a arresto domiciliario con tobillera electrónica, mientras Diario HOY contabilizó 15 imputados del caso Ueno liberados de prisión preventiva antes de fin de año.",
+   "refs": [
+    "bot:event:0362",
+    "bot:event:0363"
+   ]
+  },
+  {
+   "en": "Attorney General Alba Cantero stated on Telefuturo that the Ueno Bank investigation continues advancing under two fiscal teams within the 6+6 month statutory window without political pressure.",
+   "es": "La fiscala general Alba Cantero afirmó en Telefuturo que la investigación del caso Ueno sigue avanzando con dos equipos fiscales dentro del plazo legal de 6+6 meses y sin presiones políticas.",
+   "refs": [
+    "bot:event:0364"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-109 (carried): CSJ Minister Eugenio Jiménez Rolón's celerity statement on Radio Ñandutí is backed only by an X video post — still skipped.",
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}

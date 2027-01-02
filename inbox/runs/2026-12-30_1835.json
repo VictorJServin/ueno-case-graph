@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-30T18:35:10.794081-08:00",
+ "dossier_version": "v12.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-30_1835.json",
+ "previous_run": "2026-12-30_1236",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-30-ejecutivo-prohibe-poligrafo-civiles",
+   "src:lanacion-2026-12-30-justicia-investiga-ingreso-celulares",
+   "src:ultimahora-2026-12-30-martinez-exige-denuncia-itaipu"
+  ],
+  "events": [
+   "bot:event:0518",
+   "bot:event:0519",
+   "bot:event:0520"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-99": [
+   "bot:event:0518"
+  ],
+  "C-DIR-54": [
+   "bot:event:0519"
+  ],
+  "C-PUB-105": [
+   "bot:event:0520"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-100",
+   "reason": "Social-media posts only"
+  },
+  {
+   "claim": "C-LEG-141",
+   "reason": "Social-media posts only"
+  },
+  {
+   "claim": "C-LEG-142",
+   "reason": "Social-media posts only"
+  },
+  {
+   "claim": "C-IPS-68",
+   "reason": "Social-media posts only"
+  },
+  {
+   "claim": "C-DIR-55",
+   "reason": "Low-confidence unverified allegation; social-media post only"
+  },
+  {
+   "claim": "C-CB-62",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-MUN-100",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-OTH-177",
+   "reason": "Social-media monitoring; individual comments are unverified"
+  },
+  {
+   "claim": "C-OTH-120",
+   "reason": "Update delivered under C-PEN-99"
+  },
+  {
+   "claim": "C-PEN-97",
+   "reason": "Additional corroborating sources only; filing-date discrepancy remains as previously recorded"
+  },
+  {
+   "claim": "C-PEN-98",
+   "reason": "Additional corroborating source only; no new event"
+  },
+  {
+   "claim": "C-PUB-104",
+   "reason": "Additional corroborating source only; no new development"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "President Alliana signed Decree 7421 prohibiting military personnel from applying polygraph tests to civilians.",
+   "es": "El presidente Alliana firmó el Decreto 7421, que prohíbe al personal militar aplicar pruebas de polígrafo a civiles.",
+   "refs": [
+    "bot:event:0518"
+   ]
+  },
+  {
+   "en": "The Justice Minister said phones seized from Julio Rey and Miguel Ángel Almada were delivered sealed to prosecutors; both are presumed innocent.",
+   "es": "El ministro de Justicia afirmó que los celulares incautados a Julio Rey y Miguel Ángel Almada fueron entregados lacrados a la Fiscalía; ambos se presumen inocentes.",
+   "refs": [
+    "bot:event:0519"
+   ]
+  },
+  {
+   "en": "Deputy Miguel Martínez urged the Attorney General to advance his complaint over Itaipú deposits in Ueno.",
+   "es": "El diputado Miguel Martínez exigió a la fiscala general que impulse su denuncia por los depósitos de Itaipú en Ueno.",
+   "refs": [
+    "bot:event:0520"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-DIR-54: La Nación says the prison search took place last Monday; earlier reports give 29 December 2026 (Tuesday).",
+  "C-PUB-105: single outlet reporting an on-record statement by Deputy Miguel Martínez; delivered as medium confidence without his allegation of political protection.",
+  "C-LEG-141, C-LEG-142 and C-IPS-68: prosecutor Christian Benítez's interview was found only in Ñandutí posts on X, so it was not delivered as rows.",
+  "C-PEN-98: ABC Color links the new investigation to an alleged request to destroy polygraph data; El Nacional says the official announcement did not specify the facts.",
+  "Link check on 30 Dec 2026 evening PT: pj_basel_77 and cgr_diputados_16_114 failed to connect; existing links retained and flagged in the dossier."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "generated_at": "2026-12-31T12:36:40.918638-08:00",
+ "dossier_version": "v12.7",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-31_1236.json",
+ "previous_run": "2026-12-31_0643",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-31-bcp-diferencias-deudas-transferidas",
+   "src:1000noticias-2026-12-31-arresto-domiciliario-tres-imputados-ips",
+   "src:abc-2026-12-31-victimas-pagares-voto-valiente"
+  ],
+  "events": [
+   "bot:event:0526",
+   "bot:event:0527",
+   "bot:event:0528"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-67": [
+   "bot:event:0526"
+  ],
+  "C-IPS-47": [
+   "bot:event:0527"
+  ],
+  "C-PUB-106": [
+   "bot:event:0528"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-102",
+   "reason": "Retrospective summary of previously recorded prosecution allegations"
+  },
+  {
+   "claim": "C-PEN-103",
+   "reason": "Social-media post only"
+  },
+  {
+   "claim": "C-OTH-181",
+   "reason": "Presidential New Year message peripheral to the Ueno case"
+  },
+  {
+   "claim": "C-MUN-102",
+   "reason": "Retrospective; no new development on municipal funds or Barrio Ueno"
+  },
+  {
+   "claim": "C-MUN-103",
+   "reason": "Mayoral statement peripheral to the Ueno case"
+  },
+  {
+   "claim": "C-COL-113",
+   "reason": "Year-end currency retrospective"
+  },
+  {
+   "claim": "C-OTH-182",
+   "reason": "Retrospective article; no new development"
+  },
+  {
+   "claim": "C-DIR-57",
+   "reason": "No new development"
+  },
+  {
+   "claim": "C-OTH-183",
+   "reason": "Social-media monitoring; low confidence"
+  },
+  {
+   "claim": "C-LEG-143",
+   "reason": "Additional corroborating source only"
+  },
+  {
+   "claim": "C-CB-56",
+   "reason": "Update delivered under C-CB-67"
+  },
+  {
+   "claim": "C-IPS-69",
+   "reason": "Additional corroborating social-media source only"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The BCP attributed verified differences in transferred Ueno debts to different data cut-off dates; some borrowers still dispute the amounts.",
+   "es": "El BCP atribuyó las diferencias verificadas en las deudas transferidas de Ueno a distintas fechas de corte; algunos deudores siguen cuestionando los montos.",
+   "refs": [
+    "bot:event:0526"
+   ]
+  },
+  {
+   "en": "A report identified the written order and conditions of house arrest for three charged IPS defendants, who are presumed innocent.",
+   "es": "Una nota identificó la resolución escrita y las condiciones del arresto domiciliario de tres imputados del IPS, quienes se presumen inocentes.",
+   "refs": [
+    "bot:event:0527"
+   ]
+  },
+  {
+   "en": "A group representing victims of irregular promissory notes announced a campaign contrasting its treatment with legislation on Ueno.",
+   "es": "Una agrupación de víctimas de pagarés irregulares anunció una campaña en la que contrasta su tratamiento con las leyes sobre Ueno.",
+   "refs": [
+    "bot:event:0528"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-IPS-47: the written house-arrest order number and additional conditions were reported by one outlet; delivered as medium confidence.",
+  "Link check on 31 Dec 2026 midday PT: gaceta7745 and cgr_diputados_16_114 failed to connect; ppy_senado_agenda redirected to an account-suspended page. Existing links retained and flagged in the dossier."
+ ]
+}

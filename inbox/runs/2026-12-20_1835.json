@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-20T18:37:29.984350-08:00",
+ "dossier_version": "v9.5",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-20_1835.json",
+ "previous_run": "2026-12-20_1238",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-20-alliana-decreto-7367-fondos-publicos",
+   "src:ln-2026-12-20-antes-del-colapso-pena-visito-ueno-bank"
+  ],
+  "events": [
+   "bot:event:0356",
+   "bot:event:0357"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-70": [
+   "bot:event:0356"
+  ],
+  "C-PEN-75": [
+   "bot:event:0357"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-109",
+   "reason": "social post only (Radio Ñandutí X broadcast video post; no non-social article URL)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "President Pedro Alliana signed Decree No. 7367 (18 December; announced 20 December) requiring all Executive Branch entities to publish monthly open-data reports of their bank deposits, CDAs, bonds and placement rules on the Portal Unificado, while leaving IPS, municipalities and binationals subject to voluntary adhesion.",
+   "es": "El presidente Pedro Alliana firmó el Decreto N.º 7367 (18 de diciembre; anunciado el 20 de diciembre), que obliga a las entidades del Poder Ejecutivo a publicar mensualmente en datos abiertos sus depósitos bancarios, CDA, bonos y reglas de colocación en el Portal Unificado, dejando al IPS, municipios y binacionales bajo adhesión voluntaria.",
+   "refs": [
+    "bot:event:0356"
+   ]
+  },
+  {
+   "en": "La Nación corroborated the Paraguayan Air Force's 16 December report to the Senate (signed by acting commander Gen. Roberto José Idoyaga; order GTAP No. 523) and added that it also logs a 1 November presidential helicopter flight to San Bernardino, site of ex-President Peña's seized summer residence.",
+   "es": "La Nación corroboró el informe de la Fuerza Aérea remitido el 16 de diciembre al Senado (firmado por el comandante interino Gral. Roberto José Idoyaga; orden GTAP n.° 523) y precisó que también registra un vuelo presidencial en helicóptero a San Bernardino el 1 de noviembre, donde se ubica la casa de verano incautada del expresidente Peña.",
+   "refs": [
+    "bot:event:0357"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-109: CSJ Minister Eugenio Jiménez Rolón's celerity statement on Radio Ñandutí is currently backed only by an X video post — skipped pending a non-social press URL.",
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}

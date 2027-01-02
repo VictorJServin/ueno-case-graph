@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-12-22T18:41:09.124338-08:00",
+ "dossier_version": "v10.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-22_1841.json",
+ "previous_run": "2026-12-22_1240",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-22-prision-preventiva-exconsejeros-ips-britez-casa",
+   "src:abc-2026-12-22-incautan-evidencias-exsede-casa-matriz-ueno-bank",
+   "src:abc-2026-12-22-ueno-clave-origen-mafia-de-los-pagares-senado",
+   "src:uh-2026-12-22-ueno-proveedores-sin-duenos-pwc",
+   "src:uh-2026-12-20-ande-37000-a-648000-millones-ueno",
+   "src:uh-2026-12-22-ips-solo-un-consejero-alerta-bonos-ueno",
+   "src:megacadena-2026-12-22-fiscalia-no-descarta-nuevas-imputaciones-ips",
+   "src:hoy-2026-12-22-britez-dejo-ips-seis-meses-antes-alerta-ueno"
+  ],
+  "events": [
+   "bot:event:0390",
+   "bot:event:0391",
+   "bot:event:0392",
+   "bot:event:0393",
+   "bot:event:0394",
+   "bot:event:0395",
+   "bot:event:0396",
+   "bot:event:0397"
+  ],
+  "facts": [
+   "bot:fact:0023",
+   "bot:fact:0024"
+  ],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-IPS-41": [
+   "bot:event:0390"
+  ],
+  "C-LEG-120": [
+   "bot:event:0391"
+  ],
+  "C-OTH-124": [
+   "bot:event:0392"
+  ],
+  "C-CB-40": [
+   "bot:event:0393"
+  ],
+  "C-PUB-76": [
+   "bot:event:0394",
+   "bot:fact:0023",
+   "bot:fact:0024"
+  ],
+  "C-IPS-40": [
+   "bot:event:0395"
+  ],
+  "C-IPS-42": [
+   "bot:event:0396",
+   "bot:event:0397"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-125",
+   "reason": "Single social-media post (@Unicanal on X) without article URL; discrepancy (>G. 45,800M vs >G. 45,485M) preserved in dossier JSON/PDF only."
+  },
+  {
+   "claim": "C-DIR-44",
+   "reason": "Single radio broadcast X post (@nanduti) reporting 28 Dec summons in Meyer Kennedy complaint without corroborating court/press article URL."
+  },
+  {
+   "claim": "C-OTH-126",
+   "reason": "Secondary international recap (Infobae) of already-delivered IPS arrest orders plus Instagram availability check (no retrievable post text)."
+  },
+  {
+   "claim": "C-PEN-80",
+   "reason": "Low-confidence opposition commentary and unverified podcast question; excluded under editorial rules."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Judge Humberto Otazú ordered preventive detention for ex-IPS councilors Carlos Pereira and José Emilio Argaña, and house arrest for Jorge Brítez (70), Gustavo González Maffiodo (70), Víctor Insfrán Dietrich (72), and Hugo Díaz López (ABC Color).",
+   "es": "El juez Humberto Otazú dictó prisión preventiva para Carlos Pereira y José Emilio Argaña y arresto domiciliario para Jorge Brítez, Gustavo González Maffiodo, Víctor Insfrán Dietrich y Hugo Díaz López (ABC Color).",
+   "refs": [
+    "bot:event:0390"
+   ]
+  },
+  {
+   "en": "UDEA prosecutors Verónica Valdez and Elena Fiore raided the former ueno bank HQ (Av. Santa Teresa 3088), opened empty safe deposit box No. 417, and seized additional documents (ABC Color).",
+   "es": "Las fiscalas Verónica Valdez y Elena Fiore (UDEA) allanaron la exsede de ueno bank (Av. Santa Teresa 3088), hallaron vacía la caja N.º 417 e incautaron documentos (ABC Color).",
+   "refs": [
+    "bot:event:0391"
+   ]
+  },
+  {
+   "en": "Senate Special Commission linked Ueno Holding and Grupo Vázquez (LC Risk Stilo Hogar → Credicentro → IOIO + Vinanzas) to the origin of the 'mafia de los pagarés' double-collection scheme (ABC Color).",
+   "es": "Comisión Especial del Senado vinculó a Ueno Holding y al Grupo Vázquez con el origen de la mafia de los pagarés (ABC Color).",
+   "refs": [
+    "bot:event:0392"
+   ]
+  },
+  {
+   "en": "PwC's 2025 external audit flagged at least 17 vendor/counterparty files lacking beneficial-ownership and no-criminal-record records under Seprelad Res. 70/2019 Arts. 33–34 (Última Hora).",
+   "es": "La auditoría de PwC (2025) detectó al menos 17 legajos de proveedores sin beneficiarios finales ni antecedentes según Res. 70/2019 de Seprelad (Última Hora).",
+   "refs": [
+    "bot:event:0393"
+   ]
+  },
+  {
+   "en": "BCP deposit tables cited by Última Hora show ANDE deposits in ueno bank surged 17x in two months to a G. 648,393M peak (Dec 2025), and total public deposits rose 110% to G. 5.68T (Nov 2026).",
+   "es": "Tablas del BCP citadas por Última Hora muestran que depósitos de la ANDE en ueno crecieron 17 veces hasta G. 648.393M (dic. 2025) y depósitos públicos +110% hasta G. 5,68B (nov. 2026).",
+   "refs": [
+    "bot:event:0394",
+    "bot:fact:0023",
+    "bot:fact:0024"
+   ]
+  },
+  {
+   "en": "Última Hora corroborated ex-IPS councilor Aníbal de los Ríos's Aug 2024 technical warning; Fiscal General Alba Cantero said further imputations are not ruled out; Brítez's counsel argued he exited IPS before the first alert.",
+   "es": "Última Hora corroboró la alerta técnica de Aníbal de los Ríos (ago. 2024); Alba Cantero no descartó nuevas imputaciones; la defensa de Brítez alegó su salida previa a la primera alerta.",
+   "refs": [
+    "bot:event:0395",
+    "bot:event:0396",
+    "bot:event:0397"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": []
+}

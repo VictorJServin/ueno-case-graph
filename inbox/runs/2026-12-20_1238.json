@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-20T12:38:06.395870-08:00",
+ "dossier_version": "v9.4",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-20_1238.json",
+ "previous_run": "2026-12-20_0639",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-20-pena-visito-la-matrix-ueno-fap"
+  ],
+  "events": [
+   "bot:event:0355"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PEN-75": [
+   "bot:event:0355"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-LEG-108",
+   "reason": "corroboration of already-delivered claim (ABC Color 20 Dec on Judge Legal A.I. 463)"
+  },
+  {
+   "claim": "C-COL-65",
+   "reason": "corroboration of already-delivered claim (ADN Digital 20 Dec on BCP/FGD refund mechanism)"
+  },
+  {
+   "claim": "C-COL-96",
+   "reason": "corroboration of already-delivered claim (El Nacional 20 Dec on depositors' 6-point written demand)"
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Paraguayan Air Force (FAP) and Defense Ministry confirmed to the Senate (Flight Order No. 523) that then-President Santiago Peña flew by presidential helicopter to Ueno Bank's headquarters ('La Matrix') on 2 November 2026 — the day the BCP initiated resolution — and made four flights to Ñu Guasu Air Base on 3–6 November.",
+   "es": "La Fuerza Aérea Paraguaya (FAP) y el Ministerio de Defensa confirmaron al Senado (Orden de Vuelo N.º 523) que el entonces presidente Santiago Peña voló en helicóptero presidencial a la sede de Ueno Bank ('La Matrix') el 2 de noviembre de 2026 —día de la resolución del BCP— y realizó cuatro vuelos a la Base Aérea Ñu Guasu del 3 al 6 de noviembre.",
+   "refs": [
+    "bot:event:0355"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-LEG-105 (carried): ex-BCP director taken out for court-authorised medical tests — not delivered (health-related).",
+  "C-OTH-113 (carried): ÚH single-outlet Villate–Peña meeting allegation — still not delivered.",
+  "C-LEG-96 (carried): A.I. 424 correction still only on X — still not delivered."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "generated_at": "2026-12-24T12:42:58.296920-08:00",
+ "dossier_version": "v10.6",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-24_1242.json",
+ "previous_run": "2026-12-24_0654",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-24-cavapy-perdidas-inversores-bonos-grupo-vazquez",
+   "src:abc-2026-12-24-dueno-firma-seguridad-navidad-prision",
+   "src:abc-2026-12-24-joshua-abreu-indulgencia-caso-ueno",
+   "src:uh-2026-12-23-funcionarios-sin-autorizacion-desembolsos-ueno",
+   "src:hoy-2026-12-23-blindar-datos-personales-clientes-ueno"
+  ],
+  "events": [
+   "bot:event:0433",
+   "bot:event:0434",
+   "bot:event:0435",
+   "bot:event:0436",
+   "bot:event:0437"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-COL-102": [
+   "bot:event:0433"
+  ],
+  "C-LEG-125": [
+   "bot:event:0434"
+  ],
+  "C-DIR-46": [
+   "bot:event:0435"
+  ],
+  "C-OTH-135": [
+   "bot:event:0436"
+  ],
+  "C-OTH-136": [
+   "bot:event:0437"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-134",
+   "reason": "Low/medium social lead continuing C-OTH-133: unverified reports of higher transferred credit-card balances and consumer-advice coverage; social URLs refused."
+  },
+  {
+   "claim": "C-MUN-79",
+   "reason": "No-development claim: no new Asunción municipal-fund or Barrio Ueno/La Piedad/Mbocayaty development in the window."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Cavapy general manager warns a high share of money invested in Grupo Vázquez bonds may not be recovered.",
+   "es": "El gerente general de Cavapy advierte que un alto porcentaje de lo invertido en bonos del Grupo Vázquez podría no recuperarse.",
+   "refs": [
+    "bot:event:0433"
+   ]
+  },
+  {
+   "en": "Judge Otazú refuses house arrest for GSR Security owner Fabricio Martínez Appleyard; ABC Color reports no formal proceeding yet against Joshua Abreu.",
+   "es": "El juez Otazú rechaza el arresto domiciliario para Fabricio Martínez Appleyard (GSR Security); ABC Color informa que aún no hay proceso concreto contra Joshua Abreu.",
+   "refs": [
+    "bot:event:0434",
+    "bot:event:0435"
+   ]
+  },
+  {
+   "en": "Items published 23 Dec and first captured now: PwC audit finding on misaligned access profiles at ueno; Chamber of Deputies declarations on protecting clients' personal and biometric data.",
+   "es": "Ítems publicados el 23 de diciembre y capturados ahora: observación de PwC sobre perfiles de acceso no alineados en ueno; declaraciones de Diputados sobre protección de datos personales y biométricos de clientes.",
+   "refs": [
+    "bot:event:0436",
+    "bot:event:0437"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": []
+}

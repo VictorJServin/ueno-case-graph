@@ -1,0 +1,98 @@
+{
+ "generated_at": "2026-12-21T18:44:09.123361-08:00",
+ "dossier_version": "v9.8",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-21_1844.json",
+ "previous_run": "2026-12-21_1244",
+ "rows_added": {
+  "sources": [
+   "src:uh-2026-12-21-cgr-senala-usd-116m-g15000m-ueno-no-declarados",
+   "src:elnacional-2026-12-21-siv-cadiem-no-puede-imponer-pagos-titulos",
+   "src:lanacion-2026-12-21-jubilados-movilizacion-enero-ips-ueno",
+   "src:abc-2026-12-21-pena-viajo-san-ber-dia-senado-informe-ueno-fap"
+  ],
+  "events": [
+   "bot:event:0368",
+   "bot:event:0369",
+   "bot:event:0370",
+   "bot:event:0371"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-PUB-73": [
+   "bot:event:0368"
+  ],
+  "C-CB-38": [
+   "bot:event:0369"
+  ],
+  "C-IPS-35": [
+   "bot:event:0370"
+  ],
+  "C-PEN-76": [
+   "bot:event:0371"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PEN-77",
+   "reason": "Political commentary/opinion by a former senator regarding pre-trial detention conditions; skipped under editorial rule 8."
+  },
+  {
+   "claim": "C-OTH-118",
+   "reason": "Political commentary/opinion by a sitting deputy reacting to previously reported FAP flight records; skipped under editorial rule 8."
+  },
+  {
+   "claim": "C-LEG-116",
+   "reason": "Rested only on social-media broadcast clips on X (@nanduti) with no standalone print/web article; skipped under editorial rules 4–5."
+  },
+  {
+   "claim": "C-PEN-75",
+   "reason": "Corroborating T2 articles (El Nacional, RDN) only; no material change to previously delivered FAP flight event."
+  },
+  {
+   "claim": "C-LEG-115",
+   "reason": "Corroborating ABC Cardinal 730 AM audio link only; no material change to previously delivered alternative-measures event."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "CGR audit flags a USD 116.85M + G. 15,857M (~USD 119.5M) discrepancy between BCP's Ueno Bank statements and state-declared public funds, 157 non-responding entities, and an IPS G. 253,013M bond valued at G. 0 by BCP for lack of custody proof (Última Hora).",
+   "es": "La CGR detecta una diferencia de USD 116,85 millones y G. 15.857 millones (~USD 119,5 millones) entre extractos del BCP en Ueno Bank y declaraciones estatales, 157 entidades sin respuesta y un bono del IPS por G. 253.013 millones valuado en G. 0 por el BCP por falta de constancia de custodia (Última Hora).",
+   "refs": [
+    "bot:event:0368"
+   ]
+  },
+  {
+   "en": "BCP's Superintendencia de Valores (Note SV.SG. No. 0371/2026) rules Cadiem AFPISA cannot unilaterally force mutual-fund investors to accept debt securities instead of cash and sets an 8 Jan 2027 deadline for a normalization plan across five funds (El Nacional).",
+   "es": "La Superintendencia de Valores del BCP (Nota SV.SG. N.º 0371/2026) aclara que Cadiem AFPISA no puede imponer pagos exclusivos en títulos en lugar de efectivo y fija plazo hasta el 8 de enero de 2027 para un plan de normalización de cinco fondos (El Nacional).",
+   "refs": [
+    "bot:event:0369"
+   ]
+  },
+  {
+   "en": "UNJPY calls a 7 Jan 2027 protest at IPS headquarters after IPS officials confirmed at a 17 Dec meeting that IPS has recovered zero guaraníes of funds trapped in Ueno Bank (La Nación).",
+   "es": "La UNJPY convoca movilización para el 7 de enero de 2027 ante el IPS tras confirmarse el 17 de diciembre que el ente no recuperó ningún guaraní de sus fondos retenidos en Ueno Bank (La Nación).",
+   "refs": [
+    "bot:event:0370"
+   ]
+  },
+  {
+   "en": "168-page FAP flight report to the Senate also logs an off-agenda Bell 427 helicopter flight by ex-President Peña (charged; presumed innocent) to San Bernardino on 8 Oct 2026, the day the Senate received the concealed BCP report on Ueno Bank (ABC Color).",
+   "es": "El informe de 168 páginas de la FAP al Senado también consigna un vuelo fuera de agenda del expresidente Peña (imputado; se presume inocente) a San Bernardino el 8 de octubre de 2026, día en que el Senado recibió el informe del BCP sobre Ueno Bank (ABC Color).",
+   "refs": [
+    "bot:event:0371"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Cadiem AFPISA mutual funds: BCP Superintendencia de Valores (Note SV.SG. No. 0371/2026) reaffirms investors' right to cash redemptions, bars unilateral payment in debt securities, suspends Fondo Mutuo Para Todos redemptions from 25 Dec pending an extraordinary assembly, and sets an 8 Jan 2027 deadline for a normalization schedule across five funds.",
+   "es": "Fondos mutuos de Cadiem AFPISA: la Superintendencia de Valores del BCP (Nota SV.SG. N.º 0371/2026) ratifica el derecho a rescates en efectivo, prohíbe imponer pagos en títulos, suspende rescates del Fondo Mutuo Para Todos desde el 25 de diciembre hasta asamblea extraordinaria y fija el 8 de enero de 2027 para presentar un plan de normalización de cinco fondos.",
+   "refs": [
+    "bot:event:0369"
+   ]
+  }
+ ],
+ "needs_human": []
+}

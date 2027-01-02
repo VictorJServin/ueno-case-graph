@@ -1,0 +1,90 @@
+{
+ "generated_at": "2026-12-28T18:47:41.663464-08:00",
+ "dossier_version": "v11.9",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2026-12-28_1847.json",
+ "previous_run": "2026-12-28_1246",
+ "rows_added": {
+  "sources": [
+   "src:abc-2026-12-28-fiscalia-cita-indagatoria-miguel-vazquez-familiares",
+   "src:ultimahora-2026-12-28-nubicom-salta-35-millones",
+   "src:abc-2026-12-28-vmedia-extrabajadores-embargo-preventivo"
+  ],
+  "events": [
+   "bot:event:0474",
+   "bot:event:0475",
+   "bot:event:0476"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-DIR-50": [
+   "bot:event:0474"
+  ],
+  "C-LEG-133": [
+   "bot:event:0475"
+  ],
+  "C-DIR-51": [
+   "bot:event:0476"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-PUB-98",
+   "reason": "Reported CONATEL charges are known only from a journalist's X thread; no news article or official release located yet. Social media only."
+  },
+  {
+   "claim": "C-MUN-94",
+   "reason": "No development on Barrio Ueno or Asunción municipal funds."
+  },
+  {
+   "claim": "C-OTH-159",
+   "reason": "Opinion statement by a business chamber."
+  },
+  {
+   "claim": "C-OTH-160",
+   "reason": "Recaps, commentary and wider context."
+  },
+  {
+   "claim": "C-OTH-161",
+   "reason": "Social-media monitoring only (Low)."
+  },
+  {
+   "claim": "C-PEN-94",
+   "reason": "No material change; RDN reiterates the 23 December date of the polygraph imputation."
+  },
+  {
+   "claim": "C-CB-53",
+   "reason": "No material change; RDN republished ABC Color's report on transferred debts."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "Prosecutors summoned two relatives of Miguel Vázquez for 29 December in an investigation of an alleged G. 1,000 million investment fraud; both are presumed innocent.",
+   "es": "La Fiscalía citó para el 29 de diciembre a dos familiares de Miguel Vázquez en una investigación por una presunta estafa de G. 1.000 millones; se presumen inocentes.",
+   "refs": [
+    "bot:event:0474"
+   ]
+  },
+  {
+   "en": "Nubicom Argentina says it is cooperating after the Salta raids and no longer forms part of the Paraguayan company.",
+   "es": "Nubicom Argentina afirma que coopera tras los allanamientos en Salta y que ya no forma parte de la sociedad paraguaya.",
+   "refs": [
+    "bot:event:0475"
+   ]
+  },
+  {
+   "en": "A court is to decide whether to attach VMedia assets at the request of nearly 300 former workers.",
+   "es": "La Justicia debe resolver el embargo de bienes de VMedia solicitado por casi 300 extrabajadores.",
+   "refs": [
+    "bot:event:0476"
+   ]
+  }
+ ],
+ "payouts": [],
+ "needs_human": [
+  "C-PUB-98: at 18:36 PT journalist Perla Silguero reported on X that prosecutors charged six CONATEL officials over funds placed in Ueno Bank; no official or press confirmation was found before the build.",
+  "C-DIR-50: the Ministerio Público says investigative statements are on 29 December; earlier reports said 28 December. Amounts also differ between the MP's G. 1,000 million and an earlier report mentioning G. 1,100 million.",
+  "C-DIR-51: single-outlet report (ABC Color) based on the workers' representative."
+ ]
+}
