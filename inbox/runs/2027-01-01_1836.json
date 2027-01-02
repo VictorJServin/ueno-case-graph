@@ -1,0 +1,69 @@
+{
+ "generated_at": "2027-01-01T18:36:11.628286-08:00",
+ "dossier_version": "v13.1",
+ "dossier_file": "inbox/dossiers/Ueno_Dossier_2027-01-01_1836.json",
+ "previous_run": "2027-01-01_1239",
+ "rows_added": {
+  "sources": [
+   "src:lanacion-2027-01-01-bcp-marco-fondos-mutuos-encaje-legal"
+  ],
+  "events": [
+   "bot:event:0536",
+   "bot:event:0537"
+  ],
+  "facts": [],
+  "entities": []
+ },
+ "claims_delivered": {
+  "C-CB-69": [
+   "bot:event:0536"
+  ],
+  "C-CB-68": [
+   "bot:event:0537"
+  ]
+ },
+ "skipped": [
+  {
+   "claim": "C-OTH-191",
+   "reason": "Single uncorroborated Argentine sports report; peripheral spillover."
+  },
+  {
+   "claim": "C-MUN-107",
+   "reason": "No development."
+  },
+  {
+   "claim": "C-DIR-61",
+   "reason": "No development."
+  },
+  {
+   "claim": "C-PEN-108",
+   "reason": "No development; Low confidence social-media retrospective."
+  },
+  {
+   "claim": "C-OTH-192",
+   "reason": "Social media only; Low confidence."
+  }
+ ],
+ "whats_new": [
+  {
+   "en": "The Central Bank of Paraguay allowed mutual funds to separate hard-to-sell assets into sub-portfolios after the Ueno resolution, pending operating rules from the securities supervisor.",
+   "es": "El Banco Central del Paraguay permitió que los fondos mutuos separen en subcarteras los activos difíciles de vender tras la resolución de Ueno, a la espera de la reglamentación de la Superintendencia de Valores.",
+   "refs": [
+    "bot:event:0536"
+   ]
+  }
+ ],
+ "payouts": [
+  {
+   "en": "Under BCP Resolution No. 8, mutual funds may restrict redemptions only on the portion linked to segregated hard-to-sell assets; the mechanism awaits securities-supervisor regulation.",
+   "es": "Según la Resolución N.º 8 del BCP, los fondos mutuos podrán restringir los rescates únicamente sobre la parte vinculada a activos segregados difíciles de vender; el mecanismo espera la reglamentación de la Superintendencia de Valores.",
+   "refs": [
+    "bot:event:0536"
+   ]
+  }
+ ],
+ "needs_human": [
+  "C-OTH-191: Olé (Argentina) reported that a legal dispute between CONMEBOL and Ueno delayed a payment to San Lorenzo; no case number or Paraguayan corroboration was found.",
+  "Link check on 1 Jan 2027 evening PT: pj_basel_77 and cgr_diputados_16_114 failed; existing links retained and flagged. Affected claims have other working sources."
+ ]
+}
